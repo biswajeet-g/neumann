@@ -1,0 +1,1149 @@
+==================irq_enc.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.009 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.031 s (elab=0.000, cvt=0.003, bld=0.000); cpu 0.010 s on 1 threads; allocated 30.570 MB
+==================obi2ahb_d.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.034 MB sources in 2 modules, into 0.023 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.052 s (elab=0.001, cvt=0.010, bld=0.000); cpu 0.024 s on 1 threads; allocated 30.578 MB
+==================obi2ahb_i.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.032 MB sources in 2 modules, into 0.017 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.046 s (elab=0.001, cvt=0.006, bld=0.000); cpu 0.018 s on 1 threads; allocated 30.570 MB
+==================rst_sync.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.016 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.034 s (elab=0.000, cvt=0.004, bld=0.000); cpu 0.012 s on 1 threads; allocated 30.570 MB
+==================rv32i_alu.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.037 MB sources in 2 modules, into 0.040 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.086 s (elab=0.005, cvt=0.020, bld=0.000); cpu 0.042 s on 1 threads; allocated 30.578 MB
+==================rv32i_compressed_decoder.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.041 MB sources in 2 modules, into 0.054 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.078 s (elab=0.002, cvt=0.018, bld=0.000); cpu 0.037 s on 1 threads; allocated 30.582 MB
+==================rv32i_controller.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.041 MB sources in 2 modules, into 0.095 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.102 s (elab=0.003, cvt=0.028, bld=0.000); cpu 0.055 s on 1 threads; allocated 31.570 MB
+==================rv32i_core.v==================
+%Warning-UNUSEDSIGNAL: rv32i_if_stage.v:8:19: Bits of signal are not used: 'boot_addr_i'[7:0]
+                                            : ... note: In instance 'rv32i_core.rv32i_if_stage_inst'
+    8 |     input  [31:0] boot_addr_i,
+      |                   ^~~~~~~~~~~
+                       rv32i_core.v:123:1: ... note: In file included from 'rv32i_core.v'
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: rv32i_if_stage.v:50:16: Bits of signal are not used: 'fetch_addr_n'[0]
+                                             : ... note: In instance 'rv32i_core.rv32i_if_stage_inst'
+   50 |     reg [31:0] fetch_addr_n;
+      |                ^~~~~~~~~~~~
+                       rv32i_core.v:123:1: ... note: In file included from 'rv32i_core.v'
+%Warning-UNUSEDSIGNAL: rv32i_cs_registers.v:185:17: Bits of signal are not used: 'perf_events'[10:2]
+                                                  : ... note: In instance 'rv32i_core.cs_registers_i'
+  185 |     wire [10:0] perf_events;
+      |                 ^~~~~~~~~~~
+                       rv32i_core.v:277:1: ... note: In file included from 'rv32i_core.v'
+%Warning-UNUSEDSIGNAL: rv32i_debug_unit.v:60:15: Bits of signal are not used: 'addr_q'[14,1:0]
+                                               : ... note: In instance 'rv32i_core.debug_unit'
+   60 |   reg  [14:0] addr_q;
+      |               ^~~~~~
+                       rv32i_core.v:317:1: ... note: In file included from 'rv32i_core.v'
+%Warning-UNUSEDSIGNAL: rv32i_decoder.v:13:17: Bits of signal are not used: 'instr_rdata_i'[19:15,11:7]
+                                            : ... note: In instance 'rv32i_core.id_stage_i.decoder_i'
+   13 |   input  [31:0] instr_rdata_i,
+      |                 ^~~~~~~~~~~~~
+                       rv32i_id_stage.v:265:1: ... note: In file included from 'rv32i_id_stage.v'
+                       rv32i_core.v:159:1: ... note: In file included from 'rv32i_core.v'
+%Error: Exiting due to 5 warning(s)
+==================rv32i_cs_registers.v==================
+%Warning-UNUSEDSIGNAL: rv32i_cs_registers.v:185:17: Bits of signal are not used: 'perf_events'[10:2]
+                                                  : ... note: In instance 'rv32i_cs_registers'
+  185 |     wire [10:0] perf_events;
+      |                 ^~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Error: Exiting due to 1 warning(s)
+==================rv32i_debug_unit.v==================
+%Warning-UNUSEDSIGNAL: rv32i_debug_unit.v:60:15: Bits of signal are not used: 'addr_q'[14,1:0]
+                                               : ... note: In instance 'rv32i_debug_unit'
+   60 |   reg  [14:0] addr_q;
+      |               ^~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Error: Exiting due to 1 warning(s)
+==================rv32i_decoder.v==================
+%Warning-UNUSEDSIGNAL: rv32i_decoder.v:13:17: Bits of signal are not used: 'instr_rdata_i'[19:15,11:7]
+                                            : ... note: In instance 'rv32i_decoder'
+   13 |   input  [31:0] instr_rdata_i,
+      |                 ^~~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Error: Exiting due to 1 warning(s)
+==================rv32i_ex_block.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.038 MB sources in 3 modules, into 0.042 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.064 s (elab=0.003, cvt=0.011, bld=0.000); cpu 0.027 s on 1 threads; allocated 30.578 MB
+==================rv32i_fetch_fifo.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.036 MB sources in 2 modules, into 0.051 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.067 s (elab=0.002, cvt=0.014, bld=0.000); cpu 0.031 s on 1 threads; allocated 30.570 MB
+==================rv32i_id_stage.v==================
+%Warning-UNUSEDSIGNAL: rv32i_decoder.v:13:17: Bits of signal are not used: 'instr_rdata_i'[19:15,11:7]
+                                            : ... note: In instance 'rv32i_id_stage.decoder_i'
+   13 |   input  [31:0] instr_rdata_i,
+      |                 ^~~~~~~~~~~~~
+                       rv32i_id_stage.v:265:1: ... note: In file included from 'rv32i_id_stage.v'
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Error: Exiting due to 1 warning(s)
+==================rv32i_if_stage.v==================
+%Warning-UNUSEDSIGNAL: rv32i_if_stage.v:8:19: Bits of signal are not used: 'boot_addr_i'[7:0]
+                                            : ... note: In instance 'rv32i_if_stage'
+    8 |     input  [31:0] boot_addr_i,
+      |                   ^~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: rv32i_if_stage.v:50:16: Bits of signal are not used: 'fetch_addr_n'[0]
+                                             : ... note: In instance 'rv32i_if_stage'
+   50 |     reg [31:0] fetch_addr_n;
+      |                ^~~~~~~~~~~~
+%Error: Exiting due to 2 warning(s)
+==================rv32i_int_controller.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.032 MB sources in 2 modules, into 0.014 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.049 s (elab=0.001, cvt=0.004, bld=0.000); cpu 0.014 s on 1 threads; allocated 30.578 MB
+==================rv32i_load_store_unit.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.042 MB sources in 2 modules, into 0.075 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.070 s (elab=0.003, cvt=0.017, bld=0.000); cpu 0.036 s on 1 threads; allocated 30.574 MB
+==================rv32i_prefetch_buffer.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.041 MB sources in 3 modules, into 0.077 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.084 s (elab=0.004, cvt=0.022, bld=0.000); cpu 0.050 s on 1 threads; allocated 31.578 MB
+==================rv32i_register_file.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.033 MB sources in 3 modules, into 0.104 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.090 s (elab=0.006, cvt=0.037, bld=0.000); cpu 0.061 s on 1 threads; allocated 31.574 MB
+==================uart_debug_unit.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.040 MB sources in 4 modules, into 0.065 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.108 s (elab=0.004, cvt=0.020, bld=0.000); cpu 0.044 s on 1 threads; allocated 31.578 MB
+==================uart_rx.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.032 MB sources in 2 modules, into 0.011 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.043 s (elab=0.001, cvt=0.005, bld=0.000); cpu 0.016 s on 1 threads; allocated 30.578 MB
+==================uart_tx.v==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.032 MB sources in 2 modules, into 0.011 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.040 s (elab=0.001, cvt=0.005, bld=0.000); cpu 0.015 s on 1 threads; allocated 30.578 MB
+==================adrdecs.sv==================
+%Error: adrdecs.sv:19:43: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                        : ... Suggest move the declaration before the reference, or use a forward typedef
+   19 | module adrdecs import cvw::*; #(parameter cvw_t P) (
+      |                                           ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s)
+==================adrdec.sv==================
+%Error: adrdec.sv:19:27: Parameter without default value is never given value (IEEE 1800-2023 6.20.1): 'PA_BITS'
+                       : ... note: In instance 'adrdec'
+   19 | module adrdec #(parameter PA_BITS) (
+      |                           ^~~~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s)
+==================ahbapbbridge.sv==================
+%Error: ahbapbbridge.sv:19:48: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                             : ... Suggest move the declaration before the reference, or use a forward typedef
+   19 | module ahbapbbridge import cvw::*; #(parameter cvw_t P,
+      |                                                ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s)
+==================clint_apb.sv==================
+%Warning-GENUNNAMED: clint_apb.sv:51:34: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+   51 |   if (P.XLEN == 64) assign entry = {PADDR[15:3], 3'b000};
+      |                                  ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: clint_apb.sv:52:34: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+   52 |   else              assign entry = {PADDR[15:2], 2'b00};
+      |                                  ^
+%Error: clint_apb.sv:20:45: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                          : ... Suggest move the declaration before the reference, or use a forward typedef
+   20 | module clint_apb import cvw::*; #(parameter cvw_t P) (
+      |                                             ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 2 warning(s)
+==================cluster_clock_gating.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.011 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.037 s (elab=0.000, cvt=0.003, bld=0.000); cpu 0.013 s on 1 threads; allocated 30.578 MB
+==================cvw.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.038 MB sources in 2 modules, into 0.002 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.039 s (elab=0.001, cvt=0.003, bld=0.000); cpu 0.016 s on 1 threads; allocated 30.574 MB
+==================ebu3.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.034 MB sources in 2 modules, into 0.021 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.047 s (elab=0.001, cvt=0.008, bld=0.000); cpu 0.021 s on 1 threads; allocated 30.578 MB
+==================flopenl.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.008 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.040 s (elab=0.000, cvt=0.003, bld=0.000); cpu 0.013 s on 1 threads; allocated 30.574 MB
+==================flopenr.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.008 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.029 s (elab=0.000, cvt=0.002, bld=0.000); cpu 0.009 s on 1 threads; allocated 30.578 MB
+==================flopen.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.007 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.039 s (elab=0.000, cvt=0.003, bld=0.000); cpu 0.013 s on 1 threads; allocated 30.570 MB
+==================flopr.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.007 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.031 s (elab=0.000, cvt=0.003, bld=0.000); cpu 0.011 s on 1 threads; allocated 30.574 MB
+==================flop.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.007 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.040 s (elab=0.000, cvt=0.003, bld=0.000); cpu 0.013 s on 1 threads; allocated 30.578 MB
+==================gpio_apb.sv==================
+%Warning-GENUNNAMED: gpio_apb.sv:71:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   71 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: gpio_apb.sv:72:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   72 |   else              assign PRDATA = Dout;
+      |                                   ^
+%Warning-GENUNNAMED: gpio_apb.sv:138:44: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  138 |   if (P.GPIO_LOOPBACK_TEST) assign input0d = ((output_en & GPIOOUT) | (~output_en & GPIOIN)) & input_en;
+      |                                            ^
+%Warning-GENUNNAMED: gpio_apb.sv:139:44: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  139 |   else                      assign input0d = GPIOIN & input_en;
+      |                                            ^
+%Error: gpio_apb.sv:20:44: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                         : ... Suggest move the declaration before the reference, or use a forward typedef
+   20 | module gpio_apb import cvw::*; #(parameter cvw_t P,
+      |                                            ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 4 warning(s)
+==================neumann_soc.sv==================
+%Warning-PINCONNECTEMPTY: uncore.sv:146:25: Instance pin connected by name with empty reference: 'RTSb'
+  146 |       .SOUT(UARTSout), .RTSb(), .DTRb(),                                 
+      |                         ^~~~
+                          neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.046
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: uncore.sv:146:34: Instance pin connected by name with empty reference: 'DTRb'
+  146 |       .SOUT(UARTSout), .RTSb(), .DTRb(),                                 
+      |                                  ^~~~
+                          neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-PINCONNECTEMPTY: uncore.sv:147:8: Instance pin connected by name with empty reference: 'OUT1b'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |        ^~~~~
+                          neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-PINCONNECTEMPTY: uncore.sv:147:18: Instance pin connected by name with empty reference: 'OUT2b'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |                  ^~~~~
+                          neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-PINCONNECTEMPTY: uncore.sv:147:45: Instance pin connected by name with empty reference: 'TXRDYb'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |                                             ^~~~~~
+                          neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-PINCONNECTEMPTY: uncore.sv:147:56: Instance pin connected by name with empty reference: 'RXRDYb'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |                                                        ^~~~~~
+                          neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: uncore.sv:106:51: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+  106 |   end else assign {HREADRam, HRESPRam, HREADYRam} = '0;
+      |                                                   ^
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: uncore.sv:112:63: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+  112 |   end else assign {HREADBootRom, HRESPBootRom, HREADYBootRom} = '0;
+      |                                                               ^
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram_ahb.sv:66:26: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+   66 |   if (P.RAM_LATENCY > 0) begin
+      |                          ^~~~~
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram_ahb.sv:95:12: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+   95 |   end else begin
+      |            ^~~~~
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: clint_apb.sv:51:34: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+   51 |   if (P.XLEN == 64) assign entry = {PADDR[15:3], 3'b000};
+      |                                  ^
+                     uncore.sv:118:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: clint_apb.sv:52:34: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+   52 |   else              assign entry = {PADDR[15:2], 2'b00};
+      |                                  ^
+                     uncore.sv:118:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: plic_apb.sv:102:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  102 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:126:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: plic_apb.sv:103:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  103 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:126:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:71:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   71 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:72:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   72 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:138:44: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  138 |   if (P.GPIO_LOOPBACK_TEST) assign input0d = ((output_en & GPIOOUT) | (~output_en & GPIOIN)) & input_en;
+      |                                            ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:139:44: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  139 |   else                      assign input0d = GPIOIN & input_en;
+      |                                            ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: uart_apb.sv:46:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   46 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout, Dout, Dout, Dout, Dout, Dout, Dout};
+      |                                   ^
+                     uncore.sv:144:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: uart_apb.sv:47:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   47 |   else              assign PRDATA = {Dout, Dout, Dout, Dout};
+      |                                   ^
+                     uncore.sv:144:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: spi_apb.sv:138:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  138 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:155:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: spi_apb.sv:139:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  139 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:155:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: pwm_apb.sv:126:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  126 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:173:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: pwm_apb.sv:127:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  127 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:173:1: ... note: In file included from 'uncore.sv'
+                     neumann_soc.sv:172:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:34:57: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   34 |   if ((USE_SRAM == 1) & (WIDTH == 128) & (DEPTH == 64)) begin  
+      |                                                         ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:44:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   44 |   end else if ((USE_SRAM == 1) & (WIDTH == 44) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:54:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   54 |   end else if ((USE_SRAM == 1) & (WIDTH == 22) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:101:21: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                         : ... Suggest assign a label with 'begin : gen_<label_name>'
+  101 |     if (WIDTH >= 8) begin
+      |                     ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:110:7: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+  110 |       always @(posedge clk)
+      |       ^~~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     neumann_soc.sv:182:1: ... note: In file included from 'neumann_soc.sv'
+%Error: parameter-defs.vh:4:12: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                              : ... Suggest move the declaration before the reference, or use a forward typedef
+    4 | localparam cvw_t P = '{
+      |            ^~~~~
+        neumann_soc.sv:66:1: ... note: In file included from 'neumann_soc.sv'
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 29 warning(s)
+==================plic_apb.sv==================
+%Warning-GENUNNAMED: plic_apb.sv:102:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  102 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: plic_apb.sv:103:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  103 |   else              assign PRDATA = Dout;
+      |                                   ^
+%Error: plic_apb.sv:25:44: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                         : ... Suggest move the declaration before the reference, or use a forward typedef
+   25 | module plic_apb import cvw::*; #(parameter cvw_t P) (
+      |                                            ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 2 warning(s)
+==================pwm_apb.sv==================
+%Warning-GENUNNAMED: pwm_apb.sv:126:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  126 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: pwm_apb.sv:127:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  127 |   else              assign PRDATA = Dout;
+      |                                   ^
+%Error: pwm_apb.sv:21:43: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                        : ... Suggest move the declaration before the reference, or use a forward typedef
+   21 | module pwm_apb import cvw::*; #(parameter cvw_t P) (
+      |                                           ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 2 warning(s)
+==================ram1p1rwbe_64x128.sv==================
+%Error-MODMISSING: ram1p1rwbe_64x128.sv:29:3: Cannot find file containing module: 'TS1N28HPCPSVTB64X128M4SW'
+   29 |   TS1N28HPCPSVTB64X128M4SW sramIP(.CLK, .CEB, .WEB, .A, .D, .BWEB, .Q);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+                   ... For error description see https://verilator.org/warn/MODMISSING?v=5.046
+                   ... Looked in:
+                        TS1N28HPCPSVTB64X128M4SW
+                        TS1N28HPCPSVTB64X128M4SW.v
+                        TS1N28HPCPSVTB64X128M4SW.sv
+                        obj_dir/TS1N28HPCPSVTB64X128M4SW
+                        obj_dir/TS1N28HPCPSVTB64X128M4SW.v
+                        obj_dir/TS1N28HPCPSVTB64X128M4SW.sv
+%Error: Exiting due to 1 error(s)
+==================ram1p1rwbe_64x22.sv==================
+%Error-MODMISSING: ram1p1rwbe_64x22.sv:30:3: Cannot find file containing module: 'TS1N28HPCPSVTB64X44M4SW'
+   30 |   TS1N28HPCPSVTB64X44M4SW sramIP(.CLK, .CEB, .WEB, .A, .D({22'b0, D[21:0]}), .BWEB({22'b0, BWEB[21:0]}), .Q(Qfull));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+                   ... For error description see https://verilator.org/warn/MODMISSING?v=5.046
+                   ... Looked in:
+                        TS1N28HPCPSVTB64X44M4SW
+                        TS1N28HPCPSVTB64X44M4SW.v
+                        TS1N28HPCPSVTB64X44M4SW.sv
+                        obj_dir/TS1N28HPCPSVTB64X44M4SW
+                        obj_dir/TS1N28HPCPSVTB64X44M4SW.v
+                        obj_dir/TS1N28HPCPSVTB64X44M4SW.sv
+%Error: Exiting due to 1 error(s)
+==================ram1p1rwbe_64x44.sv==================
+%Error-MODMISSING: ram1p1rwbe_64x44.sv:29:3: Cannot find file containing module: 'TS1N28HPCPSVTB64X44M4SW'
+   29 |   TS1N28HPCPSVTB64X44M4SW sramIP(.CLK, .CEB, .WEB, .A, .D, .BWEB, .Q);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+                   ... For error description see https://verilator.org/warn/MODMISSING?v=5.046
+                   ... Looked in:
+                        TS1N28HPCPSVTB64X44M4SW
+                        TS1N28HPCPSVTB64X44M4SW.v
+                        TS1N28HPCPSVTB64X44M4SW.sv
+                        obj_dir/TS1N28HPCPSVTB64X44M4SW
+                        obj_dir/TS1N28HPCPSVTB64X44M4SW.v
+                        obj_dir/TS1N28HPCPSVTB64X44M4SW.sv
+%Error: Exiting due to 1 error(s)
+==================ram1p1rwbe.sv==================
+%Warning-GENUNNAMED: ram1p1rwbe.sv:34:57: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   34 |   if ((USE_SRAM == 1) & (WIDTH == 128) & (DEPTH == 64)) begin  
+      |                                                         ^~~~~
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: ram1p1rwbe.sv:44:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   44 |   end else if ((USE_SRAM == 1) & (WIDTH == 44) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+%Warning-GENUNNAMED: ram1p1rwbe.sv:54:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   54 |   end else if ((USE_SRAM == 1) & (WIDTH == 22) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+%Warning-GENUNNAMED: ram1p1rwbe.sv:101:21: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                         : ... Suggest assign a label with 'begin : gen_<label_name>'
+  101 |     if (WIDTH >= 8) begin
+      |                     ^~~~~
+%Warning-GENUNNAMED: ram1p1rwbe.sv:110:7: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+  110 |       always @(posedge clk)
+      |       ^~~~~~
+%Error: Exiting due to 5 warning(s)
+==================ram_ahb.sv==================
+%Warning-GENUNNAMED: ram_ahb.sv:66:26: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+   66 |   if (P.RAM_LATENCY > 0) begin
+      |                          ^~~~~
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: ram_ahb.sv:95:12: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+   95 |   end else begin
+      |            ^~~~~
+%Warning-GENUNNAMED: ram1p1rwbe.sv:34:57: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   34 |   if ((USE_SRAM == 1) & (WIDTH == 128) & (DEPTH == 64)) begin  
+      |                                                         ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:44:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   44 |   end else if ((USE_SRAM == 1) & (WIDTH == 44) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:54:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   54 |   end else if ((USE_SRAM == 1) & (WIDTH == 22) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:101:21: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                         : ... Suggest assign a label with 'begin : gen_<label_name>'
+  101 |     if (WIDTH >= 8) begin
+      |                     ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:110:7: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+  110 |       always @(posedge clk)
+      |       ^~~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+%Error: ram_ahb.sv:19:43: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                        : ... Suggest move the declaration before the reference, or use a forward typedef
+   19 | module ram_ahb import cvw::*; #(parameter cvw_t P,
+      |                                           ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 7 warning(s)
+==================rom1p1r_128x32.sv==================
+%Error-MODMISSING: rom1p1r_128x32.sv:25:3: Cannot find file containing module: 'generic128x32ROM'
+   25 |   generic128x32ROM sramIP (.CLK, .CEB, .A, .Q);
+      |   ^~~~~~~~~~~~~~~~
+                   ... For error description see https://verilator.org/warn/MODMISSING?v=5.046
+                   ... Looked in:
+                        generic128x32ROM
+                        generic128x32ROM.v
+                        generic128x32ROM.sv
+                        obj_dir/generic128x32ROM
+                        obj_dir/generic128x32ROM.v
+                        obj_dir/generic128x32ROM.sv
+%Error: Exiting due to 1 error(s)
+==================rom1p1r_128x64.sv==================
+%Error-MODMISSING: rom1p1r_128x64.sv:25:3: Cannot find file containing module: 'ts3n28hpcpa128x64m8m'
+   25 |   ts3n28hpcpa128x64m8m romIP (.CLK, .CEB, .A, .Q);
+      |   ^~~~~~~~~~~~~~~~~~~~
+                   ... For error description see https://verilator.org/warn/MODMISSING?v=5.046
+                   ... Looked in:
+                        ts3n28hpcpa128x64m8m
+                        ts3n28hpcpa128x64m8m.v
+                        ts3n28hpcpa128x64m8m.sv
+                        obj_dir/ts3n28hpcpa128x64m8m
+                        obj_dir/ts3n28hpcpa128x64m8m.v
+                        obj_dir/ts3n28hpcpa128x64m8m.sv
+%Error: Exiting due to 1 error(s)
+==================rom1p1r.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.035 MB sources in 2 modules, into 0.008 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.039 s (elab=0.001, cvt=0.003, bld=0.000); cpu 0.013 s on 1 threads; allocated 30.578 MB
+==================rom_ahb.sv==================
+%Error: rom_ahb.sv:19:43: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                        : ... Suggest move the declaration before the reference, or use a forward typedef
+   19 | module rom_ahb import cvw::*; #(parameter cvw_t P,
+      |                                           ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s)
+==================spi_apb.sv==================
+%Warning-GENUNNAMED: spi_apb.sv:138:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  138 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: spi_apb.sv:139:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  139 |   else              assign PRDATA = Dout;
+      |                                   ^
+%Error: spi_apb.sv:20:43: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                        : ... Suggest move the declaration before the reference, or use a forward typedef
+   20 | module spi_apb import cvw::*; #(parameter cvw_t P) (
+      |                                           ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 2 warning(s)
+==================spi_controller.sv==================
+%Warning-UNUSEDSIGNAL: spi_controller.sv:75:16: Signal is not used: 'ContinueTransmit'
+                                              : ... note: In instance 'spi_controller'
+   75 |   logic        ContinueTransmit;
+      |                ^~~~~~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.046
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Error: Exiting due to 1 warning(s)
+==================spi_fifo.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.032 MB sources in 2 modules, into 0.021 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.043 s (elab=0.001, cvt=0.007, bld=0.000); cpu 0.019 s on 1 threads; allocated 30.578 MB
+==================synchronizer.sv==================
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046
+- Verilator: Built from 0.031 MB sources in 2 modules, into 0.012 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.041 s (elab=0.000, cvt=0.004, bld=0.000); cpu 0.014 s on 1 threads; allocated 30.574 MB
+==================uart_apb.sv==================
+%Warning-GENUNNAMED: uart_apb.sv:46:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   46 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout, Dout, Dout, Dout, Dout, Dout, Dout};
+      |                                   ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: uart_apb.sv:47:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   47 |   else              assign PRDATA = {Dout, Dout, Dout, Dout};
+      |                                   ^
+%Error: uart_apb.sv:19:44: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                         : ... Suggest move the declaration before the reference, or use a forward typedef
+   19 | module uart_apb import cvw::*; #(parameter cvw_t P) (
+      |                                            ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 2 warning(s)
+==================uartPC16550D.sv==================
+%Error: uartPC16550D.sv:21:33: Parameter without default value is never given value (IEEE 1800-2023 6.20.1): 'UART_PRESCALE'
+                             : ... note: In instance 'uartPC16550D'
+   21 | module uartPC16550D #(parameter UART_PRESCALE) (
+      |                                 ^~~~~~~~~~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s)
+==================uncore.sv==================
+%Warning-PINCONNECTEMPTY: uncore.sv:146:25: Instance pin connected by name with empty reference: 'RTSb'
+  146 |       .SOUT(UARTSout), .RTSb(), .DTRb(),                                 
+      |                         ^~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.046
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: uncore.sv:146:34: Instance pin connected by name with empty reference: 'DTRb'
+  146 |       .SOUT(UARTSout), .RTSb(), .DTRb(),                                 
+      |                                  ^~~~
+%Warning-PINCONNECTEMPTY: uncore.sv:147:8: Instance pin connected by name with empty reference: 'OUT1b'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |        ^~~~~
+%Warning-PINCONNECTEMPTY: uncore.sv:147:18: Instance pin connected by name with empty reference: 'OUT2b'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |                  ^~~~~
+%Warning-PINCONNECTEMPTY: uncore.sv:147:45: Instance pin connected by name with empty reference: 'TXRDYb'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |                                             ^~~~~~
+%Warning-PINCONNECTEMPTY: uncore.sv:147:56: Instance pin connected by name with empty reference: 'RXRDYb'
+  147 |       .OUT1b(), .OUT2b(), .INTR(UARTIntr), .TXRDYb(), .RXRDYb());        
+      |                                                        ^~~~~~
+%Warning-GENUNNAMED: uncore.sv:106:51: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+  106 |   end else assign {HREADRam, HRESPRam, HREADYRam} = '0;
+      |                                                   ^
+                     ... For warning description see https://verilator.org/warn/GENUNNAMED?v=5.046
+                     ... Use "/* verilator lint_off GENUNNAMED */" and lint_on around source to disable this message.
+%Warning-GENUNNAMED: uncore.sv:112:63: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+  112 |   end else assign {HREADBootRom, HRESPBootRom, HREADYBootRom} = '0;
+      |                                                               ^
+%Warning-GENUNNAMED: ram_ahb.sv:66:26: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+   66 |   if (P.RAM_LATENCY > 0) begin
+      |                          ^~~~~
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: ram_ahb.sv:95:12: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                     : ... Suggest assign a label with 'begin : gen_<label_name>'
+   95 |   end else begin
+      |            ^~~~~
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: clint_apb.sv:51:34: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+   51 |   if (P.XLEN == 64) assign entry = {PADDR[15:3], 3'b000};
+      |                                  ^
+                     uncore.sv:118:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: clint_apb.sv:52:34: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+   52 |   else              assign entry = {PADDR[15:2], 2'b00};
+      |                                  ^
+                     uncore.sv:118:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: plic_apb.sv:102:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  102 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:126:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: plic_apb.sv:103:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  103 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:126:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:71:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   71 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:72:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   72 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:138:44: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  138 |   if (P.GPIO_LOOPBACK_TEST) assign input0d = ((output_en & GPIOOUT) | (~output_en & GPIOIN)) & input_en;
+      |                                            ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: gpio_apb.sv:139:44: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                       : ... Suggest assign a label with 'begin : gen_<label_name>'
+  139 |   else                      assign input0d = GPIOIN & input_en;
+      |                                            ^
+                     uncore.sv:135:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: uart_apb.sv:46:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   46 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout, Dout, Dout, Dout, Dout, Dout, Dout};
+      |                                   ^
+                     uncore.sv:144:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: uart_apb.sv:47:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+   47 |   else              assign PRDATA = {Dout, Dout, Dout, Dout};
+      |                                   ^
+                     uncore.sv:144:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: spi_apb.sv:138:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  138 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:155:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: spi_apb.sv:139:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  139 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:155:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: pwm_apb.sv:126:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  126 |   if (P.XLEN == 64) assign PRDATA = {Dout, Dout};
+      |                                   ^
+                     uncore.sv:173:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: pwm_apb.sv:127:35: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                      : ... Suggest assign a label with 'begin : gen_<label_name>'
+  127 |   else              assign PRDATA = Dout;
+      |                                   ^
+                     uncore.sv:173:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:34:57: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   34 |   if ((USE_SRAM == 1) & (WIDTH == 128) & (DEPTH == 64)) begin  
+      |                                                         ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:44:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   44 |   end else if ((USE_SRAM == 1) & (WIDTH == 44) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:54:65: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+   54 |   end else if ((USE_SRAM == 1) & (WIDTH == 22) & (DEPTH == 64)) begin  
+      |                                                                 ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:101:21: Unnamed generate block 'genblk1' (IEEE 1800-2023 27.6)
+                                         : ... Suggest assign a label with 'begin : gen_<label_name>'
+  101 |     if (WIDTH >= 8) begin
+      |                     ^~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Warning-GENUNNAMED: ram1p1rwbe.sv:110:7: Unnamed generate block 'genblk2' (IEEE 1800-2023 27.6)
+                                        : ... Suggest assign a label with 'begin : gen_<label_name>'
+  110 |       always @(posedge clk)
+      |       ^~~~~~
+                     ram_ahb.sv:64:1: ... note: In file included from 'ram_ahb.sv'
+                     uncore.sv:105:1: ... note: In file included from 'uncore.sv'
+%Error: uncore.sv:23:42: Reference to 'cvw_t' before declaration (IEEE 1800-2023 6.18)
+                       : ... Suggest move the declaration before the reference, or use a forward typedef
+   23 | module uncore import cvw::*; #(parameter cvw_t P,
+      |                                          ^~~~~
+        cvw.sv:351:3: ... Location of original declaration
+  351 | } cvw_t;
+      |   ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s), 29 warning(s)
+==================config-shared.vh==================
+%Error: config-shared.vh:11:33: Can't find definition of variable: 'SV32_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   11 | localparam VIRTMEM_SUPPORTED = (SV32_SUPPORTED | SV39_SUPPORTED);
+      |                                 ^~~~~~~~~~~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: config-shared.vh:11:50: Can't find definition of variable: 'SV39_SUPPORTED'
+                              : ... Suggested alternative: 'SV32_SUPPORTED'
+   11 | localparam VIRTMEM_SUPPORTED = (SV32_SUPPORTED | SV39_SUPPORTED);
+      |                                                  ^~~~~~~~~~~~~~
+%Error: config-shared.vh:12:32: Can't find definition of variable: 'XLEN'
+                              : ... Suggested alternative: 'FLEN'
+   12 | localparam VPN_SEGMENT_BITS = (XLEN == 32 ? 32'd10 : 32'd9);
+      |                                ^~~~
+%Error: config-shared.vh:13:24: Can't find definition of variable: 'SV57_SUPPORTED'
+                              : ... Suggested alternative: 'SV32_SUPPORTED'
+   13 | localparam VPN_BITS = (SV57_SUPPORTED ? (5*VPN_SEGMENT_BITS) :
+      |                        ^~~~~~~~~~~~~~
+%Error: config-shared.vh:14:24: Can't find definition of variable: 'SV48_SUPPORTED'
+                              : ... Suggested alternative: 'SV32_SUPPORTED'
+   14 |                        SV48_SUPPORTED ? (4*VPN_SEGMENT_BITS) :
+      |                        ^~~~~~~~~~~~~~
+%Error: config-shared.vh:32:34: Can't find definition of variable: 'E_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   32 | localparam logic I_SUPPORTED = (!E_SUPPORTED);
+      |                                  ^~~~~~~~~~~
+%Error: config-shared.vh:33:33: Can't find definition of variable: 'ZAAMO_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   33 | localparam logic A_SUPPORTED = (ZAAMO_SUPPORTED & ZALRSC_SUPPORTED);
+      |                                 ^~~~~~~~~~~~~~~
+%Error: config-shared.vh:33:51: Can't find definition of variable: 'ZALRSC_SUPPORTED'
+                              : ... Suggested alternative: 'ZAAMO_SUPPORTED'
+   33 | localparam logic A_SUPPORTED = (ZAAMO_SUPPORTED & ZALRSC_SUPPORTED);
+      |                                                   ^~~~~~~~~~~~~~~~
+%Error: config-shared.vh:34:34: Can't find definition of variable: 'ZBA_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   34 | localparam logic B_SUPPORTED = ((ZBA_SUPPORTED & ZBB_SUPPORTED & ZBS_SUPPORTED));
+      |                                  ^~~~~~~~~~~~~
+%Error: config-shared.vh:34:50: Can't find definition of variable: 'ZBB_SUPPORTED'
+                              : ... Suggested alternative: 'ZBA_SUPPORTED'
+   34 | localparam logic B_SUPPORTED = ((ZBA_SUPPORTED & ZBB_SUPPORTED & ZBS_SUPPORTED));
+      |                                                  ^~~~~~~~~~~~~
+%Error: config-shared.vh:34:66: Can't find definition of variable: 'ZBS_SUPPORTED'
+                              : ... Suggested alternative: 'ZBA_SUPPORTED'
+   34 | localparam logic B_SUPPORTED = ((ZBA_SUPPORTED & ZBB_SUPPORTED & ZBS_SUPPORTED));
+      |                                                                  ^~~~~~~~~~~~~
+%Error: config-shared.vh:35:32: Can't find definition of variable: 'ZCA_SUPPORTED'
+                              : ... Suggested alternative: 'ZBA_SUPPORTED'
+   35 | localparam logic C_SUPPORTED = ZCA_SUPPORTED & (D_SUPPORTED ? ZCD_SUPPORTED : 1) & (F_SUPPORTED ? ((XLEN == 32) ? ZCF_SUPPORTED : 1) : 1);
+      |                                ^~~~~~~~~~~~~
+%Error: config-shared.vh:35:49: Can't find definition of variable: 'D_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   35 | localparam logic C_SUPPORTED = ZCA_SUPPORTED & (D_SUPPORTED ? ZCD_SUPPORTED : 1) & (F_SUPPORTED ? ((XLEN == 32) ? ZCF_SUPPORTED : 1) : 1);
+      |                                                 ^~~~~~~~~~~
+%Error: config-shared.vh:35:63: Can't find definition of variable: 'ZCD_SUPPORTED'
+                              : ... Suggested alternative: 'ZCA_SUPPORTED'
+   35 | localparam logic C_SUPPORTED = ZCA_SUPPORTED & (D_SUPPORTED ? ZCD_SUPPORTED : 1) & (F_SUPPORTED ? ((XLEN == 32) ? ZCF_SUPPORTED : 1) : 1);
+      |                                                               ^~~~~~~~~~~~~
+%Error: config-shared.vh:35:85: Can't find definition of variable: 'F_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   35 | localparam logic C_SUPPORTED = ZCA_SUPPORTED & (D_SUPPORTED ? ZCD_SUPPORTED : 1) & (F_SUPPORTED ? ((XLEN == 32) ? ZCF_SUPPORTED : 1) : 1);
+      |                                                                                     ^~~~~~~~~~~
+%Error: config-shared.vh:35:115: Can't find definition of variable: 'ZCF_SUPPORTED'
+                               : ... Suggested alternative: 'ZCA_SUPPORTED'
+   35 | localparam logic C_SUPPORTED = ZCA_SUPPORTED & (D_SUPPORTED ? ZCD_SUPPORTED : 1) & (F_SUPPORTED ? ((XLEN == 32) ? ZCF_SUPPORTED : 1) : 1);
+      |                                                                                                                   ^~~~~~~~~~~~~
+%Error: config-shared.vh:36:35: Can't find definition of variable: 'ZBKB_SUPPORTED'
+                              : ... Suggested alternative: 'ZBB_SUPPORTED'
+   36 | localparam logic ZKN_SUPPORTED = (ZBKB_SUPPORTED & ZBKC_SUPPORTED & ZBKX_SUPPORTED & ZKND_SUPPORTED & ZKNE_SUPPORTED & ZKNH_SUPPORTED);
+      |                                   ^~~~~~~~~~~~~~
+%Error: config-shared.vh:36:52: Can't find definition of variable: 'ZBKC_SUPPORTED'
+                              : ... Suggested alternative: 'ZBKB_SUPPORTED'
+   36 | localparam logic ZKN_SUPPORTED = (ZBKB_SUPPORTED & ZBKC_SUPPORTED & ZBKX_SUPPORTED & ZKND_SUPPORTED & ZKNE_SUPPORTED & ZKNH_SUPPORTED);
+      |                                                    ^~~~~~~~~~~~~~
+%Error: config-shared.vh:36:69: Can't find definition of variable: 'ZBKX_SUPPORTED'
+                              : ... Suggested alternative: 'ZBKB_SUPPORTED'
+   36 | localparam logic ZKN_SUPPORTED = (ZBKB_SUPPORTED & ZBKC_SUPPORTED & ZBKX_SUPPORTED & ZKND_SUPPORTED & ZKNE_SUPPORTED & ZKNH_SUPPORTED);
+      |                                                                     ^~~~~~~~~~~~~~
+%Error: config-shared.vh:36:86: Can't find definition of variable: 'ZKND_SUPPORTED'
+                              : ... Suggested alternative: 'ZKN_SUPPORTED'
+   36 | localparam logic ZKN_SUPPORTED = (ZBKB_SUPPORTED & ZBKC_SUPPORTED & ZBKX_SUPPORTED & ZKND_SUPPORTED & ZKNE_SUPPORTED & ZKNH_SUPPORTED);
+      |                                                                                      ^~~~~~~~~~~~~~
+%Error: config-shared.vh:36:103: Can't find definition of variable: 'ZKNE_SUPPORTED'
+                               : ... Suggested alternative: 'ZKND_SUPPORTED'
+   36 | localparam logic ZKN_SUPPORTED = (ZBKB_SUPPORTED & ZBKC_SUPPORTED & ZBKX_SUPPORTED & ZKND_SUPPORTED & ZKNE_SUPPORTED & ZKNH_SUPPORTED);
+      |                                                                                                       ^~~~~~~~~~~~~~
+%Error: config-shared.vh:36:120: Can't find definition of variable: 'ZKNH_SUPPORTED'
+                               : ... Suggested alternative: 'ZKND_SUPPORTED'
+   36 | localparam logic ZKN_SUPPORTED = (ZBKB_SUPPORTED & ZBKC_SUPPORTED & ZBKX_SUPPORTED & ZKND_SUPPORTED & ZKNE_SUPPORTED & ZKNH_SUPPORTED);
+      |                                                                                                                        ^~~~~~~~~~~~~~
+%Error: config-shared.vh:39:32: Can't find definition of variable: 'U_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   39 | localparam MISA = {6'b0, 5'b0, U_SUPPORTED, 1'b0, S_SUPPORTED, 1'b0, Q_SUPPORTED, 3'b0, M_SUPPORTED, 3'b0, I_SUPPORTED, 2'b0,
+      |                                ^~~~~~~~~~~
+%Error: config-shared.vh:39:51: Can't find definition of variable: 'S_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   39 | localparam MISA = {6'b0, 5'b0, U_SUPPORTED, 1'b0, S_SUPPORTED, 1'b0, Q_SUPPORTED, 3'b0, M_SUPPORTED, 3'b0, I_SUPPORTED, 2'b0,
+      |                                                   ^~~~~~~~~~~
+%Error: config-shared.vh:39:70: Can't find definition of variable: 'Q_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   39 | localparam MISA = {6'b0, 5'b0, U_SUPPORTED, 1'b0, S_SUPPORTED, 1'b0, Q_SUPPORTED, 3'b0, M_SUPPORTED, 3'b0, I_SUPPORTED, 2'b0,
+      |                                                                      ^~~~~~~~~~~
+%Error: config-shared.vh:39:89: Can't find definition of variable: 'M_SUPPORTED'
+                              : ... Suggested alternative: 'A_SUPPORTED'
+   39 | localparam MISA = {6'b0, 5'b0, U_SUPPORTED, 1'b0, S_SUPPORTED, 1'b0, Q_SUPPORTED, 3'b0, M_SUPPORTED, 3'b0, I_SUPPORTED, 2'b0,
+      |                                                                                         ^~~~~~~~~~~
+%Error: config-shared.vh:46:30: Can't find definition of variable: 'PMP_ENTRIES'
+                              : ... Suggested alternative: 'PMPCFG_ENTRIES'
+   46 | localparam PMPCFG_ENTRIES = (PMP_ENTRIES/32'd8);
+      |                              ^~~~~~~~~~~
+%Error: config-shared.vh:82:85: Can't find definition of variable: 'ZFH_SUPPORTED'
+                              : ... Suggested alternative: 'F_SUPPORTED'
+   82 | localparam FPSIZES = (32)'(Q_SUPPORTED)+(32)'(D_SUPPORTED)+(32)'(F_SUPPORTED)+(32)'(ZFH_SUPPORTED);
+      |                                                                                     ^~~~~~~~~~~~~
+%Error: config-shared.vh:98:33: Can't find definition of variable: 'RADIX'
+   98 | localparam LOGR        = $clog2(RADIX);                              
+      |                                 ^~~~~
+%Error: config-shared.vh:99:31: Can't find definition of variable: 'DIVCOPIES'
+   99 | localparam RK          = LOGR*DIVCOPIES;                             
+      |                               ^~~~~~~~~
+%Error: config-shared.vh:103:46: Can't find definition of variable: 'IDIV_ON_FPU'
+  103 | localparam DIVMINb     = ((FPDIVMINb<XLEN) & IDIV_ON_FPU) ? XLEN : FPDIVMINb;  
+      |                                              ^~~~~~~~~~~
+%Error: config-shared.vh:119:22: Can't find definition of variable: 'ZFA_SUPPORTED'
+                               : ... Suggested alternative: 'ZBA_SUPPORTED'
+  119 | localparam CVTLEN = (ZFA_SUPPORTED & D_SUPPORTED) ? (((BASECVTLEN) > (32'd84)) ? (BASECVTLEN) : (32'd84)) : BASECVTLEN;  
+      |                      ^~~~~~~~~~~~~
+%Error: Exiting due to 32 error(s)
+==================config.vh==================
+%Error: config.vh:228:12: Package/class for ':: reference' not found: 'cvw'
+  228 | localparam cvw::bpred_type_t BPRED_TYPE = cvw::BP_STATIC;  
+      |            ^~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: config.vh:228:12: Package/class for 'class/package reference' not found: 'cvw'
+  228 | localparam cvw::bpred_type_t BPRED_TYPE = cvw::BP_STATIC;  
+      |            ^~~
+%Error: config.vh:228:43: Package/class for ':: reference' not found: 'cvw'
+  228 | localparam cvw::bpred_type_t BPRED_TYPE = cvw::BP_STATIC;  
+      |                                           ^~~
+%Error: Exiting due to 3 error(s)
+==================parameter-defs.vh==================
+%Error: parameter-defs.vh:4:12: Can't find typedef/interface: 'cvw_t'
+    4 | localparam cvw_t P = '{
+      |            ^~~~~
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: parameter-defs.vh:5:26: Can't find definition of variable: 'XLEN'
+    5 |   XLEN :                 XLEN,
+      |                          ^~~~
+%Error: parameter-defs.vh:6:26: Can't find definition of variable: 'IEEE754'
+    6 |   IEEE754 :              IEEE754,
+      |                          ^~~~~~~
+%Error: parameter-defs.vh:7:26: Can't find definition of variable: 'MISA'
+    7 |   MISA :                 MISA,
+      |                          ^~~~
+%Error: parameter-defs.vh:8:26: Can't find definition of variable: 'AHBW'
+    8 |   AHBW :                 AHBW,
+      |                          ^~~~
+%Error: parameter-defs.vh:9:26: Can't find definition of variable: 'RAM_LATENCY'
+    9 |   RAM_LATENCY :          RAM_LATENCY,
+      |                          ^~~~~~~~~~~
+%Error: parameter-defs.vh:10:26: Can't find definition of variable: 'BURST_EN'
+   10 |   BURST_EN :             BURST_EN,
+      |                          ^~~~~~~~
+%Error: parameter-defs.vh:11:26: Can't find definition of variable: 'ZICSR_SUPPORTED'
+   11 |   ZICSR_SUPPORTED :      ZICSR_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:12:26: Can't find definition of variable: 'ZIFENCEI_SUPPORTED'
+                               : ... Suggested alternative: 'ZICSR_SUPPORTED'
+   12 |   ZIFENCEI_SUPPORTED :   ZIFENCEI_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:13:26: Can't find definition of variable: 'COUNTERS'
+   13 |   COUNTERS :             COUNTERS,
+      |                          ^~~~~~~~
+%Error: parameter-defs.vh:14:26: Can't find definition of variable: 'ZICNTR_SUPPORTED'
+                               : ... Suggested alternative: 'ZICSR_SUPPORTED'
+   14 |   ZICNTR_SUPPORTED :     ZICNTR_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:15:26: Can't find definition of variable: 'ZIHPM_SUPPORTED'
+                               : ... Suggested alternative: 'ZICSR_SUPPORTED'
+   15 |   ZIHPM_SUPPORTED :      ZIHPM_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:16:26: Can't find definition of variable: 'ZFH_SUPPORTED'
+                               : ... Suggested alternative: 'ZIHPM_SUPPORTED'
+   16 |   ZFH_SUPPORTED :        ZFH_SUPPORTED,
+      |                          ^~~~~~~~~~~~~
+%Error: parameter-defs.vh:17:26: Can't find definition of variable: 'ZFA_SUPPORTED'
+                               : ... Suggested alternative: 'ZFH_SUPPORTED'
+   17 |   ZFA_SUPPORTED :        ZFA_SUPPORTED,
+      |                          ^~~~~~~~~~~~~
+%Error: parameter-defs.vh:18:26: Can't find definition of variable: 'SSTC_SUPPORTED'
+                               : ... Suggested alternative: 'ZFA_SUPPORTED'
+   18 |   SSTC_SUPPORTED :       SSTC_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:19:26: Can't find definition of variable: 'VIRTMEM_SUPPORTED'
+                               : ... Suggested alternative: 'ZIHPM_SUPPORTED'
+   19 |   VIRTMEM_SUPPORTED :    VIRTMEM_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:20:26: Can't find definition of variable: 'SV32_SUPPORTED'
+                               : ... Suggested alternative: 'SSTC_SUPPORTED'
+   20 |   SV32_SUPPORTED :       SV32_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:21:26: Can't find definition of variable: 'SV39_SUPPORTED'
+                               : ... Suggested alternative: 'SV32_SUPPORTED'
+   21 |   SV39_SUPPORTED :       SV39_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:22:26: Can't find definition of variable: 'SV48_SUPPORTED'
+                               : ... Suggested alternative: 'SV32_SUPPORTED'
+   22 |   SV48_SUPPORTED :       SV48_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:23:26: Can't find definition of variable: 'SV57_SUPPORTED'
+                               : ... Suggested alternative: 'SV32_SUPPORTED'
+   23 |   SV57_SUPPORTED :       SV57_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:24:35: Can't find definition of variable: 'VECTORED_INTERRUPTS_SUPPORTED'
+   24 |   VECTORED_INTERRUPTS_SUPPORTED : VECTORED_INTERRUPTS_SUPPORTED,
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:25:26: Can't find definition of variable: 'BIGENDIAN_SUPPORTED'
+                               : ... Suggested alternative: 'ZIFENCEI_SUPPORTED'
+   25 |   BIGENDIAN_SUPPORTED :  BIGENDIAN_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:26:26: Can't find definition of variable: 'SVADU_SUPPORTED'
+                               : ... Suggested alternative: 'SV32_SUPPORTED'
+   26 |   SVADU_SUPPORTED :      SVADU_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:27:26: Can't find definition of variable: 'ZMMUL_SUPPORTED'
+                               : ... Suggested alternative: 'ZFA_SUPPORTED'
+   27 |   ZMMUL_SUPPORTED :      ZMMUL_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:28:26: Can't find definition of variable: 'ZICBOM_SUPPORTED'
+                               : ... Suggested alternative: 'ZICNTR_SUPPORTED'
+   28 |   ZICBOM_SUPPORTED :     ZICBOM_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:29:26: Can't find definition of variable: 'ZICBOZ_SUPPORTED'
+                               : ... Suggested alternative: 'ZICBOM_SUPPORTED'
+   29 |   ZICBOZ_SUPPORTED :     ZICBOZ_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:30:26: Can't find definition of variable: 'ZICBOP_SUPPORTED'
+                               : ... Suggested alternative: 'ZICBOM_SUPPORTED'
+   30 |   ZICBOP_SUPPORTED :     ZICBOP_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:31:26: Can't find definition of variable: 'ZICCLSM_SUPPORTED'
+                               : ... Suggested alternative: 'ZICBOM_SUPPORTED'
+   31 |   ZICCLSM_SUPPORTED :    ZICCLSM_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:32:26: Can't find definition of variable: 'ZICOND_SUPPORTED'
+                               : ... Suggested alternative: 'ZICBOM_SUPPORTED'
+   32 |   ZICOND_SUPPORTED :     ZICOND_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:33:26: Can't find definition of variable: 'SVPBMT_SUPPORTED'
+                               : ... Suggested alternative: 'SV32_SUPPORTED'
+   33 |   SVPBMT_SUPPORTED :     SVPBMT_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:34:26: Can't find definition of variable: 'SVNAPOT_SUPPORTED'
+                               : ... Suggested alternative: 'SVADU_SUPPORTED'
+   34 |   SVNAPOT_SUPPORTED :    SVNAPOT_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:35:26: Can't find definition of variable: 'SVINVAL_SUPPORTED'
+                               : ... Suggested alternative: 'SV32_SUPPORTED'
+   35 |   SVINVAL_SUPPORTED :    SVINVAL_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:36:26: Can't find definition of variable: 'ZAAMO_SUPPORTED'
+                               : ... Suggested alternative: 'ZFA_SUPPORTED'
+   36 |   ZAAMO_SUPPORTED :      ZAAMO_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:37:26: Can't find definition of variable: 'ZALRSC_SUPPORTED'
+                               : ... Suggested alternative: 'ZAAMO_SUPPORTED'
+   37 |   ZALRSC_SUPPORTED :     ZALRSC_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:38:26: Can't find definition of variable: 'BUS_SUPPORTED'
+                               : ... Suggested alternative: 'ZFA_SUPPORTED'
+   38 |   BUS_SUPPORTED :        BUS_SUPPORTED,
+      |                          ^~~~~~~~~~~~~
+%Error: parameter-defs.vh:39:26: Can't find definition of variable: 'DCACHE_SUPPORTED'
+                               : ... Suggested alternative: 'SSTC_SUPPORTED'
+   39 |   DCACHE_SUPPORTED :     DCACHE_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:40:26: Can't find definition of variable: 'ICACHE_SUPPORTED'
+                               : ... Suggested alternative: 'DCACHE_SUPPORTED'
+   40 |   ICACHE_SUPPORTED :     ICACHE_SUPPORTED,
+      |                          ^~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:41:26: Can't find definition of variable: 'ITLB_ENTRIES'
+   41 |   ITLB_ENTRIES :         ITLB_ENTRIES,
+      |                          ^~~~~~~~~~~~
+%Error: parameter-defs.vh:42:26: Can't find definition of variable: 'DTLB_ENTRIES'
+                               : ... Suggested alternative: 'ITLB_ENTRIES'
+   42 |   DTLB_ENTRIES :         DTLB_ENTRIES,
+      |                          ^~~~~~~~~~~~
+%Error: parameter-defs.vh:43:26: Can't find definition of variable: 'DCACHE_NUMWAYS'
+   43 |   DCACHE_NUMWAYS :       DCACHE_NUMWAYS,
+      |                          ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:44:34: Can't find definition of variable: 'DCACHE_WAYSIZEINBYTES'
+   44 |   DCACHE_WAYSIZEINBYTES :        DCACHE_WAYSIZEINBYTES,
+      |                                  ^~~~~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:45:33: Can't find definition of variable: 'DCACHE_LINELENINBITS'
+   45 |   DCACHE_LINELENINBITS :        DCACHE_LINELENINBITS,
+      |                                 ^~~~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:46:27: Can't find definition of variable: 'ICACHE_NUMWAYS'
+                               : ... Suggested alternative: 'DCACHE_NUMWAYS'
+   46 |   ICACHE_NUMWAYS :        ICACHE_NUMWAYS,
+      |                           ^~~~~~~~~~~~~~
+%Error: parameter-defs.vh:47:34: Can't find definition of variable: 'ICACHE_WAYSIZEINBYTES'
+                               : ... Suggested alternative: 'DCACHE_WAYSIZEINBYTES'
+   47 |   ICACHE_WAYSIZEINBYTES :        ICACHE_WAYSIZEINBYTES,
+      |                                  ^~~~~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:48:33: Can't find definition of variable: 'ICACHE_LINELENINBITS'
+                               : ... Suggested alternative: 'DCACHE_LINELENINBITS'
+   48 |   ICACHE_LINELENINBITS :        ICACHE_LINELENINBITS,
+      |                                 ^~~~~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:49:19: Can't find definition of variable: 'CACHE_SRAMLEN'
+   49 |   CACHE_SRAMLEN : CACHE_SRAMLEN,
+      |                   ^~~~~~~~~~~~~
+%Error: parameter-defs.vh:50:30: Can't find definition of variable: 'IDIV_BITSPERCYCLE'
+   50 |   IDIV_BITSPERCYCLE :        IDIV_BITSPERCYCLE,
+      |                              ^~~~~~~~~~~~~~~~~
+%Error: parameter-defs.vh:51:24: Can't find definition of variable: 'IDIV_ON_FPU'
+   51 |   IDIV_ON_FPU :        IDIV_ON_FPU,
+      |                        ^~~~~~~~~~~
+%Error: parameter-defs.vh:52:24: Can't find definition of variable: 'PMP_ENTRIES'
+                               : ... Suggested alternative: 'DTLB_ENTRIES'
+   52 |   PMP_ENTRIES :        PMP_ENTRIES,
+      |                        ^~~~~~~~~~~
+%Error: parameter-defs.vh:53:25: Can't find definition of variable: 'PMP_G'
+   53 |   PMP_G :               PMP_G,
+      |                         ^~~~~
+%Error: Exiting due to too many errors encountered; --error-limit=50
+==================rv32i_defines.vh==================
+%Error: No top level module found
+        ... See the manual at https://verilator.org/verilator_doc.html?v=5.046 for more assistance.
+%Error: Exiting due to 1 error(s)
