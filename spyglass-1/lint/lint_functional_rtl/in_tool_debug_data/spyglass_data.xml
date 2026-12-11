@@ -1,0 +1,1264 @@
+<CWD>/home/cdsllab/23BECF84_Wintern/neumann</CWD>
+<ENVVAR>
+	<env name="SHELL">
+		<value>/bin/bash</value>
+	</env>
+	<env name="SESSION_MANAGER">
+		<value>local/unix:@/tmp/.ICE-unix/18118,unix/unix:/tmp/.ICE-unix/18118</value>
+	</env>
+	<env name="LMOD_FAMILY_SYNOPSYS_SPYGLASS_VERSION">
+		<value>W-2024.09-SP2-8</value>
+	</env>
+	<env name="COLORTERM">
+		<value>truecolor</value>
+	</env>
+	<env name="HISTCONTROL">
+		<value>ignoredups</value>
+	</env>
+	<env name="XDG_MENU_PREFIX">
+		<value>gnome-</value>
+	</env>
+	<env name="LMOD_FAMILY_SYNOPSYS_SPYGLASS">
+		<value>synopsys/spyglass</value>
+	</env>
+	<env name="SPYGLASS_ENABLE_SYS_IPC_SERVER">
+		<value>yes</value>
+	</env>
+	<env name="HISTSIZE">
+		<value>1000</value>
+	</env>
+	<env name="HOSTNAME">
+		<value>cdsl19.cdsl.iitbbs.ac.in</value>
+	</env>
+	<env name="SPYGLASS_TCL_SHELL">
+		<value>ok</value>
+	</env>
+	<env name="SPYGLASS_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME</value>
+	</env>
+	<env name="FPATH">
+		<value>/usr/share/lmod/lmod/init/ksh_funcs</value>
+	</env>
+	<env name="SPYGLASS_USE_SNPSMEM">
+		<value>yes</value>
+	</env>
+	<env name="_ModuleTable002_">
+		<value>ICJzeW5vcHN5cy9jb21tb24iLAp3ViA9ICJNLip6ZmluYWwiLAp9LApbInN5bm9wc3lzL3NweWdsYXNzIl0gPSB7CmRlcFQgPSB7CmRlcEEgPSB7CnsKc24gPSAic3lub3BzeXMvY29tbW9uIiwKdmVyc2lvbiA9IHsKa2luZCA9ICJib29sIiwKdmFsdWUgPSB0cnVlLAp9LAp9LAp9LAp9LApmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOC5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9zcHlnbGFzcy9XLTIwMjQuMDktU1AyLTgiLApsb2FkT3JkZXIgPSA0LApwcm9wVCA9IHt9LApzdGFja0RlcHRoID0gMCwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOCIs</value>
+	</env>
+	<env name="GUESTFISH_OUTPUT">
+		<value>\e[0m</value>
+	</env>
+	<env name="SSH_AUTH_SOCK">
+		<value>/run/user/5000/keyring/ssh</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_MODULEPATH">
+		<value>/cad/modulefiles:2;/etc/scl/modulefiles:2;/etc/modulefiles:1;/usr/share/modulefiles:1;/usr/share/modulefiles/Linux:1;/usr/share/modulefiles/Core:1;/usr/share/lmod/lmod/modulefiles/Core:1</value>
+	</env>
+	<env name="_ModuleTable005_">
+		<value>cy9MaW51eCIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzL0NvcmUiLCAiL3Vzci9zaGFyZS9sbW9kL2xtb2QvbW9kdWxlZmlsZXMvQ29yZSIsCn0sCnN5c3RlbUJhc2VNUEFUSCA9ICIvY2FkL21vZHVsZWZpbGVzOi9ldGMvc2NsL21vZHVsZWZpbGVzOi9jYWQvbW9kdWxlZmlsZXM6L2V0Yy9zY2wvbW9kdWxlZmlsZXM6L2V0Yy9tb2R1bGVmaWxlczovdXNyL3NoYXJlL21vZHVsZWZpbGVzOi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvTGludXg6L3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9Db3JlOi91c3Ivc2hhcmUvbG1vZC9sbW9kL21vZHVsZWZpbGVzL0NvcmUiLAp9Cg==</value>
+	</env>
+	<env name="SPYGLASS_IPC_SERVER_APP_INFO">
+		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@822</value>
+	</env>
+	<env name="XMODIFIERS">
+		<value>@im=ibus</value>
+	</env>
+	<env name="DESKTOP_SESSION">
+		<value>gnome</value>
+	</env>
+	<env name="LMOD_DIR">
+		<value>/usr/share/lmod/lmod/libexec</value>
+	</env>
+	<env name="SPYGLASS_SPYAUTH_FILE">
+		<value>/tmp/spyAuthFileList13653211796984822</value>
+	</env>
+	<env name="PWD">
+		<value>/home/cdsllab/23BECF84_Wintern/neumann</value>
+	</env>
+	<env name="SPYGLASS_IPC_SERVER_APP_PID">
+		<value>1365530</value>
+	</env>
+	<env name="VIVADO_HOME">
+		<value>/cad/xilinx/Vivado/2024.2</value>
+	</env>
+	<env name="XDG_SESSION_DESKTOP">
+		<value>gnome</value>
+	</env>
+	<env name="LOGNAME">
+		<value>cdsllab</value>
+	</env>
+	<env name="CMD_FILE_PATH">
+		<value>/tmp/cmdfile_1365321</value>
+	</env>
+	<env name="XDG_SESSION_TYPE">
+		<value>x11</value>
+	</env>
+	<env name="MODULESHOME">
+		<value>/usr/share/lmod/lmod</value>
+	</env>
+	<env name="SAVE_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/cad/xilinx/Vivado/2024.2/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+	</env>
+	<env name="MANPATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/help_doc/man:/usr/share/lmod/lmod/share/man:/usr/share/man:</value>
+	</env>
+	<env name="SYSTEMD_EXEC_PID">
+		<value>18138</value>
+	</env>
+	<env name="SG_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME</value>
+	</env>
+	<env name="XAUTHORITY">
+		<value>/run/user/5000/gdm/Xauthority</value>
+	</env>
+	<env name="GUESTFISH_RESTORE">
+		<value>\e[0m</value>
+	</env>
+	<env name="SPYGLASS_LD_PRELOAD">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/libreplacemalloc.so</value>
+	</env>
+	<env name="WINDOWPATH">
+		<value>2</value>
+	</env>
+	<env name="LD_PRELOAD">
+		<value/>
+	</env>
+	<env name="GDM_LANG">
+		<value>en_IN.UTF-8</value>
+	</env>
+	<env name="SPYGLASS_CHECKER_PID_FILE_VAR">
+		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@1365321822</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/cad/xilinx/Vivado/2024.2/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
+	</env>
+	<env name="__MODULES_SHARE_MANPATH">
+		<value>:1</value>
+	</env>
+	<env name="HOME">
+		<value>/home/cdsllab</value>
+	</env>
+	<env name="USERNAME">
+		<value>cdsllab</value>
+	</env>
+	<env name="SHLIB_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib</value>
+	</env>
+	<env name="_ModuleTable_Sz_">
+		<value>5</value>
+	</env>
+	<env name="LANG">
+		<value/>
+	</env>
+	<env name="SAVE_CATALOG">
+		<value>PATH</value>
+	</env>
+	<env name="LS_COLORS">
+		<value>rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=01;37;41:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=01;36:*.au=01;36:*.flac=01;36:*.m4a=01;36:*.mid=01;36:*.midi=01;36:*.mka=01;36:*.mp3=01;36:*.mpc=01;36:*.ogg=01;36:*.ra=01;36:*.wav=01;36:*.oga=01;36:*.opus=01;36:*.spx=01;36:*.xspf=01;36:</value>
+	</env>
+	<env name="XDG_CURRENT_DESKTOP">
+		<value>GNOME</value>
+	</env>
+	<env name="SG_CONSOLE_SE">
+		<value>1</value>
+	</env>
+	<env name="VTE_VERSION">
+		<value>6402</value>
+	</env>
+	<env name="SPG_CMD_PARSE_TO_GET_SCREEN_OUT_SETTING">
+		<value>no</value>
+	</env>
+	<env name="LMOD_SETTARG_FULL_SUPPORT">
+		<value>no</value>
+	</env>
+	<env name="GUESTFISH_PS1">
+		<value>\[\e[1;32m\]&gt;&lt;fs&gt;\[\e[0;31m\] </value>
+	</env>
+	<env name="TMPDIR">
+		<value/>
+	</env>
+	<env name="GNOME_TERMINAL_SCREEN">
+		<value>/org/gnome/Terminal/screen/14cd35a7_05ce_40e6_b415_a503b3ceedbc</value>
+	</env>
+	<env name="XILINXD_LICENSE_FILE">
+		<value>2100@10.10.106.156</value>
+	</env>
+	<env name="LMOD_VERSION">
+		<value>9.4.2</value>
+	</env>
+	<env name="SPYGLASS_DW_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/dw_support</value>
+	</env>
+	<env name="__LMOD_REF_COUNT_LM_LICENSE_FILE">
+		<value>2100@10.10.106.156:1;27020@14.139.1.126:1</value>
+	</env>
+	<env name="_ModuleTable003_">
+		<value>CndWID0gIip3Lip6ZmluYWwtLjAwMDAwMjAyNC4wMDAwMDAwMDkuKnNwLjAwMDAwMDAwMi4qemZpbmFsLS4wMDAwMDAwMDguKnpmaW5hbCIsCn0sClsieGlsaW54L2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3hpbGlueC9jb21tb24ubHVhIiwKZnVsbE5hbWUgPSAieGlsaW54L2NvbW1vbiIsCmxvYWRPcmRlciA9IDEsCnByb3BUID0ge30sCnJlZl9jb3VudCA9IDEsCnN0YWNrRGVwdGggPSAxLApzdGF0dXMgPSAiYWN0aXZlIiwKdXNlck5hbWUgPSAieGlsaW54L2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsieGlsaW54L3ZpdmFkbyJdID0gewpkZXBUID0gewpkZXBBID0gewp7CnNuID0gInhpbGlueC9jb21tb24iLAp2ZXJzaW9uID0gewpraW5k</value>
+	</env>
+	<env name="MODULEPATH_ROOT">
+		<value>/usr/share/modulefiles</value>
+	</env>
+	<env name="XDG_SESSION_CLASS">
+		<value>user</value>
+	</env>
+	<env name="SPYGLASS_LICENSE_QUEUING_INTERVAL">
+		<value>24000 10</value>
+	</env>
+	<env name="LMOD_PKG">
+		<value>/usr/share/lmod/lmod</value>
+	</env>
+	<env name="SNPSLMD_LICENSE_FILE">
+		<value>27020@14.139.1.126</value>
+	</env>
+	<env name="TERM">
+		<value>xterm-256color</value>
+	</env>
+	<env name="LESSOPEN">
+		<value>||/usr/bin/lesspipe.sh %s</value>
+	</env>
+	<env name="USER">
+		<value>cdsllab</value>
+	</env>
+	<env name="SG_SPYGLASS_DW_PATH">
+		<value>1</value>
+	</env>
+	<env name="GNOME_TERMINAL_SERVICE">
+		<value>:1.165</value>
+	</env>
+	<env name="MODULES_RUN_QUARANTINE">
+		<value>LD_LIBRARY_PATH LD_PRELOAD</value>
+	</env>
+	<env name="LOADEDMODULES">
+		<value>xilinx/common:xilinx/vivado/2024.2:synopsys/common:synopsys/spyglass/W-2024.09-SP2-8</value>
+	</env>
+	<env name="DISPLAY">
+		<value>:1</value>
+	</env>
+	<env name="LMOD_ROOT">
+		<value>/usr/share/lmod</value>
+	</env>
+	<env name="SHLVL">
+		<value>5</value>
+	</env>
+	<env name="BASH_ENV">
+		<value>/usr/share/lmod/lmod/init/bash</value>
+	</env>
+	<env name="LMOD_sys">
+		<value>Linux</value>
+	</env>
+	<env name="GUESTFISH_INIT">
+		<value>\e[1;34m</value>
+	</env>
+	<env name="QT_IM_MODULE">
+		<value>ibus</value>
+	</env>
+	<env name="SPG_RANDOM">
+		<value>1365187</value>
+	</env>
+	<env name="_ModuleTable001_">
+		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IDcyMDAuMCwKY19zaG9ydFRpbWUgPSAwLjA3NTMyNjkxOTU1NTY2NCwKZGVwdGhUID0ge30sCmZhbWlseSA9IHsKc3lub3BzeXNfc3B5Z2xhc3MgPSAic3lub3BzeXMvc3B5Z2xhc3MiLAp4aWxpbnhfdml2YWRvID0gInhpbGlueC92aXZhZG8iLAp9LAptVCA9IHsKWyJzeW5vcHN5cy9jb21tb24iXSA9IHsKZm4gPSAiL2NhZC9tb2R1bGVmaWxlcy9zeW5vcHN5cy9jb21tb24ubHVhIiwKZnVsbE5hbWUgPSAic3lub3BzeXMvY29tbW9uIiwKbG9hZE9yZGVyID0gMywKcHJvcFQgPSB7fSwKcmVmX2NvdW50ID0gMSwKc3RhY2tEZXB0aCA9IDEsCnN0YXR1cyA9ICJhY3RpdmUiLAp1c2VyTmFtZSA9</value>
+	</env>
+	<env name="LM_LICENSE_FILE">
+		<value>2100@10.10.106.156:27020@14.139.1.126</value>
+	</env>
+	<env name="SKIP_PLATFORM_CHECK">
+		<value>1</value>
+	</env>
+	<env name="LD_LIBRARY_PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/policy_data/spyglass/design_read:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/Audits:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/adv_lowpower:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/area:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/cubic_netlist:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft_dsm:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/mbist-dft:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/miscellaneous:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/openmore:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/prof:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/rtl2netlist:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/sec:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/simulation:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/spyglass:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc2002:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc2005:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starcad-21:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/timing:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/txv:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme/Parser:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/rme/Parser/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-perl/lib/5.8.3:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-perl/lib/site_perl/5.8.3:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/lib64/tls:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/python/Linux4/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/tkgui-new/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/Linux4::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-qt/lib/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-nlview/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-boost/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-thirdparty/Linux4:/depot/gcc-4.8.3-patch/lib64:/usr/lib64:/usr/X11R6/lib64:/usr/local/lib64:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-vcst/vcs-mx/linux64/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/zebulib</value>
+	</env>
+	<env name="LC_CTYPE">
+		<value/>
+	</env>
+	<env name="XDG_RUNTIME_DIR">
+		<value>/run/user/5000</value>
+	</env>
+	<env name="SPG_INTRNL_INVCN">
+		<value>1</value>
+	</env>
+	<env name="LMOD_FAMILY_XILINX_VIVADO_VERSION">
+		<value>2024.2</value>
+	</env>
+	<env name="_ModuleTable004_">
+		<value>ID0gImJvb2wiLAp2YWx1ZSA9IHRydWUsCn0sCn0sCn0sCn0sCmZuID0gIi9jYWQvbW9kdWxlZmlsZXMveGlsaW54L3ZpdmFkby8yMDI0LjIubHVhIiwKZnVsbE5hbWUgPSAieGlsaW54L3ZpdmFkby8yMDI0LjIiLApsb2FkT3JkZXIgPSAyLApwcm9wVCA9IHt9LApzdGFja0RlcHRoID0gMCwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInhpbGlueC92aXZhZG8vMjAyNC4yIiwKd1YgPSAiMDAwMDAyMDI0LjAwMDAwMDAwMi4qemZpbmFsIiwKfSwKfSwKbXBhdGhBID0gewoiL2NhZC9tb2R1bGVmaWxlcyIsICIvZXRjL3NjbC9tb2R1bGVmaWxlcyIsICIvZXRjL21vZHVsZWZpbGVzIiwgIi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxl</value>
+	</env>
+	<env name="LMOD_FAMILY_XILINX_VIVADO">
+		<value>xilinx/vivado</value>
+	</env>
+	<env name="S_COLORS">
+		<value>auto</value>
+	</env>
+	<env name="TCL_LIBRARY">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/lib/tcl</value>
+	</env>
+	<env name="which_declare">
+		<value>declare -f</value>
+	</env>
+	<env name="LC_ALL">
+		<value/>
+	</env>
+	<env name="SPYGLASS_PLATFORM">
+		<value>Linux4</value>
+	</env>
+	<env name="XDG_DATA_DIRS">
+		<value>/home/cdsllab/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/</value>
+	</env>
+	<env name="GDK_BACKEND">
+		<value>x11</value>
+	</env>
+	<env name="PATH">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/scripts:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/bin/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/cad/xilinx/Vivado/2024.2/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+	</env>
+	<env name="MODULEPATH">
+		<value>/cad/modulefiles:/etc/scl/modulefiles:/etc/modulefiles:/usr/share/modulefiles:/usr/share/modulefiles/Linux:/usr/share/modulefiles/Core:/usr/share/lmod/lmod/modulefiles/Core</value>
+	</env>
+	<env name="GDMSESSION">
+		<value>gnome</value>
+	</env>
+	<env name="_LMFILES_">
+		<value>/cad/modulefiles/xilinx/common.lua:/cad/modulefiles/xilinx/vivado/2024.2.lua:/cad/modulefiles/synopsys/common.lua:/cad/modulefiles/synopsys/spyglass/W-2024.09-SP2-8.lua</value>
+	</env>
+	<env name="DBUS_SESSION_BUS_ADDRESS">
+		<value>unix:path=/run/user/5000/bus</value>
+	</env>
+	<env name="LMOD_CMD">
+		<value>/usr/share/lmod/lmod/libexec/lmod</value>
+	</env>
+	<env name="MAIL">
+		<value>/var/spool/mail/cdsllab</value>
+	</env>
+	<env name="SPYGLASS_TMPDIR">
+		<value>/tmp</value>
+	</env>
+	<env name="OLDPWD">
+		<value>/home/cdsllab/23BECF84_Wintern</value>
+	</env>
+	<env name="MODULES_CMD">
+		<value>/usr/share/Modules/libexec/modulecmd.tcl</value>
+	</env>
+	<env name="BASH_FUNC_ml%%">
+		<value>() {  eval &quot;$($LMOD_DIR/ml_cmd &quot;$@&quot;)&quot;
+}</value>
+	</env>
+	<env name="BASH_FUNC_which%%">
+		<value>() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}</value>
+	</env>
+	<env name="BASH_FUNC_clearLmod%%">
+		<value>() {  module --force purge;
+ eval $($LMOD_DIR/clearLMOD_cmd --shell bash --full &quot;$@&quot;)
+}</value>
+	</env>
+	<env name="BASH_FUNC_module%%">
+		<value>() {  if [ -z &quot;${LMOD_SH_DBG_ON+x}&quot; ]; then
+ case &quot;$-&quot; in 
+ *v*x*)
+ __lmod_sh_dbg=&apos;vx&apos;
+ ;;
+ *v*)
+ __lmod_sh_dbg=&apos;v&apos;
+ ;;
+ *x*)
+ __lmod_sh_dbg=&apos;x&apos;
+ ;;
+ esac;
+ fi;
+ if [ -n &quot;${__lmod_sh_dbg:-}&quot; ]; then
+ set +$__lmod_sh_dbg;
+ echo &quot;Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod&apos;s output&quot; 1&gt;&amp;2;
+ fi;
+ __lmod_internal_module_cmd &quot;$@&quot;;
+ __lmod_my_status=$?;
+ if [ -n &quot;${__lmod_sh_dbg:-}&quot; ]; then
+ echo &quot;Shell debugging restarted&quot; 1&gt;&amp;2;
+ set -$__lmod_sh_dbg;
+ fi;
+ unset __lmod_sh_dbg;
+ return $__lmod_my_status
+}</value>
+	</env>
+	<env name="BASH_FUNC___lmod_internal_module_cmd%%">
+		<value>() {  eval &quot;$( __LMOD_PROTECTED_LD_LIBRARY_PATH=${LD_LIBRARY_PATH:-}            __LMOD_PROTECTED_LD_PRELOAD=${LD_PRELOAD:-}                      LD_LIBRARY_PATH=                                LD_PRELOAD=                                      $LMOD_CMD bash --protected_vars &quot;$@&quot;)&quot; &amp;&amp; eval $( LD_LIBRARY_PATH=                                LD_PRELOAD=                             ${LMOD_SETTARG_CMD:-:} -s sh)
+}</value>
+	</env>
+	<env name="BASH_FUNC_clearMT%%">
+		<value>() {  eval $($LMOD_DIR/clearLMOD_cmd --shell bash --simple)
+}</value>
+	</env>
+	<env name="BASH_FUNC_scl%%">
+		<value>() {  if [ &quot;$1&quot; = &quot;load&quot; -o &quot;$1&quot; = &quot;unload&quot; ]; then
+ eval &quot;module $@&quot;;
+ else
+ /usr/bin/scl &quot;$@&quot;;
+ fi
+}</value>
+	</env>
+	<env name="BASH_FUNC__module_raw%%">
+		<value>() {  eval &quot;$(/usr/bin/tclsh &apos;/usr/share/Modules/libexec/modulecmd.tcl&apos; bash &quot;$@&quot;)&quot;;
+ _mlstatus=$?;
+ return $_mlstatus
+}</value>
+	</env>
+	<env name="_">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj/check.Linux4</value>
+	</env>
+	<env name="CONCORDE_HOME">
+		<value>DUMMY_CONCORDE_HOME</value>
+	</env>
+	<env name="FLEXLM_BORROWFILE">
+		<value>/home/cdsllab/.cdsl19.cdsl.iitbbs.ac.in-borrow.txt</value>
+	</env>
+	<env name="METHODOLOGY_HOME">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff</value>
+	</env>
+</ENVVAR>
+<ENVFILE>./spyglass-1/lint/lint_functional_rtl//.sg.env</ENVFILE>
+<SPG_VERSION>SpyGlass_vW-2024.09-SP2-8</SPG_VERSION>
+<MACHINE name="cdsl19.cdsl.iitbbs.ac.in" version="#1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024"/>
+<Options>
+	<Opt name="--template_info">
+		<value>lint/lint_functional_rtl</value>
+	</Opt>
+	<Opt name="-lib">
+		<value>accellera_vlog=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/ovl/precompile/Linux4/accellera_verilog</value>
+		<value>accellera=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/ovl/precompile/Linux4/accellera_vhdl</value>
+		<value>WORK=&gt;./spyglass-1/WORK</value>
+		<value>accellera_vlog=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/ovl/precompile/Linux4/accellera_verilog</value>
+		<value>accellera=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/ovl/precompile/Linux4/accellera_vhdl</value>
+		<value>SYNOPSYS=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/vhdl_libs/Linux4/SYNOPSYS</value>
+	</Opt>
+	<Opt name="-m">
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+		<value>SpyGlass::Compatibility::v2_7_3</value>
+	</Opt>
+	<Opt name="-policy">
+		<value>auto-verify</value>
+	</Opt>
+	<Opt name="-report">
+		<value>moresimple</value>
+		<value>runsummary</value>
+	</Opt>
+	<Opt name="-rules">
+		<value>Av_Info_Case_Analysis</value>
+		<value>Av_width_mismatch_assign</value>
+		<value>Av_width_mismatch_case</value>
+		<value>Av_width_mismatch_port</value>
+		<value>Av_width_mismatch_function</value>
+		<value>Av_signed_unsigned_mismatch</value>
+		<value>Av_width_mismatch_expr</value>
+		<value>Av_case_default_missing</value>
+		<value>Av_width_mismatch_expr03</value>
+		<value>Av_width_mismatch_expr02</value>
+		<value>Av_dontcare_mismatch</value>
+		<value>Av_case_default_redundant</value>
+	</Opt>
+	<Opt name="-sgdc">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/policy_data/auto-verify/verif.sgdc</value>
+	</Opt>
+	<Opt name="-template">
+		<value>lint/lint_functional_rtl</value>
+	</Opt>
+	<Opt name="-verilog_files">
+		<value>forlints/rtl_files/rst_sync.v</value>
+		<value>forlints/rtl_files/rv32i_alu.v</value>
+		<value>forlints/rtl_files/rv32i_compressed_decoder.v</value>
+		<value>forlints/rtl_files/rv32i_controller.v</value>
+		<value>forlints/rtl_files/rv32i_core.v</value>
+		<value>forlints/rtl_files/rv32i_debug_unit.v</value>
+		<value>forlints/rtl_files/rv32i_cs_registers.v</value>
+		<value>forlints/rtl_files/rv32i_register_file.v</value>
+		<value>forlints/rtl_files/rv32i_prefetch_buffer.v</value>
+		<value>forlints/rtl_files/rv32i_load_store_unit.v</value>
+		<value>forlints/rtl_files/uart_debug_unit.v</value>
+		<value>forlints/rtl_files/rv32i_int_controller.v</value>
+		<value>forlints/rtl_files/rv32i_if_stage.v</value>
+		<value>forlints/rtl_files/rv32i_id_stage.v</value>
+		<value>forlints/rtl_files/rv32i_fetch_fifo.v</value>
+		<value>forlints/rtl_files/rv32i_decoder.v</value>
+		<value>forlints/rtl_files/uart_rx.v</value>
+		<value>forlints/rtl_files/uart_tx.v</value>
+		<value>forlints/rtl_files/obi2ahb_d.v</value>
+		<value>forlints/rtl_files/irq_enc.v</value>
+		<value>forlints/rtl_files/obi2ahb_i.v</value>
+		<value>forlints/rtl_files/adrdec.sv</value>
+		<value>forlints/rtl_files/adrdecs.sv</value>
+		<value>forlints/rtl_files/ahbapbbridge.sv</value>
+		<value>forlints/rtl_files/clint_apb.sv</value>
+		<value>forlints/rtl_files/cluster_clock_gating.sv</value>
+		<value>forlints/rtl_files/rv32i_ex_block.v</value>
+		<value>forlints/rtl_files/spi_apb.sv</value>
+		<value>forlints/rtl_files/spi_controller.sv</value>
+		<value>forlints/rtl_files/spi_fifo.sv</value>
+		<value>forlints/rtl_files/synchronizer.sv</value>
+		<value>forlints/rtl_files/uart_apb.sv</value>
+		<value>forlints/rtl_files/uartPC16550D.sv</value>
+		<value>forlints/rtl_files/uncore.sv</value>
+		<value>forlints/rtl_files/cvw.sv</value>
+		<value>forlints/rtl_files/ebu3.sv</value>
+		<value>forlints/rtl_files/flop.sv</value>
+		<value>forlints/rtl_files/flopen.sv</value>
+		<value>forlints/rtl_files/flopenl.sv</value>
+		<value>forlints/rtl_files/flopenr.sv</value>
+		<value>forlints/rtl_files/flopr.sv</value>
+		<value>forlints/rtl_files/gpio_apb.sv</value>
+		<value>forlints/rtl_files/neumann_soc.sv</value>
+		<value>forlints/rtl_files/plic_apb.sv</value>
+		<value>forlints/rtl_files/pwm_apb.sv</value>
+		<value>forlints/rtl_files/ram1p1rwbe.sv</value>
+		<value>forlints/rtl_files/ram1p1rwbe_64x22.sv</value>
+		<value>forlints/rtl_files/ram1p1rwbe_64x44.sv</value>
+		<value>forlints/rtl_files/ram1p1rwbe_64x128.sv</value>
+		<value>forlints/rtl_files/ram_ahb.sv</value>
+		<value>forlints/rtl_files/rom1p1r.sv</value>
+		<value>forlints/rtl_files/rom1p1r_128x32.sv</value>
+		<value>forlints/rtl_files/rom1p1r_128x64.sv</value>
+		<value>forlints/rtl_files/rom_ahb.sv</value>
+	</Opt>
+	<Opt name="--stime">
+		<value>03:57:02 PM on Dec 11 2026</value>
+	</Opt>
+	<Opt name="-blackboxdir">
+		<value>inout</value>
+	</Opt>
+	<Opt name="-dbdir">
+		<value>./spyglass-1/.SG_SaveRestoreDB</value>
+	</Opt>
+	<Opt name="-debuglevel">
+		<value>0</value>
+	</Opt>
+	<Opt name="-enable_save_restore_builtin">
+		<value>true</value>
+	</Opt>
+	<Opt name="-gateslibtype">
+		<value>0</value>
+	</Opt>
+	<Opt name="-logfile">
+		<value>./spyglass-1/lint/lint_functional_rtl/spyglass.log</value>
+	</Opt>
+	<Opt name="-mthresh">
+		<value>4096</value>
+	</Opt>
+	<Opt name="-projectwdir">
+		<value>./spyglass-1</value>
+	</Opt>
+	<Opt name="-savedb">
+		<value>./spyglass-1/.SG_SaveRestoreDB</value>
+	</Opt>
+	<Opt name="-sortmethod">
+		<value>du</value>
+	</Opt>
+	<Opt name="-templatedir">
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff</value>
+	</Opt>
+	<Opt name="-vdbfile">
+		<value>./spyglass-1/lint/lint_functional_rtl/spyglass.vdb</value>
+	</Opt>
+	<Opt name="-wdir">
+		<value>./spyglass-1/lint/lint_functional_rtl</value>
+	</Opt>
+	<Opt name="-work">
+		<value>WORK</value>
+	</Opt>
+	<Opt name="-64bit">
+		<value>yes</value>
+	</Opt>
+	<Opt name="--end_of_user_arg">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-batch">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-enable_save_restore">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-inferblackbox">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-nl">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-sdc2sgdc">
+		<value>yes</value>
+	</Opt>
+	<Opt name="-mixed">
+		<value>yes</value>
+	</Opt>
+</Options>
+<TOP_MODULE/>
+<GOAL_NAME>lint/lint_functional_rtl</GOAL_NAME>
+<FILES/>
+<SPG_LOG>./spyglass-1/lint/lint_functional_rtl/spyglass.log</SPG_LOG>
+<CMD_STRING> -batch -project spyglass-1.prj -goal lint/lint_functional_rtl -64bit</CMD_STRING>
+<BlackBox/>
+<REPORTS>
+	<Report name="moresimple">
+		<value>./spyglass-1/lint/lint_functional_rtl/spyglass_reports/moresimple.rpt</value>
+	</Report>
+	<Report/>
+	<Report name="no_msg_reporting_rules">
+		<value>./spyglass-1/lint/lint_functional_rtl/spyglass_reports/no_msg_reporting_rules.rpt</value>
+	</Report>
+	<Report name="ADV-LINT">
+		<value>./spyglass-1/lint/lint_functional_rtl/spyglass_reports/ADV-LINT.rpt</value>
+	</Report>
+	<Report name="auto_verify">
+		<value>./spyglass-1/lint/lint_functional_rtl/spyglass_reports/auto_verify.rpt</value>
+	</Report>
+</REPORTS>
+<PEAK_MEMORY>3008820</PEAK_MEMORY>
+<Parameters>
+	<Param name="-abstract">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-allow_clock_on_output_port">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-atime">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-audit">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-av_flopcount">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-av_seqdepth">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-av_tclfile">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-check_case_type">
+		<DefaultValue>all</DefaultValue>
+		<Value>all</Value>
+	</Param>
+	<Param name="-check_clock_group_violations">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_concat_max_width">
+		<DefaultValue>W164b,W164b_a,W164b_b</DefaultValue>
+		<Value>W164b,W164b_a,W164b_b</Value>
+	</Param>
+	<Param name="-check_concat_min_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_counter_assignment">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_pad_concat">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_sequential">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_sign_extend">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_static_value">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-check_unsign_overflow">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-chk_sign_unsign_also">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-control_sig_detection_nf">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-datapath_or_control">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-dccompat">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-debug_proc">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-disable_rtl_deadcode">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-force_genclk_for_txv">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-fv_parallelfile">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-handle_shift_op">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ieffort">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-ignore_bus_clocks">
+		<DefaultValue>1024</DefaultValue>
+		<Value>1024</Value>
+	</Param>
+	<Param name="-ignore_latches">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignore_padding">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-ignoreforindex">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-library_gen_clock_naming">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-modulelist">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-netlist_clock_polarity">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-nocheckoverflow">
+		<DefaultValue>no</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-passfail">
+		<DefaultValue>both</DefaultValue>
+		<Value>both</Value>
+	</Param>
+	<Param name="-populate_comboelements_for_minmax_in_fromto">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-post_clock_group_population">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-preserve_path">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-propfile">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-pt">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-report_blackbox_inst">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-reportconstassign">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-scope">
+		<DefaultValue>chip</DefaultValue>
+		<Value>chip</Value>
+	</Param>
+	<Param name="-show_all_sdc_violations">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-show_sdc_progress">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-solvemethod">
+		<DefaultValue>1</DefaultValue>
+		<Value>1</Value>
+	</Param>
+	<Param name="-strict">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-suppress_sdc_violation_in_abstract">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_cache_empty_collections">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_disable_caching">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_disable_ignored_command_dump">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-tc_enable_sdc_393">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-tc_ignored_commands">
+		<DefaultValue>unspecified</DefaultValue>
+		<Value>unspecified</Value>
+	</Param>
+	<Param name="-tc_stop_parsing_ignored_commands">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-truncate_through">
+		<DefaultValue>yes</DefaultValue>
+		<Value>yes</Value>
+	</Param>
+	<Param name="-use_carry_bit">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-use_inferred_clocks">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-use_inferred_resets">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-use_lrm_width">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+	<Param name="-vcdfile">
+		<DefaultValue>UNDEFINED</DefaultValue>
+		<Value>UNDEFINED</Value>
+	</Param>
+	<Param name="-vcdfulltrace">
+		<DefaultValue>usernets</DefaultValue>
+		<Value>usernets</Value>
+	</Param>
+	<Param name="-vcdtime">
+		<DefaultValue>-1</DefaultValue>
+		<Value>-1</Value>
+	</Param>
+	<Param name="-verbose">
+		<DefaultValue>0</DefaultValue>
+		<Value>0</Value>
+	</Param>
+	<Param name="-write_sdc">
+		<DefaultValue>no</DefaultValue>
+		<Value>no</Value>
+	</Param>
+</Parameters>
+<RULES>
+	<Rule name="_avAddSynthNet">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_advLintReport01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_report01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_IpblockTaggedNet">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_PortRetention">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_Info_Case_Analysis">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_formallint_preReq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_case_default_missing_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_case_default_missing">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_case_default_redundant_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_case_default_redundant">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_dontcare_mismatch_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_dontcare_mismatch">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width_expr03_mismatch_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_expr03">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width_expr02_mismatch_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_expr02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width05_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_expr">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_signunsign01_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_signed_unsigned_mismatch">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width04_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_function">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width03_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_port">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width02_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_case">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_width01_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_width_mismatch_assign">
+		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_chk_signed_unsigned_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_staticnetnreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_dcreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_dcreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="veShiftOperatorPreReq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="veOperatorPreReq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="AnalyzeABV">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_dcreq02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_deadfilter01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_deadreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_deadreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_complexity_req02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_complexity_req01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_complexity_req01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="SGDC_fsm_setup01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_fsm_contr01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_casereq03">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_casereq02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_casereq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_svasetup01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_rstreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_rstreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_fsm03_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_fsmreq02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_fsmreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_fsmreq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="InitState">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="InitState">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_formal_anlysis_filter_prereq">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_sanity06">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_multitop01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_multitop01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_sanity02">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_sanity01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_setup_checks01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_license01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_initstate01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="SGDC_av_meta_design_hier01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="_vhAvMeta01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_init01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="Av_initseq01">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>0</Count>
+	</Rule>
+	<Rule name="INFO_1017">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>1</Count>
+	</Rule>
+	<Rule name="STX_VE_776">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>3</Count>
+	</Rule>
+	<Rule name="STX_VE_533">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>167</Count>
+	</Rule>
+	<Rule name="STX_VE_485">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>10</Count>
+	</Rule>
+	<Rule name="STX_VE_481">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>20</Count>
+	</Rule>
+</RULES>
+<RUN_MODE>
+	<Save>1</Save>
+</RUN_MODE>
+<VIOL_SUMMARY>
+	<FATAL>200</FATAL>
+	<ERROR>0</ERROR>
+	<WARNING>0</WARNING>
+	<INFO>1</INFO>
+</VIOL_SUMMARY>
+<Exit_code>6</Exit_code>
+<Total_time>1350</Total_time>

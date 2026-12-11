@@ -1,0 +1,13 @@
+0 forlints/rtl_files/rst_sync.v
+1 forlints/rtl_files/rv32i_alu.v
+2 forlints/rtl_files/rv32i_compressed_decoder.v
+3 forlints/rtl_files/rv32i_controller.v
+4 forlints/rtl_files/rv32i_core.v
+5 forlints/rtl_files/rv32i_debug_unit.v
+6 forlints/rtl_files/rv32i_cs_registers.v
+7 forlints/rtl_files/rv32i_register_file.v
+8 forlints/rtl_files/rv32i_prefetch_buffer.v
+9 forlints/rtl_files/rv32i_load_store_unit.v
+10 forlints/rtl_files/uart_debug_unit.v
+11 forlints/rtl_files/rv32i_int_controller.v
+12 forlints/rtl_files/rv32i_if_stage.v

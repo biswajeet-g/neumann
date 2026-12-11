@@ -1,0 +1,117 @@
+##This file is genrated to have command line decompiled Info even in Console
+##(To generate SIGN_OFF report having command line decompiled)
+Run Setup Info
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+===============================================================================
+Option          Value             Origin  File                           LineNo
+===============================================================================
+--goal_info     lint/lint_abstract@ CmdLine -                              -
+--strict_sgdc_check <ON>              Config  $SPYGLASS_HOME/.spyglass.setup 40
+-batch          <ON>              CmdLine -                              -
+-block_abstract <ON>              CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/lint/lint_abstract.spq 45
+-dbdir          ./spyglass-1/.SG_SaveRestoreDB CmdLine -                              -
+-enable_save_restore <ON>              CmdLine -                              -
+-enable_save_restore_builtin true              CmdLine -                              -
+-inferblackbox  <ON>              Config  $SPYGLASS_HOME/.spyglass.setup 30
+-lib            WORK=>./spyglass-1/WORK CmdLine -                              -
+                SYNOPSYS=>$SPYGLASS_HOME/vhdl_libs/Linux4/SYNOPSYS Config  $SPYGLASS_HOME/.spyglass.setup 25
+-mixed          <ON>              CmdLine -                              -
+-nl             <ON>              CmdLine -                              -
+-policy         lint              CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/lint/lint_abstract.spq 30
+-projectwdir    ./spyglass-1      CmdLine -                              -
+-report         moresimple        Config  $SPYGLASS_HOME/.spyglass.setup 17
+-rules          LINT_abstract01   CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/lint/lint_abstract.spq 46
+-sortmethod     du                Config  $SPYGLASS_HOME/.spyglass.setup 27
+-template       lint/lint_abstract CmdLine -                              -
+-templatedir    /cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff CmdLine -                              -
+-wdir           ./spyglass-1/lint/lint_abstract CmdLine -                              -
+<design_files>  forlints/rtl_files/adrdec.sv APICall -                              -
+                forlints/rtl_files/adrdecs.sv APICall -                              -
+                forlints/rtl_files/ahbapbbridge.sv APICall -                              -
+                forlints/rtl_files/clint_apb.sv APICall -                              -
+                forlints/rtl_files/cluster_clock_gating.sv APICall -                              -
+                forlints/rtl_files/cvw.sv APICall -                              -
+                forlints/rtl_files/ebu3.sv APICall -                              -
+                forlints/rtl_files/flop.sv APICall -                              -
+                forlints/rtl_files/flopen.sv APICall -                              -
+                forlints/rtl_files/flopenl.sv APICall -                              -
+                forlints/rtl_files/flopenr.sv APICall -                              -
+                forlints/rtl_files/flopr.sv APICall -                              -
+                forlints/rtl_files/gpio_apb.sv APICall -                              -
+                forlints/rtl_files/irq_enc.v APICall -                              -
+                forlints/rtl_files/neumann_soc.sv APICall -                              -
+                forlints/rtl_files/obi2ahb_d.v APICall -                              -
+                forlints/rtl_files/obi2ahb_i.v APICall -                              -
+                forlints/rtl_files/plic_apb.sv APICall -                              -
+                forlints/rtl_files/pwm_apb.sv APICall -                              -
+                forlints/rtl_files/ram1p1rwbe.sv APICall -                              -
+                forlints/rtl_files/ram1p1rwbe_64x128.sv APICall -                              -
+                forlints/rtl_files/ram1p1rwbe_64x22.sv APICall -                              -
+                forlints/rtl_files/ram1p1rwbe_64x44.sv APICall -                              -
+                forlints/rtl_files/ram_ahb.sv APICall -                              -
+                forlints/rtl_files/rom1p1r.sv APICall -                              -
+                forlints/rtl_files/rom1p1r_128x32.sv APICall -                              -
+                forlints/rtl_files/rom1p1r_128x64.sv APICall -                              -
+                forlints/rtl_files/rom_ahb.sv APICall -                              -
+                forlints/rtl_files/rst_sync.v APICall -                              -
+                forlints/rtl_files/rv32i_alu.v APICall -                              -
+                forlints/rtl_files/rv32i_compressed_decoder.v APICall -                              -
+                forlints/rtl_files/rv32i_controller.v APICall -                              -
+                forlints/rtl_files/rv32i_core.v APICall -                              -
+                forlints/rtl_files/rv32i_cs_registers.v APICall -                              -
+                forlints/rtl_files/rv32i_debug_unit.v APICall -                              -
+                forlints/rtl_files/rv32i_decoder.v APICall -                              -
+                forlints/rtl_files/rv32i_ex_block.v APICall -                              -
+                forlints/rtl_files/rv32i_fetch_fifo.v APICall -                              -
+                forlints/rtl_files/rv32i_id_stage.v APICall -                              -
+                forlints/rtl_files/rv32i_if_stage.v APICall -                              -
+                forlints/rtl_files/rv32i_int_controller.v APICall -                              -
+                forlints/rtl_files/rv32i_load_store_unit.v APICall -                              -
+                forlints/rtl_files/rv32i_prefetch_buffer.v APICall -                              -
+                forlints/rtl_files/rv32i_register_file.v APICall -                              -
+                forlints/rtl_files/spi_apb.sv APICall -                              -
+                forlints/rtl_files/spi_controller.sv APICall -                              -
+                forlints/rtl_files/spi_fifo.sv APICall -                              -
+                forlints/rtl_files/synchronizer.sv APICall -                              -
+                forlints/rtl_files/uartPC16550D.sv APICall -                              -
+                forlints/rtl_files/uart_apb.sv APICall -                              -
+                forlints/rtl_files/uart_debug_unit.v APICall -                              -
+                forlints/rtl_files/uart_rx.v APICall -                              -
+                forlints/rtl_files/uart_tx.v APICall -                              -
+                forlints/rtl_files/uncore.sv APICall -                              -
+
+
+Rules Parameter
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+===============================================================================
+Parameter       Origin  File                           LineNo
+===============================================================================
+
+
+Policy Info
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+===============================================================================
+NameOfPolicy    VersionNumber   Path (from where policy loaded)
+===============================================================================
+spyglass        SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/spyglass
+lint            SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/lint
+Audits          SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/Audits
+area            SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/area
+latch           SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/latch
+miscellaneous   SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/miscellaneous
+morelint        SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/morelint
+openmore        SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/openmore
+starc           SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starc
+starc2002       SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starc2002
+timing          SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/timing
+starcad-21      SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starcad-21
+erc             SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/erc
+simulation      SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/simulation
+starc2005       SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/starc2005
+power_est       SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/power_est
+lowpower        5.6.1           $SPYGLASS_HOME/policies/lowpower
+dft_dsm         SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/dft_dsm
+dft             SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/dft
+clock-reset     SpyGlass_vW-2024.09-SP2-08 $SPYGLASS_HOME/policies/clock
+
+
