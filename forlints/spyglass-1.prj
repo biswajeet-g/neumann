@@ -1,0 +1,134 @@
+#!SPYGLASS_PROJECT_FILE
+#!VERSION 3.0
+#  -------------------------------------------------------------------
+#  This is a software generated project file. Manual edits to this file could be lost during the next save operation
+#  Copyright Synopsys Inc.
+#  Last Updated By: SpyGlass SpyGlass_vW-2024.09-SP2-8
+#  Last Updated On Fri Dec 11 16:24:55 2026
+#
+#  -------------------------------------------------------------------
+
+##Data Import Section
+
+read_file -type verilog forlints/rtl_files/rst_sync.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_alu.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_compressed_decoder.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_controller.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_core.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_debug_unit.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_cs_registers.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_register_file.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_prefetch_buffer.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_load_store_unit.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/uart_debug_unit.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_int_controller.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_if_stage.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_id_stage.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_fetch_fifo.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_decoder.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/uart_rx.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/uart_tx.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/obi2ahb_d.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/irq_enc.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/obi2ahb_i.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/adrdec.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/adrdecs.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ahbapbbridge.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/clint_apb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/cluster_clock_gating.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rv32i_ex_block.v
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/spi_apb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/spi_controller.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/spi_fifo.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/synchronizer.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/uart_apb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/uartPC16550D.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/uncore.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/cvw.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ebu3.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/flop.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/flopen.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/flopenl.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/flopenr.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/flopr.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/gpio_apb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/neumann_soc.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/plic_apb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/pwm_apb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ram1p1rwbe.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ram1p1rwbe_64x22.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ram1p1rwbe_64x44.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ram1p1rwbe_64x128.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/ram_ahb.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rom1p1r.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rom1p1r_128x32.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rom1p1r_128x64.sv
+#BackRefFile:N.A. #LineNumber:1
+read_file -type verilog forlints/rtl_files/rom_ahb.sv
+#BackRefFile:N.A. #LineNumber:1
+
+##Common Options Section
+
+set_option projectwdir .
+set_option language_mode mixed
+set_option designread_enable_synthesis no
+set_option designread_disable_flatten no
+set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
