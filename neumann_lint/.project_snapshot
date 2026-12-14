@@ -1,7 +1,8 @@
 ##Data Import Section
 
-read_file -type sourcelist neumann_soc.f
+read_file -type sourcelist neumann_soc_lint.f
 #BackRefFile:N.A. #LineNumber:1
+read_file -type awl neumann_lint.awl
 
 ##Common Options Section
 
@@ -18,4 +19,5 @@ set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
 ##Goal Setup Section
 
 current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+set_parameter handle_large_bus yes
 

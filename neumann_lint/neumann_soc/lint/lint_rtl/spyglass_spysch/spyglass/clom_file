@@ -10,6 +10,7 @@ Option          Value             Origin  File                           LineNo
                 rtl/core          CmdLine -                              -
 --goal_info     lint/lint_rtl@    CmdLine -                              -
 --strict_sgdc_check <ON>              Config  $SPYGLASS_HOME/.spyglass.setup 40
+-awl            neumann_lint.awl  CmdLine -                              -
 -batch          <ON>              CmdLine -                              -
 -dbdir          ./neumann_lint/neumann_soc/.SG_SaveRestoreDB CmdLine -                              -
 -enableSV09     <ON>              CmdLine -                              -
@@ -214,7 +215,6 @@ Option          Value             Origin  File                           LineNo
                 rtl/peripherals/src/generic/flop/flopr.sv APICall -                              -
                 rtl/peripherals/src/generic/flop/synchronizer.sv APICall -                              -
                 rtl/peripherals/src/generic/mem/ram1p1rwbe.sv APICall -                              -
-                rtl/peripherals/src/generic/mem/rom1p1r.sv APICall -                              -
                 rtl/peripherals/src/generic/mux.sv APICall -                              -
                 rtl/peripherals/src/mmu/adrdec.sv APICall -                              -
                 rtl/peripherals/src/mmu/adrdecs.sv APICall -                              -
@@ -234,6 +234,7 @@ Option          Value             Origin  File                           LineNo
                 rtl/sys/irq_enc.v APICall -                              -
                 rtl/sys/rst_sync.v APICall -                              -
                 rtl/top/neumann_soc.sv APICall -                              -
+                synth/rtl_synth/rom1p1r_bootrom.sv APICall -                              -
 
 
 Rules Parameter
@@ -266,6 +267,9 @@ VALUE -- yes
 VALUE -- yes
 (KNOWN_PARAM)
 -enableE2Q      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/lint/lint_rtl.spq 458
+VALUE -- yes
+(KNOWN_PARAM)
+-handle_large_bus CmdLine -                              -
 VALUE -- yes
 (KNOWN_PARAM)
 -ignoreModuleInstance CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/lint/lint_rtl.spq 344

@@ -1,7 +1,7 @@
 portcount 124
-netcount 344415
-instcount 298289
-termcount 1365112
+netcount 311786
+instcount 298473
+termcount 1334889
 pathcount 125
 disable_unified_flattening 1
 enable_hier_flattening 0

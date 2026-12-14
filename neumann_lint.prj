@@ -4,14 +4,15 @@
 #  This is a software generated project file. Manual edits to this file could be lost during the next save operation
 #  Copyright Synopsys Inc.
 #  Last Updated By: SpyGlass SpyGlass_vW-2024.09-SP2-8
-#  Last Updated On Mon Dec 14 12:57:09 2026
+#  Last Updated On Mon Dec 14 16:06:52 2026
 #
 #  -------------------------------------------------------------------
 
 ##Data Import Section
 
-read_file -type sourcelist neumann_soc.f
+read_file -type sourcelist neumann_soc_lint.f
 #BackRefFile:N.A. #LineNumber:1
+read_file -type awl neumann_lint.awl
 
 ##Common Options Section
 
@@ -28,4 +29,5 @@ set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
 ##Goal Setup Section
 
 current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+set_parameter handle_large_bus yes
 

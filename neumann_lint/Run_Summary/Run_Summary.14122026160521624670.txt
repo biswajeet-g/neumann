@@ -1,4 +1,4 @@
-Date Created     : 14-12-2026 12:56:15
+Date Created     : 14-12-2026 16:05:21
 SpyGlass Version : SpyGlass_vW-2024.09-SP2-8
 Project Name     : neumann_lint
 Goal Name        : lint/lint_rtl
@@ -8,8 +8,8 @@ Top              : neumann_soc
 Message Summary
 Severity   Non-Waived  Waived
 FATAL           0         0
-ERROR        1032         0
-WARNING       139         0
-INFO            5         0
+ERROR           0         1
+WARNING         3       131
+INFO            3         1
 
 -dashboard_data sync_crossings 
