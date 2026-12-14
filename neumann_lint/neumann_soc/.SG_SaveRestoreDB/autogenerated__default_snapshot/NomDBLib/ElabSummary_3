@@ -395,9 +395,9 @@ Elaborated Name: 'rom_ahb'
 ================================================================================
 
 Elaborated Name: 'rom1p1r'
-    (RTL Design Unit name: 'rom1p1r', rtl/peripherals/src/generic/mem/rom1p1r.sv:19)
+    (RTL Design Unit name: 'rom1p1r', synth/rtl_synth/rom1p1r_bootrom.sv:5)
      Parameters (Total: 3)
-         ADDR_WIDTH      = 10 (default: 8)
+         ADDR_WIDTH      = 10 (default: 10)
          DATA_WIDTH      = 32 (default: 32)
          PRELOAD_ENABLED = 0 (default: 0)
      Instances (Total: 1): neumann_soc.u_uncore.\bootrom.bootrom .memory 

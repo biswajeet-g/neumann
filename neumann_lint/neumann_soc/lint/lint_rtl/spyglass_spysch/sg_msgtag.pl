@@ -21,6 +21,6 @@ if(!defined $::spyInIspy || !$::spyInIspy)
 )
 );
 }
-spyMessageTagTestBenchmark(1187,"./neumann_lint/neumann_soc/lint/lint_rtl/spyglass.vdb");
+spyMessageTagTestBenchmark(150,"./neumann_lint/neumann_soc/lint/lint_rtl/spyglass.vdb");
 
 1;

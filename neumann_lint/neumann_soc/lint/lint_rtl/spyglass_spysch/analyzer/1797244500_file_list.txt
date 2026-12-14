@@ -7,7 +7,7 @@
 6 rtl/peripherals/src/generic/flop/flopr.sv
 7 rtl/peripherals/src/generic/flop/synchronizer.sv
 8 rtl/peripherals/src/generic/mem/ram1p1rwbe.sv
-9 rtl/peripherals/src/generic/mem/rom1p1r.sv
+9 synth/rtl_synth/rom1p1r_bootrom.sv
 10 rtl/peripherals/src/mmu/adrdec.sv
 11 rtl/peripherals/src/mmu/adrdecs.sv
 12 rtl/peripherals/src/uncore/ahbapbbridge.sv
