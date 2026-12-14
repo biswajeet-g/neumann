@@ -1,0 +1,62 @@
+read_file: info: using default project `spyglass-2.prj'
+set_option incdir { config }
+set_option incdir { rtl/peripherals/config/shared }
+set_option incdir { rtl/core }
+read_file -type hdl rtl/peripherals/src/cvw.sv
+read_file -type hdl rtl/peripherals/src/generic/mux.sv
+read_file -type hdl rtl/peripherals/src/generic/flop/flop.sv
+read_file -type hdl rtl/peripherals/src/generic/flop/flopen.sv
+read_file -type hdl rtl/peripherals/src/generic/flop/flopenl.sv
+read_file -type hdl rtl/peripherals/src/generic/flop/flopenr.sv
+read_file -type hdl rtl/peripherals/src/generic/flop/flopr.sv
+read_file -type hdl rtl/peripherals/src/generic/flop/synchronizer.sv
+read_file -type hdl rtl/peripherals/src/generic/mem/ram1p1rwbe.sv
+read_file -type hdl rtl/peripherals/src/generic/mem/rom1p1r.sv
+read_file -type hdl rtl/peripherals/src/mmu/adrdec.sv
+read_file -type hdl rtl/peripherals/src/mmu/adrdecs.sv
+read_file -type hdl rtl/peripherals/src/uncore/ahbapbbridge.sv
+read_file -type hdl rtl/peripherals/src/uncore/clint_apb.sv
+read_file -type hdl rtl/peripherals/src/uncore/plic_apb.sv
+read_file -type hdl rtl/peripherals/src/uncore/uartPC16550D.sv
+read_file -type hdl rtl/peripherals/src/uncore/uart_apb.sv
+read_file -type hdl rtl/peripherals/src/uncore/gpio_apb.sv
+read_file -type hdl rtl/peripherals/src/uncore/spi_fifo.sv
+read_file -type hdl rtl/peripherals/src/uncore/spi_controller.sv
+read_file -type hdl rtl/peripherals/src/uncore/spi_apb.sv
+read_file -type hdl rtl/peripherals/src/uncore/pwm_apb.sv
+read_file -type hdl rtl/peripherals/src/uncore/rom_ahb.sv
+read_file -type hdl rtl/peripherals/src/uncore/ram_ahb.sv
+read_file -type hdl rtl/peripherals/src/uncore/uncore.sv
+read_file -type hdl rtl/core/cluster_clock_gating.sv
+read_file -type hdl rtl/core/rv32i_alu.v
+read_file -type hdl rtl/core/rv32i_compressed_decoder.v
+read_file -type hdl rtl/core/rv32i_controller.v
+read_file -type hdl rtl/core/rv32i_cs_registers.v
+read_file -type hdl rtl/core/rv32i_debug_unit.v
+read_file -type hdl rtl/core/rv32i_decoder.v
+read_file -type hdl rtl/core/rv32i_ex_block.v
+read_file -type hdl rtl/core/rv32i_fetch_fifo.v
+read_file -type hdl rtl/core/rv32i_id_stage.v
+read_file -type hdl rtl/core/rv32i_if_stage.v
+read_file -type hdl rtl/core/rv32i_int_controller.v
+read_file -type hdl rtl/core/rv32i_load_store_unit.v
+read_file -type hdl rtl/core/rv32i_prefetch_buffer.v
+read_file -type hdl rtl/core/rv32i_register_file.v
+read_file -type hdl rtl/core/rv32i_core.v
+read_file -type hdl rtl/debug/uart_rx.v
+read_file -type hdl rtl/debug/uart_tx.v
+read_file -type hdl rtl/debug/uart_debug_unit.v
+read_file -type hdl rtl/sys/rst_sync.v
+read_file -type hdl rtl/sys/irq_enc.v
+read_file -type hdl rtl/bus/ebu3.sv
+read_file -type hdl rtl/bus/obi2ahb_i.v
+read_file -type hdl rtl/bus/obi2ahb_d.v
+read_file -type hdl rtl/top/neumann_soc.sv
+neumann_soc.fDetailed Error Trace
+--------------------
+
+  please save and close the current project before opening any new project
+      while executing
+  "new_project neumann_lint -force"
+
+Error: please save and close the current project before opening any new project

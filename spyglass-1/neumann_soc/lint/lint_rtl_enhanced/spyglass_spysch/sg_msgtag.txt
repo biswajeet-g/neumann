@@ -1,0 +1,266 @@
+39 "NoGenLabel-ML" 1
+"VCLINT_WDF_TAG"
+"34"
+40 "NoGenLabel-ML" 1
+"VCLINT_WDF_TAG"
+"44"
+41 "NoGenLabel-ML" 1
+"VCLINT_WDF_TAG"
+"54"
+42 "NoGenLabel-ML" 1
+"VCLINT_WDF_TAG"
+"101"
+43 "NoGenLabel-ML" 1
+"VCLINT_WDF_TAG"
+"183"
+44 "NoGenLabel-ML" 1
+"VCLINT_WDF_TAG"
+"66"
+45 "ReportPortInfo-ML" 1
+"VCLINT_WDF_TAG"
+"120"
+50 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_core@rv32i_core:ex_block@rv32i_ex_block:alu_i@rv32i_alu"
+51 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_core@rv32i_core:load_store@rv32i_load_store_unit"
+55 "AutomaticFuncTask-ML" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_dbg@uart_debug_unit"
+64 "W110" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\gpio.gpio @gpio_apb"
+86 "STARC05-2.8.1.3" 2
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["15@@139","15@@140"]
+91 "ImproperRangeIndex-ML" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\plic.plic @plic_apb"
+92 "ImproperRangeIndex-ML" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\plic.plic @plic_apb"
+101 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\uartgen.uart @uart_apb:uartPC@uartPC16550D"
+102 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\uartgen.uart @uart_apb:uartPC@uartPC16550D"
+103 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\uartgen.uart @uart_apb:uartPC@uartPC16550D"
+104 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\uartgen.uart @uart_apb:uartPC@uartPC16550D"
+105 "ImproperRangeIndex-ML" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\uartgen.uart @uart_apb:uartPC@uartPC16550D"
+110 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\spi.spi @spi_apb:txFIFO@spi_fifo"
+111 "W164a" 1
+"SPG_MSGTAG_HIERARCHY"
+":neumann_soc:u_uncore@uncore:\spi.spi @spi_apb:txFIFO@spi_fifo"
+2170 "STARC05-1.3.1.3" 2
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["34@@142","44@@92"]
+2171 "STARC05-1.3.1.3" 2
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["44@@92","45@@18"]
+-1 "AutomaticFuncTask-ML" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[1]
+"RULEGROUP"
+["morelint"]
+-1 "CMD_overloadrule01" 2
+"RULEGROUP"
+["Command-line read"]
+"BUILTIN"
+"1"
+-1 "DetectTopDesignUnits" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "ElabSummary" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "ImproperRangeIndex-ML" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[16]
+"RULEGROUP"
+["morelint"]
+-1 "NoGenLabel-ML" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[24]
+"RULEGROUP"
+["morelint"]
+-1 "ReportPortInfo-ML" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[28]
+"RULEGROUP"
+["morelint"]
+-1 "ReserveName" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[29]
+"RULEGROUP"
+["openmore/Basic_Coding_Practices"]
+-1 "STARC-2.3.4.3" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[36]
+"RULEGROUP"
+["starc/RTL_Description_Technique"]
+-1 "STARC05-1.1.1.1" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[37]
+"RULEGROUP"
+["starc2005/s05_Lexical_Rules","starc2005/s05_Naming/s05_Naming2","starc2005/Basic_Design_Constraint_05"]
+-1 "STARC05-1.3.1.3" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[39]
+"RULEGROUP"
+["starc2005/s05_Construct/s05_Construct1","starc2005/Basic_Design_Constraint_05"]
+-1 "STARC05-2.11.3.1" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[51]
+"RULEGROUP"
+["starc2005/s05_Construct/s05_Construct2","starc2005/RTL_Description_Technique_05"]
+-1 "STARC05-2.2.3.3" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[53]
+"RULEGROUP"
+["starc2005/s05_Quality/s05_Quality1","starc2005/RTL_Description_Technique_05"]
+-1 "STARC05-2.8.1.3" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[63]
+"RULEGROUP"
+["starc2005/s05_Elab_Rules","starc2005/s05_Quality/s05_Quality1","starc2005/RTL_Description_Technique_05"]
+-1 "SYNTH_5143" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "SYNTH_5166" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "UndrivenInTerm-ML" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[70]
+"RULEGROUP"
+["morelint/HangingNet-ML/Undriven-ML"]
+-1 "UndrivenNet-ML" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[71]
+"RULEGROUP"
+["morelint/HangingNet-ML/Undriven-ML"]
+-1 "W110" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[74]
+"RULEGROUP"
+["lint/width_rules_lint","lint/Lint_Elab_Rules","lint/Instance"]
+-1 "W123" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[78]
+"RULEGROUP"
+["lint/Lint_Elab_Rules","lint/Usage"]
+-1 "W164a" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[82]
+"RULEGROUP"
+["lint/width_rules_lint","lint/Lint_Elab_Rules","lint/Assign/W164"]
+-1 "W193" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[87]
+"RULEGROUP"
+["lint/Miscellaneous"]
+-1 "W216" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[90]
+"RULEGROUP"
+["lint/Usage"]
+-1 "W240" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[94]
+"RULEGROUP"
+["lint/Lint_Elab_Rules","lint/Usage"]
+-1 "W287a" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[98]
+"RULEGROUP"
+["lint/Lint_Elab_Rules","lint/Instance"]
+-1 "W391" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[113]
+"RULEGROUP"
+["lint/Lint_Clock"]
+-1 "W398" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[115]
+"RULEGROUP"
+["lint/Case"]
+-1 "W401" 3
+"TEMPLATE"
+["lint/lint_rtl_enhanced"]
+"RULE_ORDER"
+[116]
+"RULEGROUP"
+["lint/Lint_Clock"]
+-1 "WRN_1024" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"

@@ -43,22 +43,19 @@
 		<value>yes</value>
 	</env>
 	<env name="_ModuleTable002_">
-		<value>ICJzeW5vcHN5cy9jb21tb24iLAp3ViA9ICJNLip6ZmluYWwiLAp9LApbInN5bm9wc3lzL3NweWdsYXNzIl0gPSB7CmRlcFQgPSB7CmRlcEEgPSB7CnsKc24gPSAic3lub3BzeXMvY29tbW9uIiwKdmVyc2lvbiA9IHsKa2luZCA9ICJib29sIiwKdmFsdWUgPSB0cnVlLAp9LAp9LAp9LAp9LApmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOC5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9zcHlnbGFzcy9XLTIwMjQuMDktU1AyLTgiLApsb2FkT3JkZXIgPSA0LApwcm9wVCA9IHt9LApzdGFja0RlcHRoID0gMCwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOCIs</value>
+		<value>b3BzeXMvc3B5Z2xhc3MiXSA9IHsKZGVwVCA9IHsKZGVwQSA9IHsKewpzbiA9ICJzeW5vcHN5cy9jb21tb24iLAp2ZXJzaW9uID0gewpraW5kID0gImJvb2wiLAp2YWx1ZSA9IHRydWUsCn0sCn0sCn0sCn0sCmZuID0gIi9jYWQvbW9kdWxlZmlsZXMvc3lub3BzeXMvc3B5Z2xhc3MvVy0yMDI0LjA5LVNQMi04Lmx1YSIsCmZ1bGxOYW1lID0gInN5bm9wc3lzL3NweWdsYXNzL1ctMjAyNC4wOS1TUDItOCIsCmxvYWRPcmRlciA9IDIsCnByb3BUID0ge30sCnN0YWNrRGVwdGggPSAwLApzdGF0dXMgPSAiYWN0aXZlIiwKdXNlck5hbWUgPSAic3lub3BzeXMvc3B5Z2xhc3MiLAp3ViA9ICIqdy4qemZpbmFsLS4wMDAwMDIwMjQuMDAwMDAwMDA5LipzcC4wMDAwMDAwMDIuKnpmaW5hbC0u</value>
 	</env>
 	<env name="GUESTFISH_OUTPUT">
 		<value>\e[0m</value>
 	</env>
 	<env name="SSH_AUTH_SOCK">
-		<value>/run/user/5000/keyring/ssh</value>
+		<value>/tmp/cdsllab/ssh-XXXXXXm0INlZ/agent.1548749</value>
 	</env>
 	<env name="__LMOD_REF_COUNT_MODULEPATH">
 		<value>/cad/modulefiles:2;/etc/scl/modulefiles:2;/etc/modulefiles:1;/usr/share/modulefiles:1;/usr/share/modulefiles/Linux:1;/usr/share/modulefiles/Core:1;/usr/share/lmod/lmod/modulefiles/Core:1</value>
 	</env>
-	<env name="_ModuleTable005_">
-		<value>cy9MaW51eCIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzL0NvcmUiLCAiL3Vzci9zaGFyZS9sbW9kL2xtb2QvbW9kdWxlZmlsZXMvQ29yZSIsCn0sCnN5c3RlbUJhc2VNUEFUSCA9ICIvY2FkL21vZHVsZWZpbGVzOi9ldGMvc2NsL21vZHVsZWZpbGVzOi9jYWQvbW9kdWxlZmlsZXM6L2V0Yy9zY2wvbW9kdWxlZmlsZXM6L2V0Yy9tb2R1bGVmaWxlczovdXNyL3NoYXJlL21vZHVsZWZpbGVzOi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvTGludXg6L3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9Db3JlOi91c3Ivc2hhcmUvbG1vZC9sbW9kL21vZHVsZWZpbGVzL0NvcmUiLAp9Cg==</value>
-	</env>
 	<env name="SPYGLASS_IPC_SERVER_APP_INFO">
-		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@822</value>
+		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@969</value>
 	</env>
 	<env name="XMODIFIERS">
 		<value>@im=ibus</value>
@@ -66,20 +63,20 @@
 	<env name="DESKTOP_SESSION">
 		<value>gnome</value>
 	</env>
+	<env name="SSH_AGENT_PID">
+		<value>1548750</value>
+	</env>
 	<env name="LMOD_DIR">
 		<value>/usr/share/lmod/lmod/libexec</value>
 	</env>
 	<env name="SPYGLASS_SPYAUTH_FILE">
-		<value>/tmp/spyAuthFileList13653211796984822</value>
+		<value>/tmp/spyAuthFileList15569571797228969</value>
 	</env>
 	<env name="PWD">
 		<value>/home/cdsllab/23BECF84_Wintern/neumann</value>
 	</env>
 	<env name="SPYGLASS_IPC_SERVER_APP_PID">
-		<value>1365530</value>
-	</env>
-	<env name="VIVADO_HOME">
-		<value>/cad/xilinx/Vivado/2024.2</value>
+		<value>1557166</value>
 	</env>
 	<env name="XDG_SESSION_DESKTOP">
 		<value>gnome</value>
@@ -88,7 +85,7 @@
 		<value>cdsllab</value>
 	</env>
 	<env name="CMD_FILE_PATH">
-		<value>/tmp/cmdfile_1365321</value>
+		<value>/tmp/cmdfile_1556957</value>
 	</env>
 	<env name="XDG_SESSION_TYPE">
 		<value>x11</value>
@@ -97,7 +94,7 @@
 		<value>/usr/share/lmod/lmod</value>
 	</env>
 	<env name="SAVE_PATH">
-		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/cad/xilinx/Vivado/2024.2/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
 	</env>
 	<env name="MANPATH">
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/starc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/power_est/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/morelint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lowpower/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/lint/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/latch/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/erc/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/dft/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/constraints/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/clock/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/policies/auto-verify/sgtcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/multi-tcl/man:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/help_doc/man:/usr/share/lmod/lmod/share/man:/usr/share/man:</value>
@@ -127,10 +124,10 @@
 		<value>en_IN.UTF-8</value>
 	</env>
 	<env name="SPYGLASS_CHECKER_PID_FILE_VAR">
-		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@1365321822</value>
+		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@1556957969</value>
 	</env>
 	<env name="__LMOD_REF_COUNT_PATH">
-		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/cad/xilinx/Vivado/2024.2/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
 	</env>
 	<env name="__MODULES_SHARE_MANPATH">
 		<value>:1</value>
@@ -145,7 +142,7 @@
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4:::/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/lib/oa/Linux4::/usr/lib:/lib</value>
 	</env>
 	<env name="_ModuleTable_Sz_">
-		<value>5</value>
+		<value>4</value>
 	</env>
 	<env name="LANG">
 		<value/>
@@ -178,10 +175,7 @@
 		<value/>
 	</env>
 	<env name="GNOME_TERMINAL_SCREEN">
-		<value>/org/gnome/Terminal/screen/14cd35a7_05ce_40e6_b415_a503b3ceedbc</value>
-	</env>
-	<env name="XILINXD_LICENSE_FILE">
-		<value>2100@10.10.106.156</value>
+		<value>/org/gnome/Terminal/screen/d30a0e00_f162_417e_868d_f280c81c176d</value>
 	</env>
 	<env name="LMOD_VERSION">
 		<value>9.4.2</value>
@@ -189,11 +183,8 @@
 	<env name="SPYGLASS_DW_PATH">
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/dw_support</value>
 	</env>
-	<env name="__LMOD_REF_COUNT_LM_LICENSE_FILE">
-		<value>2100@10.10.106.156:1;27020@14.139.1.126:1</value>
-	</env>
 	<env name="_ModuleTable003_">
-		<value>CndWID0gIip3Lip6ZmluYWwtLjAwMDAwMjAyNC4wMDAwMDAwMDkuKnNwLjAwMDAwMDAwMi4qemZpbmFsLS4wMDAwMDAwMDguKnpmaW5hbCIsCn0sClsieGlsaW54L2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3hpbGlueC9jb21tb24ubHVhIiwKZnVsbE5hbWUgPSAieGlsaW54L2NvbW1vbiIsCmxvYWRPcmRlciA9IDEsCnByb3BUID0ge30sCnJlZl9jb3VudCA9IDEsCnN0YWNrRGVwdGggPSAxLApzdGF0dXMgPSAiYWN0aXZlIiwKdXNlck5hbWUgPSAieGlsaW54L2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsieGlsaW54L3ZpdmFkbyJdID0gewpkZXBUID0gewpkZXBBID0gewp7CnNuID0gInhpbGlueC9jb21tb24iLAp2ZXJzaW9uID0gewpraW5k</value>
+		<value>MDAwMDAwMDA4Lip6ZmluYWwiLAp9LAp9LAptcGF0aEEgPSB7CiIvY2FkL21vZHVsZWZpbGVzIiwgIi9ldGMvc2NsL21vZHVsZWZpbGVzIiwgIi9ldGMvbW9kdWxlZmlsZXMiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxlcyIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzL0xpbnV4IiwgIi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvQ29yZSIsICIvdXNyL3NoYXJlL2xtb2QvbG1vZC9tb2R1bGVmaWxlcy9Db3JlIiwKfSwKc3lzdGVtQmFzZU1QQVRIID0gIi9jYWQvbW9kdWxlZmlsZXM6L2V0Yy9zY2wvbW9kdWxlZmlsZXM6L2NhZC9tb2R1bGVmaWxlczovZXRjL3NjbC9tb2R1bGVmaWxlczovZXRjL21vZHVsZWZpbGVzOi91c3Ivc2hhcmUvbW9kdWxlZmlsZXM6L3Vzci9zaGFyZS9tb2R1</value>
 	</env>
 	<env name="MODULEPATH_ROOT">
 		<value>/usr/share/modulefiles</value>
@@ -223,13 +214,13 @@
 		<value>1</value>
 	</env>
 	<env name="GNOME_TERMINAL_SERVICE">
-		<value>:1.165</value>
+		<value>:1.196</value>
 	</env>
 	<env name="MODULES_RUN_QUARANTINE">
 		<value>LD_LIBRARY_PATH LD_PRELOAD</value>
 	</env>
 	<env name="LOADEDMODULES">
-		<value>xilinx/common:xilinx/vivado/2024.2:synopsys/common:synopsys/spyglass/W-2024.09-SP2-8</value>
+		<value>synopsys/common:synopsys/spyglass/W-2024.09-SP2-8</value>
 	</env>
 	<env name="DISPLAY">
 		<value>:1</value>
@@ -253,13 +244,13 @@
 		<value>ibus</value>
 	</env>
 	<env name="SPG_RANDOM">
-		<value>1365187</value>
+		<value>1556823</value>
 	</env>
 	<env name="_ModuleTable001_">
-		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IDcyMDAuMCwKY19zaG9ydFRpbWUgPSAwLjA3NTMyNjkxOTU1NTY2NCwKZGVwdGhUID0ge30sCmZhbWlseSA9IHsKc3lub3BzeXNfc3B5Z2xhc3MgPSAic3lub3BzeXMvc3B5Z2xhc3MiLAp4aWxpbnhfdml2YWRvID0gInhpbGlueC92aXZhZG8iLAp9LAptVCA9IHsKWyJzeW5vcHN5cy9jb21tb24iXSA9IHsKZm4gPSAiL2NhZC9tb2R1bGVmaWxlcy9zeW5vcHN5cy9jb21tb24ubHVhIiwKZnVsbE5hbWUgPSAic3lub3BzeXMvY29tbW9uIiwKbG9hZE9yZGVyID0gMywKcHJvcFQgPSB7fSwKcmVmX2NvdW50ID0gMSwKc3RhY2tEZXB0aCA9IDEsCnN0YXR1cyA9ICJhY3RpdmUiLAp1c2VyTmFtZSA9</value>
+		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IGZhbHNlLApjX3Nob3J0VGltZSA9IGZhbHNlLApkZXB0aFQgPSB7fSwKZmFtaWx5ID0gewpzeW5vcHN5c19zcHlnbGFzcyA9ICJzeW5vcHN5cy9zcHlnbGFzcyIsCn0sCm1UID0gewpbInN5bm9wc3lzL2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL2NvbW1vbi5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9jb21tb24iLApsb2FkT3JkZXIgPSAxLApwcm9wVCA9IHt9LApyZWZfY291bnQgPSAxLApzdGFja0RlcHRoID0gMSwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsic3lu</value>
 	</env>
 	<env name="LM_LICENSE_FILE">
-		<value>2100@10.10.106.156:27020@14.139.1.126</value>
+		<value>27020@14.139.1.126</value>
 	</env>
 	<env name="SKIP_PLATFORM_CHECK">
 		<value>1</value>
@@ -276,14 +267,8 @@
 	<env name="SPG_INTRNL_INVCN">
 		<value>1</value>
 	</env>
-	<env name="LMOD_FAMILY_XILINX_VIVADO_VERSION">
-		<value>2024.2</value>
-	</env>
 	<env name="_ModuleTable004_">
-		<value>ID0gImJvb2wiLAp2YWx1ZSA9IHRydWUsCn0sCn0sCn0sCn0sCmZuID0gIi9jYWQvbW9kdWxlZmlsZXMveGlsaW54L3ZpdmFkby8yMDI0LjIubHVhIiwKZnVsbE5hbWUgPSAieGlsaW54L3ZpdmFkby8yMDI0LjIiLApsb2FkT3JkZXIgPSAyLApwcm9wVCA9IHt9LApzdGFja0RlcHRoID0gMCwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInhpbGlueC92aXZhZG8vMjAyNC4yIiwKd1YgPSAiMDAwMDAyMDI0LjAwMDAwMDAwMi4qemZpbmFsIiwKfSwKfSwKbXBhdGhBID0gewoiL2NhZC9tb2R1bGVmaWxlcyIsICIvZXRjL3NjbC9tb2R1bGVmaWxlcyIsICIvZXRjL21vZHVsZWZpbGVzIiwgIi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxl</value>
-	</env>
-	<env name="LMOD_FAMILY_XILINX_VIVADO">
-		<value>xilinx/vivado</value>
+		<value>bGVmaWxlcy9MaW51eDovdXNyL3NoYXJlL21vZHVsZWZpbGVzL0NvcmU6L3Vzci9zaGFyZS9sbW9kL2xtb2QvbW9kdWxlZmlsZXMvQ29yZSIsCn0K</value>
 	</env>
 	<env name="S_COLORS">
 		<value>auto</value>
@@ -307,7 +292,7 @@
 		<value>x11</value>
 	</env>
 	<env name="PATH">
-		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/scripts:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/bin/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/cad/xilinx/Vivado/2024.2/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
+		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/scripts:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/../dotty/bin/Linux4:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/obj:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin::/usr/local/bin:/usr/bin:/bin:/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:/home/cdsllab/.local/bin:/home/cdsllab/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin</value>
 	</env>
 	<env name="MODULEPATH">
 		<value>/cad/modulefiles:/etc/scl/modulefiles:/etc/modulefiles:/usr/share/modulefiles:/usr/share/modulefiles/Linux:/usr/share/modulefiles/Core:/usr/share/lmod/lmod/modulefiles/Core</value>
@@ -316,7 +301,7 @@
 		<value>gnome</value>
 	</env>
 	<env name="_LMFILES_">
-		<value>/cad/modulefiles/xilinx/common.lua:/cad/modulefiles/xilinx/vivado/2024.2.lua:/cad/modulefiles/synopsys/common.lua:/cad/modulefiles/synopsys/spyglass/W-2024.09-SP2-8.lua</value>
+		<value>/cad/modulefiles/synopsys/common.lua:/cad/modulefiles/synopsys/spyglass/W-2024.09-SP2-8.lua</value>
 	</env>
 	<env name="DBUS_SESSION_BUS_ADDRESS">
 		<value>unix:path=/run/user/5000/bus</value>
@@ -331,7 +316,7 @@
 		<value>/tmp</value>
 	</env>
 	<env name="OLDPWD">
-		<value>/home/cdsllab/23BECF84_Wintern</value>
+		<value>/home/cdsllab/23BECF84_Wintern/neumann/rtl</value>
 	</env>
 	<env name="MODULES_CMD">
 		<value>/usr/share/Modules/libexec/modulecmd.tcl</value>
@@ -413,15 +398,20 @@
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/policy_data/spyglass/design_read</value>
 	</env>
 </ENVVAR>
-<ENVFILE>./spyglass-1/Design_Read//.sg.env</ENVFILE>
+<ENVFILE>./spyglass-1/neumann_soc/Design_Read//.sg.env</ENVFILE>
 <SPG_VERSION>SpyGlass_vW-2024.09-SP2-8</SPG_VERSION>
 <MACHINE name="cdsl19.cdsl.iitbbs.ac.in" version="#1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024"/>
 <Options>
 	<Opt name="--template_info">
 		<value>Design_Read</value>
 	</Opt>
+	<Opt name="+incdir">
+		<value>config</value>
+		<value>rtl/peripherals/config/shared</value>
+		<value>rtl/core</value>
+	</Opt>
 	<Opt name="-lib">
-		<value>WORK=&gt;./spyglass-1/WORK</value>
+		<value>WORK=&gt;./spyglass-1/neumann_soc/WORK</value>
 		<value>SYNOPSYS=&gt;/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/vhdl_libs/Linux4/SYNOPSYS</value>
 	</Opt>
 	<Opt name="-m">
@@ -439,64 +429,63 @@
 	<Opt name="-template">
 		<value>Design_Read</value>
 	</Opt>
+	<Opt name="-top">
+		<value>neumann_soc</value>
+	</Opt>
 	<Opt name="-verilog_files">
-		<value>forlints/rtl_files/rst_sync.v</value>
-		<value>forlints/rtl_files/rv32i_alu.v</value>
-		<value>forlints/rtl_files/rv32i_compressed_decoder.v</value>
-		<value>forlints/rtl_files/rv32i_controller.v</value>
-		<value>forlints/rtl_files/rv32i_core.v</value>
-		<value>forlints/rtl_files/rv32i_debug_unit.v</value>
-		<value>forlints/rtl_files/rv32i_cs_registers.v</value>
-		<value>forlints/rtl_files/rv32i_register_file.v</value>
-		<value>forlints/rtl_files/rv32i_prefetch_buffer.v</value>
-		<value>forlints/rtl_files/rv32i_load_store_unit.v</value>
-		<value>forlints/rtl_files/uart_debug_unit.v</value>
-		<value>forlints/rtl_files/rv32i_int_controller.v</value>
-		<value>forlints/rtl_files/rv32i_if_stage.v</value>
-		<value>forlints/rtl_files/rv32i_id_stage.v</value>
-		<value>forlints/rtl_files/rv32i_fetch_fifo.v</value>
-		<value>forlints/rtl_files/rv32i_decoder.v</value>
-		<value>forlints/rtl_files/uart_rx.v</value>
-		<value>forlints/rtl_files/uart_tx.v</value>
-		<value>forlints/rtl_files/obi2ahb_d.v</value>
-		<value>forlints/rtl_files/irq_enc.v</value>
-		<value>forlints/rtl_files/obi2ahb_i.v</value>
-		<value>forlints/rtl_files/adrdec.sv</value>
-		<value>forlints/rtl_files/adrdecs.sv</value>
-		<value>forlints/rtl_files/ahbapbbridge.sv</value>
-		<value>forlints/rtl_files/clint_apb.sv</value>
-		<value>forlints/rtl_files/cluster_clock_gating.sv</value>
-		<value>forlints/rtl_files/rv32i_ex_block.v</value>
-		<value>forlints/rtl_files/spi_apb.sv</value>
-		<value>forlints/rtl_files/spi_controller.sv</value>
-		<value>forlints/rtl_files/spi_fifo.sv</value>
-		<value>forlints/rtl_files/synchronizer.sv</value>
-		<value>forlints/rtl_files/uart_apb.sv</value>
-		<value>forlints/rtl_files/uartPC16550D.sv</value>
-		<value>forlints/rtl_files/uncore.sv</value>
-		<value>forlints/rtl_files/cvw.sv</value>
-		<value>forlints/rtl_files/ebu3.sv</value>
-		<value>forlints/rtl_files/flop.sv</value>
-		<value>forlints/rtl_files/flopen.sv</value>
-		<value>forlints/rtl_files/flopenl.sv</value>
-		<value>forlints/rtl_files/flopenr.sv</value>
-		<value>forlints/rtl_files/flopr.sv</value>
-		<value>forlints/rtl_files/gpio_apb.sv</value>
-		<value>forlints/rtl_files/neumann_soc.sv</value>
-		<value>forlints/rtl_files/plic_apb.sv</value>
-		<value>forlints/rtl_files/pwm_apb.sv</value>
-		<value>forlints/rtl_files/ram1p1rwbe.sv</value>
-		<value>forlints/rtl_files/ram1p1rwbe_64x22.sv</value>
-		<value>forlints/rtl_files/ram1p1rwbe_64x44.sv</value>
-		<value>forlints/rtl_files/ram1p1rwbe_64x128.sv</value>
-		<value>forlints/rtl_files/ram_ahb.sv</value>
-		<value>forlints/rtl_files/rom1p1r.sv</value>
-		<value>forlints/rtl_files/rom1p1r_128x32.sv</value>
-		<value>forlints/rtl_files/rom1p1r_128x64.sv</value>
-		<value>forlints/rtl_files/rom_ahb.sv</value>
+		<value>rtl/peripherals/src/cvw.sv</value>
+		<value>rtl/peripherals/src/generic/mux.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flop.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopen.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopenl.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopenr.sv</value>
+		<value>rtl/peripherals/src/generic/flop/flopr.sv</value>
+		<value>rtl/peripherals/src/generic/flop/synchronizer.sv</value>
+		<value>rtl/peripherals/src/generic/mem/ram1p1rwbe.sv</value>
+		<value>rtl/peripherals/src/generic/mem/rom1p1r.sv</value>
+		<value>rtl/peripherals/src/mmu/adrdec.sv</value>
+		<value>rtl/peripherals/src/mmu/adrdecs.sv</value>
+		<value>rtl/peripherals/src/uncore/ahbapbbridge.sv</value>
+		<value>rtl/peripherals/src/uncore/clint_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/plic_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/uartPC16550D.sv</value>
+		<value>rtl/peripherals/src/uncore/uart_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/gpio_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_fifo.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_controller.sv</value>
+		<value>rtl/peripherals/src/uncore/spi_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/pwm_apb.sv</value>
+		<value>rtl/peripherals/src/uncore/rom_ahb.sv</value>
+		<value>rtl/peripherals/src/uncore/ram_ahb.sv</value>
+		<value>rtl/peripherals/src/uncore/uncore.sv</value>
+		<value>rtl/core/cluster_clock_gating.sv</value>
+		<value>rtl/core/rv32i_alu.v</value>
+		<value>rtl/core/rv32i_compressed_decoder.v</value>
+		<value>rtl/core/rv32i_controller.v</value>
+		<value>rtl/core/rv32i_cs_registers.v</value>
+		<value>rtl/core/rv32i_debug_unit.v</value>
+		<value>rtl/core/rv32i_decoder.v</value>
+		<value>rtl/core/rv32i_ex_block.v</value>
+		<value>rtl/core/rv32i_fetch_fifo.v</value>
+		<value>rtl/core/rv32i_id_stage.v</value>
+		<value>rtl/core/rv32i_if_stage.v</value>
+		<value>rtl/core/rv32i_int_controller.v</value>
+		<value>rtl/core/rv32i_load_store_unit.v</value>
+		<value>rtl/core/rv32i_prefetch_buffer.v</value>
+		<value>rtl/core/rv32i_register_file.v</value>
+		<value>rtl/core/rv32i_core.v</value>
+		<value>rtl/debug/uart_rx.v</value>
+		<value>rtl/debug/uart_tx.v</value>
+		<value>rtl/debug/uart_debug_unit.v</value>
+		<value>rtl/sys/rst_sync.v</value>
+		<value>rtl/sys/irq_enc.v</value>
+		<value>rtl/bus/ebu3.sv</value>
+		<value>rtl/bus/obi2ahb_i.v</value>
+		<value>rtl/bus/obi2ahb_d.v</value>
+		<value>rtl/top/neumann_soc.sv</value>
 	</Opt>
 	<Opt name="--stime">
-		<value>03:57:02 PM on Dec 11 2026</value>
+		<value>11:46:09 AM on Dec 14 2026</value>
 	</Opt>
 	<Opt name="-blackboxdir">
 		<value>inout</value>
@@ -508,10 +497,10 @@
 		<value>0</value>
 	</Opt>
 	<Opt name="-logfile">
-		<value>./spyglass-1/Design_Read/spyglass.log</value>
+		<value>./spyglass-1/neumann_soc/Design_Read/spyglass.log</value>
 	</Opt>
 	<Opt name="-mthresh">
-		<value>4096</value>
+		<value>200000</value>
 	</Opt>
 	<Opt name="-projectwdir">
 		<value>./spyglass-1</value>
@@ -523,10 +512,10 @@
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/auxi/policy_data/spyglass/design_read</value>
 	</Opt>
 	<Opt name="-vdbfile">
-		<value>./spyglass-1/Design_Read/spyglass.vdb</value>
+		<value>./spyglass-1/neumann_soc/Design_Read/spyglass.vdb</value>
 	</Opt>
 	<Opt name="-wdir">
-		<value>./spyglass-1/Design_Read</value>
+		<value>./spyglass-1/neumann_soc/Design_Read</value>
 	</Opt>
 	<Opt name="-work">
 		<value>WORK</value>
@@ -540,6 +529,9 @@
 	<Opt name="-batch">
 		<value>yes</value>
 	</Opt>
+	<Opt name="-enableSV09">
+		<value>yes</value>
+	</Opt>
 	<Opt name="-inferblackbox">
 		<value>yes</value>
 	</Opt>
@@ -550,22 +542,18 @@
 		<value>yes</value>
 	</Opt>
 </Options>
-<TOP_MODULE/>
+<TOP_MODULE>neumann_soc</TOP_MODULE>
 <GOAL_NAME>Design_Read</GOAL_NAME>
 <FILES/>
-<SPG_LOG>./spyglass-1/Design_Read/spyglass.log</SPG_LOG>
+<SPG_LOG>./spyglass-1/neumann_soc/Design_Read/spyglass.log</SPG_LOG>
 <CMD_STRING> -batch -project spyglass-1.prj -designread  -64bit</CMD_STRING>
 <BlackBox/>
-<REPORTS>
-	<Report name="moresimple">
-		<value>./spyglass-1/Design_Read/spyglass_reports/moresimple.rpt</value>
-	</Report>
-	<Report/>
-	<Report name="no_msg_reporting_rules">
-		<value>./spyglass-1/Design_Read/spyglass_reports/no_msg_reporting_rules.rpt</value>
-	</Report>
-</REPORTS>
-<PEAK_MEMORY>2342616</PEAK_MEMORY>
+<WAIVER_COUNT>
+	<Applied>0</Applied>
+	<Reduntant>0</Reduntant>
+	<Viol_Waived>0</Viol_Waived>
+</WAIVER_COUNT>
+<PEAK_MEMORY>2409708</PEAK_MEMORY>
 <Parameters>
 	<Param name="-allow_clock_on_output_port">
 		<DefaultValue>no</DefaultValue>
@@ -653,38 +641,37 @@
 	</Param>
 </Parameters>
 <RULES>
-	<Rule name="INFO_1017">
+	<Rule name="WRN_1024">
+		<Time>0</Time>
+		<Memory>0</Memory>
+		<Count>2</Count>
+	</Rule>
+	<Rule name="ElabSummary">
 		<Time>0</Time>
 		<Memory>0</Memory>
 		<Count>1</Count>
 	</Rule>
-	<Rule name="STX_VE_776">
+	<Rule name="DetectTopDesignUnits">
 		<Time>0</Time>
 		<Memory>0</Memory>
-		<Count>3</Count>
-	</Rule>
-	<Rule name="STX_VE_533">
-		<Time>0</Time>
-		<Memory>0</Memory>
-		<Count>167</Count>
-	</Rule>
-	<Rule name="STX_VE_485">
-		<Time>0</Time>
-		<Memory>0</Memory>
-		<Count>10</Count>
-	</Rule>
-	<Rule name="STX_VE_481">
-		<Time>0</Time>
-		<Memory>0</Memory>
-		<Count>20</Count>
+		<Count>1</Count>
 	</Rule>
 </RULES>
 <RUN_MODE/>
+<REPORTS>
+	<Report name="moresimple">
+		<value>./spyglass-1/neumann_soc/Design_Read/spyglass_reports/moresimple.rpt</value>
+	</Report>
+	<Report/>
+	<Report name="no_msg_reporting_rules">
+		<value>./spyglass-1/neumann_soc/Design_Read/spyglass_reports/no_msg_reporting_rules.rpt</value>
+	</Report>
+</REPORTS>
 <VIOL_SUMMARY>
-	<FATAL>200</FATAL>
+	<FATAL>0</FATAL>
 	<ERROR>0</ERROR>
-	<WARNING>0</WARNING>
-	<INFO>1</INFO>
+	<WARNING>2</WARNING>
+	<INFO>2</INFO>
 </VIOL_SUMMARY>
-<Exit_code>6</Exit_code>
-<Total_time>357</Total_time>
+<Exit_code>0</Exit_code>
+<Total_time>82</Total_time>
