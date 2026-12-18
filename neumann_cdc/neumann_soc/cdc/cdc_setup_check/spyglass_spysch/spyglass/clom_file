@@ -10,6 +10,7 @@ Option          Value             Origin  File                           LineNo
                 rtl/core          CmdLine -                              -
 --goal_info     cdc/cdc_setup_check@ CmdLine -                              -
 --strict_sgdc_check <ON>              Config  $SPYGLASS_HOME/.spyglass.setup 40
+-awl            neumann_lint2.awl CmdLine -                              -
 -batch          <ON>              CmdLine -                              -
 -dbdir          ./neumann_cdc/neumann_soc/.SG_SaveRestoreDB CmdLine -                              -
 -enableSV09     <ON>              CmdLine -                              -
@@ -62,7 +63,7 @@ Option          Value             Origin  File                           LineNo
                 Clock_info01      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 134
                 Reset_info01      CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 136
 -sdc_generate_cfp yes               CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 69
--sgdc           neumann_cdc.sgdc  CmdLine -                              -
+-sgdc           neumann_cdc2.sgdc CmdLine -                              -
 -sortmethod     du                Config  $SPYGLASS_HOME/.spyglass.setup 27
 -template       cdc/cdc_setup_check CmdLine -                              -
 -templatedir    /cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff CmdLine -                              -
@@ -133,6 +134,9 @@ VALUE -- +use_multi_arc
 VALUE -- yes
 (KNOWN_PARAM)
 -handle_combo_arc CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 70
+VALUE -- yes
+(KNOWN_PARAM)
+-handle_large_bus CmdLine -                              -
 VALUE -- yes
 (KNOWN_PARAM)
 -hier_wild_card CmdFile $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff/cdc/cdc_setup_check.spq 68

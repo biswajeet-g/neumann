@@ -1,0 +1,14 @@
+SpyGlass DashBoard,,,,,,,,,,,,,, 
+Created: Fri Dec 18 10:42:17 IST 2026 by cdsllab,,,,,,,,,,,,,, 
+neumann_soc,,,,,,,,,,,
+,Category,Run status,Design objective,,,,,Success criteria,Pass/Fail status,Graph
+,Summary,Not completed,,,,,,Failed objectives = 0,Pass
+,CDC,Completed,Synchronization coverage = 100% (3/3),,,,,,Synchronization coverage = 100%,Pass
+
+,Quality goals,Run status,Unresolved Messages,,,Waived Messages,,Success criteria,Pass/Fail status,Graph
+,,,FATAL,ERROR,WARNING,ERROR,WARNING,,,,
+,Summary,Completed,0,0,6,0,10,Failed goals = 0,Pass
+,cdc/cdc_setup_check::,Completed,0,0,3,0,5, Fatal =0; Error =0,Pass
+,cdc/cdc_verify_struct::,Completed,0,0,3,0,5, Fatal =0; Error =0,Pass
+
+ Note: The SpyGlass configuration file used to collect data for this report is: /tmp/config_1865501,,,,,,,,,,,,,,

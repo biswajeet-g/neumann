@@ -1,103 +1,103 @@
-9 "Setup_port01" 1
-"SETUP_PORT_SS_SCH"
-1
-10 "Setup_port01" 3
-"SG_MULTILINE_PROPERTY"
-1
-"SG_MULTILINE_MSGTAG"
-["53@@5"]
-"SETUP_PORT_SDC_TAG"
-2
 11 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-3
+1
 12 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@14"]
+["54@@5"]
 "SETUP_PORT_SDC_TAG"
-4
+2
 13 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-5
+3
 14 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@26"]
+["54@@14"]
 "SETUP_PORT_SDC_TAG"
-6
+4
 15 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-7
+5
 16 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@19"]
+["54@@26"]
 "SETUP_PORT_SDC_TAG"
-8
+6
 17 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-9
+7
 18 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@19"]
+["54@@19"]
 "SETUP_PORT_SDC_TAG"
-10
+8
 19 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-11
+9
 20 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@19"]
+["54@@19"]
 "SETUP_PORT_SDC_TAG"
-12
+10
 21 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-13
+11
 22 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@23"]
+["54@@19"]
 "SETUP_PORT_SDC_TAG"
-14
+12
 23 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-15
+13
 24 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@23"]
+["54@@23"]
 "SETUP_PORT_SDC_TAG"
-16
-26 "Setup_port01" 1
+14
+25 "Setup_port01" 1
 "SETUP_PORT_SS_SCH"
-17
-27 "Setup_port01" 3
+15
+26 "Setup_port01" 3
 "SG_MULTILINE_PROPERTY"
 1
 "SG_MULTILINE_MSGTAG"
-["53@@11"]
+["54@@23"]
+"SETUP_PORT_SDC_TAG"
+16
+28 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+17
+29 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@11"]
 "SETUP_PORT_SDC_TAG"
 18
-28 "Setup_port01" 1
+30 "Setup_port01" 1
 "Open_Sp_Sheet"
 ["./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/clock-reset/Setup_port01/neumann_soc.csv"]
-60 "Reset_info01" 1
+62 "Reset_info01" 1
 "RESET_INFO_01_SS_SCH"
 1
-61 "Reset_info01" 1
+63 "Reset_info01" 1
 "RESET_INFO_01_SS_SCH"
 3
-62 "Reset_info01" 1
+64 "Reset_info01" 1
 "RESET_INFO_01_SS_SCH"
 2
 -1 "Clock_info01" 3
@@ -188,5 +188,15 @@
 -1 "WRN_1024" 2
 "RULEGROUP"
 ["Design Read"]
+"BUILTIN"
+"1"
+-1 "checkCMD_unknown" 2
+"RULEGROUP"
+["Command-line read"]
+"BUILTIN"
+"1"
+-1 "checkCMD_unused_param01" 2
+"RULEGROUP"
+["Command-line read"]
 "BUILTIN"
 "1"

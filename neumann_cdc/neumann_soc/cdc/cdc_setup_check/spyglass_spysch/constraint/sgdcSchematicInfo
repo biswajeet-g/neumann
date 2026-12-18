@@ -4,7 +4,7 @@
 
 ##File_ID::1
 
-##File_Name::neumann_cdc.sgdc@@Design_Unit::neumann_soc
+##File_Name::neumann_cdc2.sgdc@@Design_Unit::neumann_soc
 ##Pattern::clk_i@@Line_no::5@@Delim::%@@%neumann_soc.clk_i%
 ##Line_no::5@@port@@neumann_soc.clk_i
 ##Pattern::rst_ni@@Line_no::11@@Delim::%@@%neumann_soc.rst_ni%

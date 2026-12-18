@@ -1,0 +1,15 @@
+-1 "CMD_top" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "checkCMD_unknown" 2
+"RULEGROUP"
+["Command-line read"]
+"BUILTIN"
+"1"
+-1 "checkCMD_unused_param01" 2
+"RULEGROUP"
+["Command-line read"]
+"BUILTIN"
+"1"

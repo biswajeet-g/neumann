@@ -1,0 +1,37 @@
+4@@1@@neumann_soc.u_uncore.\uartgen.uart .uartPC.inputsync.mid[4]@@"neumann_soc.clk_i"@@neumann_soc.uart_rx_i@@"v_ext"@@Conventional multi-flop for metastability technique
+4@@2@@neumann_soc.u_uncore.\gpio.gpio .inputsync.mid[31:0]@@"neumann_soc.clk_i"@@neumann_soc.gpio_i[31:0]@@"v_ext"@@Conventional multi-flop for metastability technique
+4@@3@@neumann_soc.u_dbg.u_rx.rx_d@@"neumann_soc.clk_i"@@neumann_soc.dbg_rx_i@@"v_ext"@@Conventional multi-flop for metastability technique
+3@@1@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@2@@0
+3@@3@@0

@@ -6,8 +6,8 @@
                           <design_objectives> 
 </design_objectives> 
 <quality_goals>
-<goal name="lint/lint_rtl" header_link="dashboard_data_files/lint-lint_rtl.xml" pass_status="Pass" cell_link="dashboard_data_files/neumann_soc_lint-lint_rtl-trend.xml" date_time="12/14/2026 (16:05)"/>
+<goal name="lint/lint_rtl" header_link="dashboard_data_files/lint-lint_rtl.xml" pass_status="Pass" cell_link="dashboard_data_files/neumann_soc_lint-lint_rtl-trend.xml" date_time="12/14/2026 (17:24)"/>
  </quality_goals>
-<oldest_update>12/14/2026 (16:05) </oldest_update>
+<oldest_update>12/14/2026 (17:24) </oldest_update>
                 </module> 
 </modules>

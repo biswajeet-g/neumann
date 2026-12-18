@@ -1,9 +1,9 @@
 ##spyglass_version: SpyGlass_vW-2024.09-SP2-8
-##date: Mon Dec 14 16:39:53 2026
+##date: Fri Dec 18 10:40:06 2026
 ##user: cdsllab
 ##cwd: /home/cdsllab/23BECF84_Wintern/neumann
 ##lang: verilog+vhdl
-##args: -mSpyGlass::Compatibility::v2_7_3 -mSpyGlass::Compatibility::v2_7_3 -mSpyGlass::Compatibility::v2_7_3 -lib WORK ./neumann_cdc/neumann_soc/WORK -batch -nl -top 'neumann_soc' -sgdc 'neumann_cdc.sgdc' -wdir './neumann_cdc/neumann_soc/cdc/cdc_setup_check' -dbdir './neumann_cdc/neumann_soc/.SG_SaveRestoreDB' -mixed -rules='Clock_info03a,Clock_info05,Clock_info05b,Ac_resetvalue01,Reset_info09a,Clock_converge01,Ar_converge01,Reset_check03,Reset_check11,Reset_check12,Clock_info03b,Clock_info03c,Setup_port01,Setup_blackbox01,Clock_check10,Clock_info15,Ar_syncrst_setupcheck01,Info_Case_Analysis,Clock_info05c,FalsePathSetup,Setup_library01,Clock_info01,Reset_info01' -mthresh '200000' +incdir+config+ +incdir+rtl/peripherals/config/shared+ +incdir+rtl/core+ -policy='clock-reset' -enableSV09 --goal_info 'cdc/cdc_setup_check@' -projectwdir './neumann_cdc' -templatedir '/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff' -ignorerules='QualifierSetup' --template_info 'cdc/cdc_setup_check' -overloadrules 'Clock_info03a+severity=Error,Clock_info05+severity=Error,Clock_info05a+severity=Error,Clock_info05b+severity=Error,Ac_resetvalue01+severity=Error,Reset_info09a+severity=Error,Clock_converge01+severity=Error,Reset_check03+severity=Error,Reset_check11+severity=Error,Reset_check12+severity=Error+msgLabel=NORMAL_WARNING,Reset_check12+severity=Info+msgLabel=CORNER_WARNING,Clock_info03c+severity=Error' -use_advcdc_features -sdc_generate_cfp 'yes' -enable_save_restore -enable_const_prop_thru_seq -enable_save_restore_builtin 'true' -cdc_reduce_pessimism='+use_multi_arc' -enable_debug_data=yes -handle_combo_arc=yes -hier_wild_card=no -use_inferred_abstract_port=yes -64bit 
+##args: -mSpyGlass::Compatibility::v2_7_3 -mSpyGlass::Compatibility::v2_7_3 -mSpyGlass::Compatibility::v2_7_3 -lib WORK ./neumann_cdc/neumann_soc/WORK -batch -nl -awl 'neumann_lint2.awl' -top 'neumann_soc' -sgdc 'neumann_cdc2.sgdc' -wdir './neumann_cdc/neumann_soc/cdc/cdc_setup_check' -dbdir './neumann_cdc/neumann_soc/.SG_SaveRestoreDB' -mixed -rules='Clock_info03a,Clock_info05,Clock_info05b,Ac_resetvalue01,Reset_info09a,Clock_converge01,Ar_converge01,Reset_check03,Reset_check11,Reset_check12,Clock_info03b,Clock_info03c,Setup_port01,Setup_blackbox01,Clock_check10,Clock_info15,Ar_syncrst_setupcheck01,Info_Case_Analysis,Clock_info05c,FalsePathSetup,Setup_library01,Clock_info01,Reset_info01' -mthresh '200000' +incdir+config+ +incdir+rtl/peripherals/config/shared+ +incdir+rtl/core+ -policy='clock-reset' -enableSV09 --goal_info 'cdc/cdc_setup_check@' -projectwdir './neumann_cdc' -templatedir '/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff' -ignorerules='QualifierSetup' --template_info 'cdc/cdc_setup_check' -overloadrules 'Clock_info03a+severity=Error,Clock_info05+severity=Error,Clock_info05a+severity=Error,Clock_info05b+severity=Error,Ac_resetvalue01+severity=Error,Reset_info09a+severity=Error,Clock_converge01+severity=Error,Reset_check03+severity=Error,Reset_check11+severity=Error,Reset_check12+severity=Error+msgLabel=NORMAL_WARNING,Reset_check12+severity=Info+msgLabel=CORNER_WARNING,Clock_info03c+severity=Error' -use_advcdc_features -sdc_generate_cfp 'yes' -enable_save_restore -enable_const_prop_thru_seq -enable_save_restore_builtin 'true' -handle_large_bus=yes -cdc_reduce_pessimism='+use_multi_arc' -enable_debug_data=yes -handle_combo_arc=yes -hier_wild_card=no -use_inferred_abstract_port=yes -64bit 
 ##verbosity level: 2
 ##spysch_dirname: ./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_spysch
 ##vdb_delimiter: @@
@@ -1544,6 +1544,8 @@
 #severity Data               Audits       DATA      -1
 #severity Info               Audits       INFO      -1
 
+checkCMD_unknown@@UnrecognizedOption@@Warning@@N.A.@@0@@1@@10@@Unrecognized Argument 'handle_large_bus' has been ignored
+checkCMD_unused_param01@@UnusedOption@@Warning@@N.A.@@0@@1@@10@@Parameter '-handle_large_bus' has been ignored as none of the dependent rules are enabled
 WRN_1024@@WRN_1024@@Warning@@rtl/peripherals/config/shared/config-shared.vh@@120@@1@@1000@@unsigned argument 'FLEN' passed to $unsigned system function call
 ##sde_property: violation -ruleLang 1 
 WRN_1024@@WRN_1024@@Warning@@rtl/peripherals/config/shared/config-shared.vh@@120@@1@@1000@@unsigned argument 'XLEN' passed to $unsigned system function call
@@ -1603,7 +1605,7 @@ ElabSummary@@ElabSummary@@Info@@./neumann_cdc/neumann_soc/cdc/cdc_setup_check/sp
 ##sde_property: file rtl/bus/obi2ahb_i.v -id 48 -inactiveList slc 1 31 1 slc 38 38 1 mlc 40 42 40 0 slc 40 40 1 mlc 42 41 42 0 slc 48 48 1 slc 53 53 1 slc 56 56 1 slc 59 59 1 slc 66 68 1 slc 78 79 1
 ##sde_property: file rtl/bus/obi2ahb_d.v -id 49 -inactiveList slc 1 43 1 slc 50 50 1 mlc 52 42 52 0 slc 52 52 1 mlc 54 41 54 0 slc 63 63 1 slc 71 71 1 slc 74 74 1 slc 77 78 1 slc 85 85 1 slc 87 87 1 slc 89 89 1 slc 98 98 1 slc 102 102 1 slc 137 137 1
 ##sde_property: file rtl/top/neumann_soc.sv -id 50 -include config/config.vh rtl/peripherals/config/shared/parameter-defs.vh -inactiveList slc 1 26 1 slc 28 29 1 slc 31 32 1 slc 36 37 1 slc 39 39 1 slc 42 42 1 slc 44 44 1 slc 48 48 1 slc 53 53 1 slc 58 58 1 slc 69 69 1 slc 73 73 1 slc 101 101 1 slc 114 114 1 slc 123 123 1 slc 128 128 1 slc 135 135 1 slc 144 144 1 slc 153 153 1 slc 163 163 1 slc 179 179 1 slc 184 184 1
-##sde_property: file neumann_cdc.sgdc -id 54 -inactiveList slc 1 1 0 slc 4 4 0 slc 7 7 0 slc 10 10 0 slc 13 13 0 slc 16 18 0 slc 21 22 0 slc 25 25 0
+##sde_property: file neumann_cdc2.sgdc -id 54 -inactiveList slc 1 1 0 slc 4 4 0 slc 7 7 0 slc 10 10 0 slc 13 13 0 slc 16 18 0 slc 21 22 0 slc 25 25 0
 ##sde_property: file rtl/core/rv32i_defines.vh -id 56 -inactiveList slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1 slc 1 1 1
 ##sde_property: file config/config.vh -id 57 -inactiveList slc 1 31 1 slc 33 33 1 slc 36 36 1 slc 39 40 1 slc 43 47 1 slc 49 50 1 slc 54 55 1 slc 59 60 1 slc 66 67 1 slc 75 77 1 slc 80 81 1 slc 83 83 1 slc 90 92 1 slc 94 95 1 slc 97 97 1 slc 100 100 1 slc 102 102 1 slc 107 107 1 slc 118 118 1 slc 125 125 1 slc 129 130 1 slc 139 140 1 slc 144 144 1 slc 146 146 1 slc 148 148 1 slc 151 151 1 slc 154 156 1 slc 169 169 1 slc 172 173 1 slc 189 189 1 slc 199 199 1 slc 202 202 1 slc 204 204 1 slc 208 208 1 slc 212 212 1 slc 216 216 1 slc 218 218 1 slc 224 224 1 slc 226 226 1 slc 228 228 1 slc 235 235 1 slc 239 239 1 slc 241 241 1
 ##sde_property: file rtl/peripherals/config/shared/config-shared.vh -id 58 -inactiveList slc 1 1 1 slc 4 5 1 slc 10 10 1 slc 23 24 1 slc 31 31 1 slc 38 38 1 slc 42 42 1 slc 45 45 1 slc 48 50 1 slc 72 72 1 slc 80 81 1 slc 90 90 1 slc 97 99 1 slc 101 104 1 slc 106 110 1 slc 112 113 1 slc 117 119 1 slc 123 123 1 slc 126 126 1 slc 129 129 1
@@ -1752,7 +1754,7 @@ ElabSummary@@ElabSummary@@Info@@./neumann_cdc/neumann_soc/cdc/cdc_setup_check/sp
 #greybox spi_controller 15
 #greybox spi_fifo 15
 #greybox irq_enc 15
-##files_sgdc: neumann_cdc.sgdc
+##files_sgdc: neumann_cdc2.sgdc
 DetectTopDesignUnits@@DetectTopDesignUnits@@Info@@rtl/top/neumann_soc.sv@@27@@1@@2@@Module neumann_soc is a top level design unit
 ##sde_property: violation -duId 1 
 #rtl_top_modules neumann_soc
@@ -1828,7 +1830,7 @@ Propagate_Clocks@@@@Info@@rtl/top/neumann_soc.sv@@34@@1@@2@@For neumann_soc, clo
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label real_clk
 ##sde_property: msg_id PCLK01
-Propagate_Clocks@@@@Info@@neumann_cdc.sgdc@@8@@1@@2@@For neumann_soc, virtual clock(s) 'v_ext' of domain 'd_ext' propagated@@0
+Propagate_Clocks@@@@Info@@neumann_cdc2.sgdc@@8@@1@@2@@For neumann_soc, virtual clock(s) 'v_ext' of domain 'd_ext' propagated@@0
 ##continue: S.2
 ##sde_property: container S.2 -rtlpath 1 -nonprob
 ##sde_property: msg_label vir_clk
@@ -1839,7 +1841,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@34@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@5@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@5@@1@@2@@@@0
 ##continue: ST.1(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1849,7 +1851,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@36@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@14@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@14@@1@@2@@@@0
 ##continue: ST.3(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1859,7 +1861,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@37@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@26@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@26@@1@@2@@@@0
 ##continue: ST.5(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1869,7 +1871,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@40@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@19@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@19@@1@@2@@@@0
 ##continue: ST.7(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1879,7 +1881,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@45@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@19@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@19@@1@@2@@@@0
 ##continue: ST.9(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1889,7 +1891,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@49@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@19@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@19@@1@@2@@@@0
 ##continue: ST.11(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1899,7 +1901,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@54@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@23@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@23@@1@@2@@@@0
 ##continue: ST.13(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1909,7 +1911,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@59@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@23@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@23@@1@@2@@@@0
 ##continue: ST.15(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -1922,7 +1924,7 @@ Setup_port01@@@@Data@@rtl/top/neumann_soc.sv@@35@@1@@2@@@@0
 ##sde_property: violation -duId 1 
 ##sde_property: msg_label rtlMsg
 ##sde_property: msg_id SPort2_1
-Setup_port01@@@@Data@@neumann_cdc.sgdc@@11@@1@@2@@@@0
+Setup_port01@@@@Data@@neumann_cdc2.sgdc@@11@@1@@2@@@@0
 ##continue: ST.17(multi_line_viewer) 
 ##sde_property: msg_label sdcMsg
 ##sde_property: msg_id SPort2_2
@@ -2146,13 +2148,13 @@ FLAT_504@@FLAT_504@@Warning@@rtl/peripherals/src/generic/mem/ram1p1rwbe.sv@@92@@
 ##sde_property: violation -duId 35 
 ##warning_total_suppressed_count:         0
 ##error_total_suppressed_count:         0
-##warning_total_reported_count:        48
+##warning_total_reported_count:        45
 ##error_total_reported_count:         0
-##total_warning_waived_viol_count:         0
+##total_warning_waived_viol_count:         5
 ##total_error_waived_viol_count:         0
-##totalGeneratedCount:        48
-##totalWaivedViolationCount:         0
-##totalReportCount:        48
+##totalGeneratedCount:        50
+##totalWaivedViolationCount:         5
+##totalReportCount:        45
 ##totalDataSeverityCount:        18
 ##totalSuppressedCount:         0
 ##Active_Rules  Ac_resetvalue01 Ar_converge01 Ar_syncrst_setupcheck01 Clock_check10 Clock_converge01 Clock_info01 Clock_info03a Clock_info03b Clock_info03c Clock_info05 Clock_info05b Clock_info05c Clock_info15 FalsePathSetup Info_Case_Analysis Reset_check03 Reset_check11 Reset_check12 Reset_info01 Reset_info09a Setup_port01

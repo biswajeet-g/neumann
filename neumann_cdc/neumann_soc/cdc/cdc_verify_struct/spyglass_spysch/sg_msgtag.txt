@@ -1,0 +1,309 @@
+10 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+1
+11 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@5"]
+"SETUP_PORT_SDC_TAG"
+2
+12 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+3
+13 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@14"]
+"SETUP_PORT_SDC_TAG"
+4
+14 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+5
+15 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@26"]
+"SETUP_PORT_SDC_TAG"
+6
+16 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+7
+17 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@19"]
+"SETUP_PORT_SDC_TAG"
+8
+18 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+9
+19 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@19"]
+"SETUP_PORT_SDC_TAG"
+10
+20 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+11
+21 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@19"]
+"SETUP_PORT_SDC_TAG"
+12
+22 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+13
+23 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@23"]
+"SETUP_PORT_SDC_TAG"
+14
+24 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+15
+25 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@23"]
+"SETUP_PORT_SDC_TAG"
+16
+27 "Setup_port01" 1
+"SETUP_PORT_SS_SCH"
+17
+28 "Setup_port01" 3
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["54@@11"]
+"SETUP_PORT_SDC_TAG"
+18
+29 "Setup_port01" 1
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/Setup_port01/neumann_soc.csv"]
+30 "Ac_sync02" 6
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["50@@45","8@@25"]
+"MSG_GRP_TAG"
+3
+"MSG_GRP_TOOLTIP_TAG"
+"1"
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/Ac_sync/ac_sync_01.csv@@cross-probecol:1@@col-prop:3r+5r"]
+"ADV_CLK_SYNC_SS_SCH"
+1
+31 "Ac_sync02" 6
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["50@@49","8@@25"]
+"MSG_GRP_TAG"
+4
+"MSG_GRP_TOOLTIP_TAG"
+"1"
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/Ac_sync/ac_sync_02.csv@@cross-probecol:1@@col-prop:3r+5r"]
+"ADV_CLK_SYNC_SS_SCH"
+2
+32 "Ac_sync01" 6
+"SG_MULTILINE_PROPERTY"
+1
+"SG_MULTILINE_MSGTAG"
+["42@@18","50@@40"]
+"MSG_GRP_TAG"
+5
+"MSG_GRP_TOOLTIP_TAG"
+"1"
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/Ac_sync/ac_sync_03.csv@@cross-probecol:1@@col-prop:3r+5r"]
+"ADV_CLK_SYNC_SS_SCH"
+3
+34 "Setup_quasi_static01" 1
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/setup_quasi_static01_neumann_soc.csv@@cross-probecol:1@@col-prop:2r"]
+65 "Ac_crossing01" 1
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/Ac_crossing/CrossingMatrix.01.csv@@editable:+2@@noofheadercol:2menu_options:#i saveas.gif Options::Save as Sgdc...=>clock_reset_reports::save_clockdomain_sgdc@@col-prop:1r"]
+66 "Reset_info01" 1
+"RESET_INFO_01_SS_SCH"
+1
+67 "Reset_info01" 1
+"RESET_INFO_01_SS_SCH"
+3
+68 "Reset_info01" 1
+"RESET_INFO_01_SS_SCH"
+2
+70 "Ar_sync01" 1
+"MSG_GRP_TAG"
+1
+71 "Ar_syncdeassert01" 1
+"MSG_GRP_TAG"
+2
+73 "Ac_conv01" 2
+"AC_CONV_SS_SCH"
+2
+"AC_CONV_DATA_TAG"
+"neumann_soc.u_uncore.GPIOIntr,neumann_soc.u_uncore.\gpio.gpio .inputsync.mid[31:0],neumann_soc.clk_i,v_ext"
+74 "Ac_conv01" 3
+"Open_Sp_Sheet"
+["./neumann_cdc/neumann_soc/cdc/cdc_verify_struct/spyglass_reports/clock-reset/Ac_conv01/ac_conv_01.csv@@cross-probecol:1@@col-prop:3r+5r+6r+7r+8r+9r+10r"]
+"AC_CONV_SS_SCH"
+1
+"AC_CONV_DEPTH_SRC"
+"no@@no@@1@@1@@1.00@@yes"
+-1 "Ac_conv01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[33]
+"RULEGROUP"
+["clock-reset/ADV_CLOCKS"]
+-1 "Ac_crossing01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[39]
+"RULEGROUP"
+["clock-reset/ADV_CLOCKS"]
+-1 "Ac_sync01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[40]
+"RULEGROUP"
+["Ac_sync0102_group","clock-reset/ADV_CLOCKS/Ac_sync_group"]
+-1 "Ac_sync02" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[41]
+"RULEGROUP"
+["Ac_sync0102_group","clock-reset/ADV_CLOCKS/Ac_sync_group"]
+-1 "Ar_sync01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[42]
+"RULEGROUP"
+["clock-reset/ADV_CLOCKS/Ar_sync_group"]
+-1 "Ar_syncdeassert01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[43]
+"RULEGROUP"
+["clock-reset/ADV_CLOCKS/Ar_sync_group"]
+-1 "Clock_info01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[51]
+"RULEGROUP"
+["clock-reset/FIND"]
+-1 "Clock_info03b" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[11]
+"RULEGROUP"
+["clock-reset/INFORMATION/Clock_info03"]
+-1 "Clock_info15" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[44]
+"RULEGROUP"
+["clock-reset/INFORMATION"]
+-1 "DetectTopDesignUnits" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "ElabSummary" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "FLAT_504" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "Info_Case_Analysis" 5
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[47]
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+"SPG_RULETAG_SCH_INFO_RULE"
+"Show Info Case Analysis Data"
+-1 "Propagate_Clocks" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[-1]
+"RULEGROUP"
+["clock-reset/INFORMATION"]
+-1 "Propagate_Resets" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[-1]
+"RULEGROUP"
+["clock-reset/INFORMATION"]
+-1 "Reset_info01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[52]
+"RULEGROUP"
+["clock-reset/FIND"]
+-1 "SYNTH_5143" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "SYNTH_5166" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "Setup_port01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[13]
+"RULEGROUP"
+["clock-reset/SETUP"]
+-1 "Setup_quasi_static01" 3
+"TEMPLATE"
+["cdc/cdc_verify_struct"]
+"RULE_ORDER"
+[45]
+"RULEGROUP"
+["clock-reset/SETUP"]
+-1 "WRN_1024" 2
+"RULEGROUP"
+["Design Read"]
+"BUILTIN"
+"1"
+-1 "checkCMD_unknown" 2
+"RULEGROUP"
+["Command-line read"]
+"BUILTIN"
+"1"

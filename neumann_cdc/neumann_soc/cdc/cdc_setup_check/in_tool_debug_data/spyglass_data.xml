@@ -55,7 +55,7 @@
 		<value>/cad/modulefiles:2;/etc/scl/modulefiles:2;/etc/modulefiles:1;/usr/share/modulefiles:1;/usr/share/modulefiles/Linux:1;/usr/share/modulefiles/Core:1;/usr/share/lmod/lmod/modulefiles/Core:1</value>
 	</env>
 	<env name="SPYGLASS_IPC_SERVER_APP_INFO">
-		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@444</value>
+		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@356</value>
 	</env>
 	<env name="XMODIFIERS">
 		<value>@im=ibus</value>
@@ -67,13 +67,13 @@
 		<value>/usr/share/lmod/lmod/libexec</value>
 	</env>
 	<env name="SPYGLASS_SPYAUTH_FILE">
-		<value>/tmp/spyAuthFileList15893221797246444</value>
+		<value>/tmp/spyAuthFileList18652911797570356</value>
 	</env>
 	<env name="PWD">
 		<value>/home/cdsllab/23BECF84_Wintern/neumann</value>
 	</env>
 	<env name="SPYGLASS_IPC_SERVER_APP_PID">
-		<value>1589531</value>
+		<value>1865500</value>
 	</env>
 	<env name="XDG_SESSION_DESKTOP">
 		<value>gnome</value>
@@ -82,7 +82,7 @@
 		<value>cdsllab</value>
 	</env>
 	<env name="CMD_FILE_PATH">
-		<value>/tmp/cmdfile_1589322</value>
+		<value>/tmp/cmdfile_1865291</value>
 	</env>
 	<env name="XDG_SESSION_TYPE">
 		<value>x11</value>
@@ -121,7 +121,7 @@
 		<value>en_IN.UTF-8</value>
 	</env>
 	<env name="SPYGLASS_CHECKER_PID_FILE_VAR">
-		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@1589322444</value>
+		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@1865291356</value>
 	</env>
 	<env name="__LMOD_REF_COUNT_PATH">
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
@@ -172,7 +172,7 @@
 		<value/>
 	</env>
 	<env name="GNOME_TERMINAL_SCREEN">
-		<value>/org/gnome/Terminal/screen/c15859b1_989c_44d5_bf1f_6b3da957e7f2</value>
+		<value>/org/gnome/Terminal/screen/a136ff3b_cc59_4822_8413_8d4e904f64bb</value>
 	</env>
 	<env name="LMOD_VERSION">
 		<value>9.4.2</value>
@@ -211,7 +211,7 @@
 		<value>1</value>
 	</env>
 	<env name="GNOME_TERMINAL_SERVICE">
-		<value>:1.219</value>
+		<value>:1.491</value>
 	</env>
 	<env name="MODULES_RUN_QUARANTINE">
 		<value>LD_LIBRARY_PATH LD_PRELOAD</value>
@@ -241,7 +241,7 @@
 		<value>ibus</value>
 	</env>
 	<env name="SPG_RANDOM">
-		<value>1589188</value>
+		<value>1865157</value>
 	</env>
 	<env name="_ModuleTable001_">
 		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IGZhbHNlLApjX3Nob3J0VGltZSA9IGZhbHNlLApkZXB0aFQgPSB7fSwKZmFtaWx5ID0gewpzeW5vcHN5c19zcHlnbGFzcyA9ICJzeW5vcHN5cy9zcHlnbGFzcyIsCn0sCm1UID0gewpbInN5bm9wc3lzL2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL2NvbW1vbi5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9jb21tb24iLApsb2FkT3JkZXIgPSAxLApwcm9wVCA9IHt9LApyZWZfY291bnQgPSAxLApzdGFja0RlcHRoID0gMSwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsic3lu</value>
@@ -402,6 +402,9 @@
 	<Opt name="--template_info">
 		<value>cdc/cdc_setup_check</value>
 	</Opt>
+	<Opt name="-awl">
+		<value>neumann_lint2.awl</value>
+	</Opt>
 	<Opt name="-ignorerules">
 		<value>QualifierSetup</value>
 	</Opt>
@@ -466,7 +469,7 @@
 		<value>Reset_info01</value>
 	</Opt>
 	<Opt name="-sgdc">
-		<value>neumann_cdc.sgdc</value>
+		<value>neumann_cdc2.sgdc</value>
 	</Opt>
 	<Opt name="-template">
 		<value>cdc/cdc_setup_check</value>
@@ -530,7 +533,7 @@
 		<value>+suppress+36</value>
 	</Opt>
 	<Opt name="--stime">
-		<value>04:37:24 PM on Dec 14 2026</value>
+		<value>10:35:56 AM on Dec 18 2026</value>
 	</Opt>
 	<Opt name="-blackboxdir">
 		<value>inout</value>
@@ -614,13 +617,14 @@
 <TOP_MODULE>neumann_soc</TOP_MODULE>
 <GOAL_NAME>cdc/cdc_setup_check</GOAL_NAME>
 <FILES>
-	<FILE name="neumann_cdc.sgdc" type="SGDC"/>
+	<FILE name="neumann_lint2.awl" type="AWL"/>
+	<FILE name="neumann_cdc2.sgdc" type="SGDC"/>
 </FILES>
 <SPG_LOG>./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass.log</SPG_LOG>
 <CMD_STRING> -batch -project neumann_cdc.prj -goal cdc/cdc_setup_check -64bit</CMD_STRING>
 <Module_Perf>
 	<Module name="WORK_flopen_11">
-		<Memory>-131104</Memory>
+		<Memory>-131120</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_flopen_12">
@@ -632,11 +636,11 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_flopenr_1">
-		<Memory>80</Memory>
+		<Memory>352</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_flopenr_34">
-		<Memory>-40</Memory>
+		<Memory>-24</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_flopenr_7">
@@ -644,7 +648,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_flopr_1">
-		<Memory>-40</Memory>
+		<Memory>-24</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_flopr_14">
@@ -652,15 +656,15 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_ram1p1rwbe_0_2048_32_0">
-		<Memory>97560</Memory>
+		<Memory>97712</Memory>
 		<Time>3</Time>
 	</Module>
 	<Module name="WORK_ram1p1rwbe_0_4096_32_0">
-		<Memory>136216</Memory>
+		<Memory>136200</Memory>
 		<Time>11</Time>
 	</Module>
 	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_11">
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_4">
@@ -672,7 +676,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_synchronizer_5">
-		<Memory>-72</Memory>
+		<Memory>88</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="adrdec">
@@ -680,7 +684,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="adrdecs">
-		<Memory>232</Memory>
+		<Memory>104</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="ahbapbbridge">
@@ -708,7 +712,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="gpio_apb">
-		<Memory>24</Memory>
+		<Memory>-104</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="irq_enc">
@@ -732,7 +736,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="plic_apb">
-		<Memory>160</Memory>
+		<Memory>288</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="rom1p1r">
@@ -772,7 +776,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_decoder">
-		<Memory>88</Memory>
+		<Memory>-40</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_ex_block">
@@ -816,11 +820,11 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="spi_fifo">
-		<Memory>120</Memory>
+		<Memory>-120</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="uartPC16550D">
-		<Memory>280</Memory>
+		<Memory>160</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="uart_apb">
@@ -840,7 +844,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="uncore">
-		<Memory>0</Memory>
+		<Memory>128</Memory>
 		<Time>0</Time>
 	</Module>
 </Module_Perf>
@@ -864,11 +868,11 @@
 </FLAT_DESIGN>
 <BlackBox/>
 <WAIVER_COUNT>
-	<Applied>0</Applied>
+	<Applied>24</Applied>
 	<Reduntant>0</Reduntant>
-	<Viol_Waived>0</Viol_Waived>
+	<Viol_Waived>5</Viol_Waived>
 </WAIVER_COUNT>
-<PEAK_MEMORY>4592304</PEAK_MEMORY>
+<PEAK_MEMORY>4595092</PEAK_MEMORY>
 <Parameters>
 	<Param name="-Reset_info09a_filter_on_constant_clock">
 		<DefaultValue>no</DefaultValue>
@@ -1668,7 +1672,7 @@
 	</Rule>
 	<Rule name="PECHECK04">
 		<Time>0</Time>
-		<Memory>192</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="SGDC_power_est29">
@@ -1743,7 +1747,7 @@
 	</Rule>
 	<Rule name="SGDC_abstract_module02">
 		<Time>0</Time>
-		<Memory>-136</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="SGDC_abstract_module01">
@@ -1823,7 +1827,7 @@
 	</Rule>
 	<Rule name="Ac_psync_init">
 		<Time>0</Time>
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="Ac_upfsetup01">
@@ -2033,7 +2037,7 @@
 	</Rule>
 	<Rule name="Ar_converge01">
 		<Time>0</Time>
-		<Memory>256</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="Clock_converge01">
@@ -2150,7 +2154,7 @@
 		<RULE_PARAM name="-handle_combo_arc" value="yes"/>
 		<RULE_PARAM name="-use_inferred_abstract_port" value="yes"/>
 		<Time>0</Time>
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Count>1</Count>
 	</Rule>
 	<Rule name="_constrCoverage">
@@ -2401,7 +2405,7 @@
 	</Rule>
 	<Rule name="_syncUDfifo">
 		<Time>0</Time>
-		<Memory>256</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="_syncfifo">
@@ -2471,7 +2475,7 @@
 	</Rule>
 	<Rule name="SGDC_cdc_false_path05">
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>128</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="SGDC_virtualclock03">
@@ -2488,12 +2492,12 @@
 		<RULE_PARAM name="-handle_combo_arc" value="yes"/>
 		<RULE_PARAM name="-use_inferred_abstract_port" value="yes"/>
 		<Time>0</Time>
-		<Memory>48696</Memory>
+		<Memory>48824</Memory>
 		<Count>2</Count>
 	</Rule>
 	<Rule name="_syncreset_prop">
 		<Time>0</Time>
-		<Memory>-2312</Memory>
+		<Memory>-2056</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="_sync_sanity">
@@ -2550,7 +2554,7 @@
 	</Rule>
 	<Rule name="Clock_setup02">
 		<Time>0</Time>
-		<Memory>14800</Memory>
+		<Memory>14808</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="SGDC_glitch_free_module01">
@@ -3185,7 +3189,7 @@
 	</Rule>
 	<Rule name="SGDC_sync_cell08a">
 		<Time>0</Time>
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="SGDC_sync_cell07">
@@ -3370,7 +3374,7 @@
 	</Rule>
 	<Rule name="SGDC_clocksense04">
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>128</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="SGDC_clocksense03">
@@ -3723,20 +3727,15 @@
 		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
-	<Rule name="WRN_1024">
-		<Time>0</Time>
-		<Memory>0</Memory>
-		<Count>2</Count>
-	</Rule>
-	<Rule name="SYNTH_5166">
+	<Rule name="checkCMD_unused_param01">
 		<Time>0</Time>
 		<Memory>0</Memory>
 		<Count>1</Count>
 	</Rule>
-	<Rule name="SYNTH_5143">
+	<Rule name="checkCMD_unknown">
 		<Time>0</Time>
 		<Memory>0</Memory>
-		<Count>2</Count>
+		<Count>1</Count>
 	</Rule>
 	<Rule name="FLAT_504">
 		<Time>0</Time>
@@ -3773,12 +3772,15 @@
 	<Report name="CDC-report">
 		<value>./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/CDC-report.rpt</value>
 	</Report>
+	<Report name="waiver">
+		<value>./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/waiver.rpt</value>
+	</Report>
 </REPORTS>
 <VIOL_SUMMARY>
 	<FATAL>0</FATAL>
 	<ERROR>0</ERROR>
-	<WARNING>6</WARNING>
+	<WARNING>3</WARNING>
 	<INFO>42</INFO>
 </VIOL_SUMMARY>
 <Exit_code>0</Exit_code>
-<Total_time>170</Total_time>
+<Total_time>272</Total_time>

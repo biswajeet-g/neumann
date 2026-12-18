@@ -55,7 +55,7 @@
 		<value>/cad/modulefiles:2;/etc/scl/modulefiles:2;/etc/modulefiles:1;/usr/share/modulefiles:1;/usr/share/modulefiles/Linux:1;/usr/share/modulefiles/Core:1;/usr/share/lmod/lmod/modulefiles/Core:1</value>
 	</env>
 	<env name="SPYGLASS_IPC_SERVER_APP_INFO">
-		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@303</value>
+		<value>/tmp/.SPYGLASS_IPC_SERVER_APP_INFO@@33</value>
 	</env>
 	<env name="XMODIFIERS">
 		<value>@im=ibus</value>
@@ -67,13 +67,13 @@
 		<value>/usr/share/lmod/lmod/libexec</value>
 	</env>
 	<env name="SPYGLASS_SPYAUTH_FILE">
-		<value>/tmp/spyAuthFileList15848961797244303</value>
+		<value>/tmp/spyAuthFileList15940551797249033</value>
 	</env>
 	<env name="PWD">
 		<value>/home/cdsllab/23BECF84_Wintern/neumann</value>
 	</env>
 	<env name="SPYGLASS_IPC_SERVER_APP_PID">
-		<value>1585106</value>
+		<value>1594264</value>
 	</env>
 	<env name="XDG_SESSION_DESKTOP">
 		<value>gnome</value>
@@ -82,7 +82,7 @@
 		<value>cdsllab</value>
 	</env>
 	<env name="CMD_FILE_PATH">
-		<value>/tmp/cmdfile_1584896</value>
+		<value>/tmp/cmdfile_1594055</value>
 	</env>
 	<env name="XDG_SESSION_TYPE">
 		<value>x11</value>
@@ -121,7 +121,7 @@
 		<value>en_IN.UTF-8</value>
 	</env>
 	<env name="SPYGLASS_CHECKER_PID_FILE_VAR">
-		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@1584896303</value>
+		<value>/tmp/.SPYGLASS_CHECKER_PID_FILE@@159405533</value>
 	</env>
 	<env name="__LMOD_REF_COUNT_PATH">
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/bin:1;/home/cdsllab/.local/bin:1;/home/cdsllab/bin:1;/usr/share/Modules/bin:1;/usr/local/bin:1;/usr/local/sbin:1;/usr/bin:1;/usr/sbin:1</value>
@@ -172,7 +172,7 @@
 		<value/>
 	</env>
 	<env name="GNOME_TERMINAL_SCREEN">
-		<value>/org/gnome/Terminal/screen/c15859b1_989c_44d5_bf1f_6b3da957e7f2</value>
+		<value>/org/gnome/Terminal/screen/47fa5983_4bc6_4fbc_b57b_511f3683b0a1</value>
 	</env>
 	<env name="LMOD_VERSION">
 		<value>9.4.2</value>
@@ -181,7 +181,7 @@
 		<value>/cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/dw_support</value>
 	</env>
 	<env name="_ModuleTable003_">
-		<value>MDAwMDAwMDA4Lip6ZmluYWwiLAp9LAp9LAptcGF0aEEgPSB7CiIvY2FkL21vZHVsZWZpbGVzIiwgIi9ldGMvc2NsL21vZHVsZWZpbGVzIiwgIi9jYWQvbW9kdWxlZmlsZXMiLCAiL2V0Yy9zY2wvbW9kdWxlZmlsZXMiLCAiL2V0Yy9tb2R1bGVmaWxlcyIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzIiwgIi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvTGludXgiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9Db3JlIiwgIi91c3Ivc2hhcmUvbG1vZC9sbW9kL21vZHVsZWZpbGVzL0NvcmUiLAp9LApzeXN0ZW1CYXNlTVBBVEggPSAiL2NhZC9tb2R1bGVmaWxlczovZXRjL3NjbC9tb2R1bGVmaWxlczovY2FkL21vZHVsZWZpbGVzOi9ldGMvc2NsL21vZHVsZWZpbGVzOi9ldGMvbW9kdWxl</value>
+		<value>MDAwMDAwMDA4Lip6ZmluYWwiLAp9LAp9LAptcGF0aEEgPSB7CiIvY2FkL21vZHVsZWZpbGVzIiwgIi9ldGMvc2NsL21vZHVsZWZpbGVzIiwgIi9jYWQvbW9kdWxlZmlsZXMiCiwgIi9ldGMvc2NsL21vZHVsZWZpbGVzIiwgIi9ldGMvbW9kdWxlZmlsZXMiLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxlcyIKLCAiL3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9MaW51eCIsICIvdXNyL3NoYXJlL21vZHVsZWZpbGVzL0NvcmUiLCAiL3Vzci9zaGFyZS9sbW9kL2xtb2QvbW9kdWxlZmlsZXMvQ29yZSIsCn0sCnN5c3RlbUJhc2VNUEFUSCA9ICIvY2FkL21vZHVsZWZpbGVzOi9ldGMvc2NsL21vZHVsZWZpbGVzOi9jYWQvbW9kdWxlZmlsZXM6L2V0Yy9zY2wvbW9kdWxlZmlsZXM6L2V0Yy9tb2R1</value>
 	</env>
 	<env name="MODULEPATH_ROOT">
 		<value>/usr/share/modulefiles</value>
@@ -211,7 +211,7 @@
 		<value>1</value>
 	</env>
 	<env name="GNOME_TERMINAL_SERVICE">
-		<value>:1.219</value>
+		<value>:1.234</value>
 	</env>
 	<env name="MODULES_RUN_QUARANTINE">
 		<value>LD_LIBRARY_PATH LD_PRELOAD</value>
@@ -241,7 +241,7 @@
 		<value>ibus</value>
 	</env>
 	<env name="SPG_RANDOM">
-		<value>1584762</value>
+		<value>1593921</value>
 	</env>
 	<env name="_ModuleTable001_">
 		<value>X01vZHVsZVRhYmxlXyA9IHsKTVR2ZXJzaW9uID0gMywKY19yZWJ1aWxkVGltZSA9IGZhbHNlLApjX3Nob3J0VGltZSA9IGZhbHNlLApkZXB0aFQgPSB7fSwKZmFtaWx5ID0gewpzeW5vcHN5c19zcHlnbGFzcyA9ICJzeW5vcHN5cy9zcHlnbGFzcyIsCn0sCm1UID0gewpbInN5bm9wc3lzL2NvbW1vbiJdID0gewpmbiA9ICIvY2FkL21vZHVsZWZpbGVzL3N5bm9wc3lzL2NvbW1vbi5sdWEiLApmdWxsTmFtZSA9ICJzeW5vcHN5cy9jb21tb24iLApsb2FkT3JkZXIgPSAxLApwcm9wVCA9IHt9LApyZWZfY291bnQgPSAxLApzdGFja0RlcHRoID0gMSwKc3RhdHVzID0gImFjdGl2ZSIsCnVzZXJOYW1lID0gInN5bm9wc3lzL2NvbW1vbiIsCndWID0gIk0uKnpmaW5hbCIsCn0sClsic3lu</value>
@@ -265,7 +265,7 @@
 		<value>1</value>
 	</env>
 	<env name="_ModuleTable004_">
-		<value>ZmlsZXM6L3Vzci9zaGFyZS9tb2R1bGVmaWxlczovdXNyL3NoYXJlL21vZHVsZWZpbGVzL0xpbnV4Oi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvQ29yZTovdXNyL3NoYXJlL2xtb2QvbG1vZC9tb2R1bGVmaWxlcy9Db3JlIiwKfQo=</value>
+		<value>bGVmaWxlczovdXNyL3NoYXJlL21vZHVsZWZpbGVzOi91c3Ivc2hhcmUvbW9kdWxlZmlsZXMvTGludXg6L3Vzci9zaGFyZS9tb2R1bGVmaWxlcy9Db3JlOi91c3Ivc2hhcmUvbG1vZC9sbW9kL21vZHVsZWZpbGVzL0NvcmUiLAp9Cg==</value>
 	</env>
 	<env name="S_COLORS">
 		<value>auto</value>
@@ -646,7 +646,7 @@
 		<value>+suppress+36</value>
 	</Opt>
 	<Opt name="--stime">
-		<value>04:01:43 PM on Dec 14 2026</value>
+		<value>05:20:33 PM on Dec 14 2026</value>
 	</Opt>
 	<Opt name="-blackboxdir">
 		<value>inout</value>
@@ -762,15 +762,15 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_ram1p1rwbe_0_2048_32_0">
-		<Memory>97536</Memory>
+		<Memory>97392</Memory>
 		<Time>3</Time>
 	</Module>
 	<Module name="WORK_ram1p1rwbe_0_4096_32_0">
-		<Memory>136208</Memory>
+		<Memory>136216</Memory>
 		<Time>11</Time>
 	</Module>
 	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_11">
-		<Memory>128</Memory>
+		<Memory>256</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="WORK_ram_ahb_0000000000000000000000000010000000000000000010000000100010000010000_sm_4">
@@ -790,11 +790,11 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="adrdecs">
-		<Memory>232</Memory>
+		<Memory>104</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="ahbapbbridge">
-		<Memory>-40</Memory>
+		<Memory>88</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="clint_apb">
@@ -830,7 +830,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="neumann_soc">
-		<Memory>48</Memory>
+		<Memory>-80</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="obi2ahb_d">
@@ -842,7 +842,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="plic_apb">
-		<Memory>160</Memory>
+		<Memory>152</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="rom1p1r">
@@ -866,7 +866,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_controller">
-		<Memory>-40</Memory>
+		<Memory>88</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_core">
@@ -882,7 +882,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_decoder">
-		<Memory>88</Memory>
+		<Memory>-40</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_ex_block">
@@ -890,7 +890,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_fetch_fifo">
-		<Memory>-56</Memory>
+		<Memory>72</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="rv32i_id_stage">
@@ -918,7 +918,7 @@
 		<Time>0</Time>
 	</Module>
 	<Module name="spi_apb">
-		<Memory>-8</Memory>
+		<Memory>-136</Memory>
 		<Time>0</Time>
 	</Module>
 	<Module name="spi_controller">
@@ -978,7 +978,7 @@
 	<Reduntant>0</Reduntant>
 	<Viol_Waived>133</Viol_Waived>
 </WAIVER_COUNT>
-<PEAK_MEMORY>4579272</PEAK_MEMORY>
+<PEAK_MEMORY>4579264</PEAK_MEMORY>
 <Parameters>
 	<Param name="-W116_vhdl_only">
 		<DefaultValue>no</DefaultValue>
@@ -2158,7 +2158,7 @@
 	</Rule>
 	<Rule name="ReportPortInfo-ML">
 		<Time>0</Time>
-		<Memory>-32</Memory>
+		<Memory>-288</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="RegInputOutput-ML">
@@ -2255,7 +2255,7 @@
 	</Rule>
 	<Rule name="W505">
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>128</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W467">
@@ -2265,7 +2265,7 @@
 	</Rule>
 	<Rule name="W467">
 		<Time>0</Time>
-		<Memory>512</Memory>
+		<Memory>256</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W424">
@@ -2297,7 +2297,7 @@
 	<Rule name="W398">
 		<RULE_PARAM name="-strict" value="W342,W343"/>
 		<Time>0</Time>
-		<Memory>256</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W293">
@@ -2307,7 +2307,7 @@
 	</Rule>
 	<Rule name="W293">
 		<Time>0</Time>
-		<Memory>256</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W287b">
@@ -2329,7 +2329,7 @@
 	<Rule name="W287a">
 		<RULE_PARAM name="-strict" value="W342,W343"/>
 		<Time>0</Time>
-		<Memory>256</Memory>
+		<Memory>1024</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W240">
@@ -2475,12 +2475,12 @@
 	</Rule>
 	<Rule name="W422">
 		<Time>0</Time>
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W415a">
 		<Time>0</Time>
-		<Memory>896</Memory>
+		<Memory>656</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W362">
@@ -2547,7 +2547,7 @@
 	<Rule name="W156">
 		<RULE_PARAM name="-strict" value="W342,W343"/>
 		<Time>0</Time>
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W123">
@@ -2555,7 +2555,7 @@
 		<RULE_PARAM name="-handle_large_bus" value="yes"/>
 		<RULE_PARAM name="-ignoreModuleInstance" value="yes"/>
 		<Time>0</Time>
-		<Memory>384</Memory>
+		<Memory>256</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W116">
@@ -2578,12 +2578,12 @@
 	</Rule>
 	<Rule name="W496b">
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>256</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W496a">
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>128</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="W122">
@@ -2595,7 +2595,7 @@
 	<Rule name="W110">
 		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>256</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="bothedges">
@@ -2645,7 +2645,7 @@
 	</Rule>
 	<Rule name="W339a">
 		<Time>0</Time>
-		<Memory>128</Memory>
+		<Memory>0</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="PrereqRCAUsage">
@@ -2655,7 +2655,7 @@
 	</Rule>
 	<Rule name="sim_race02">
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>256</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="checkPinConnectedToSupply">
@@ -2742,13 +2742,13 @@
 	<Rule name="STARC05-2.11.3.1">
 		<RULE_PARAM name="-strict" value="W342,W343"/>
 		<Time>0</Time>
-		<Memory>256</Memory>
+		<Memory>384</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="STARC05-2.10.3.2a">
 		<RULE_PARAM name="-nocheckoverflow" value="yes"/>
 		<Time>0</Time>
-		<Memory>0</Memory>
+		<Memory>256</Memory>
 		<Count>0</Count>
 	</Rule>
 	<Rule name="STARC05-2.10.2.3">
@@ -2860,4 +2860,4 @@
 	<INFO>3</INFO>
 </VIOL_SUMMARY>
 <Exit_code>0</Exit_code>
-<Total_time>218</Total_time>
+<Total_time>224</Total_time>

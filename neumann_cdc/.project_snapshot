@@ -2,7 +2,8 @@
 
 read_file -type sourcelist neumann_soc_lint.f
 #BackRefFile:N.A. #LineNumber:1
-read_file -type sgdc neumann_cdc.sgdc
+read_file -type awl neumann_lint2.awl
+read_file -type sgdc neumann_cdc2.sgdc
 
 ##Common Options Section
 
@@ -19,4 +20,5 @@ set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
 ##Goal Setup Section
 
 current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+set_parameter handle_large_bus yes
 

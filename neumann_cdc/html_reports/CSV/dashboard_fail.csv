@@ -1,0 +1,11 @@
+SpyGlass DashBoard,,,,,,,,,,,,,, 
+Created: Fri Dec 18 10:42:17 IST 2026 by cdsllab,,,,,,,,,,,,,, 
+neumann_soc,,,,,,,,,,,
+,Category,Run status,Design objective,,,,,Success criteria,Pass/Fail status,Graph
+,Summary,Not completed,,,,,,Failed objectives = 0,Pass
+
+,Quality goals,Run status,Unresolved Messages,,,Waived Messages,,Success criteria,Pass/Fail status,Graph
+,,,FATAL,ERROR,WARNING,ERROR,WARNING,,,,
+,Summary,Completed,,,,,,Failed goals = 0,Pass
+
+ Note: The SpyGlass configuration file used to collect data for this report is: /tmp/config_1865501,,,,,,,,,,,,,,

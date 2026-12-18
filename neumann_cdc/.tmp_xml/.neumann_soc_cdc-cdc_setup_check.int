@@ -1,4 +1,5 @@
 INPUT@@/home/cdsllab/23BECF84_Wintern/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports@@/home/cdsllab/23BECF84_Wintern/neumann/neumann_cdc/html_reports/data_files/@@neumann_soc@@cdc-cdc_setup_check@@
+COPY@@/home/cdsllab/23BECF84_Wintern/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/waiver.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_waiver.rpt@@
 COPY@@/home/cdsllab/23BECF84_Wintern/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/moresimple.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_moresimple.rpt@@
 COPY@@/home/cdsllab/23BECF84_Wintern/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/no_msg_reporting_rules.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_no_msg_reporting_rules.rpt@@
 REGEN@@/home/cdsllab/23BECF84_Wintern/neumann/neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass_reports/CDC-report.rpt@@data_files/neumann_soc_cdc-cdc_setup_check_CDC-report.rpt.html@@

@@ -28,6 +28,6 @@ if(!defined $::spyInIspy || !$::spyInIspy)
 )
 );
 }
-spyMessageTagTestBenchmark(66,"./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass.vdb");
+spyMessageTagTestBenchmark(68,"./neumann_cdc/neumann_soc/cdc/cdc_setup_check/spyglass.vdb");
 
 1;

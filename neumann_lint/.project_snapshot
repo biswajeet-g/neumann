@@ -1,7 +1,7 @@
 ##Data Import Section
 
 read_file -type sourcelist neumann_soc_lint.f
-#BackRefFile:N.A. #LineNumber:1
+#BackRefFile:/home/cdsllab/23BECF84_Wintern/neumann/neumann_lint.prj #LineNumber:13
 read_file -type awl neumann_lint.awl
 
 ##Common Options Section
@@ -13,7 +13,7 @@ set_option designread_disable_flatten no
 set_option top neumann_soc
 set_option enableSV09 yes
 set_option mthresh 200000
-set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+set_option active_methodology /cad/synopsys/spyglass/W-2024.09-SP2-8/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
 
 
 ##Goal Setup Section
