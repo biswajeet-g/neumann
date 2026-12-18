@@ -1,0 +1,29 @@
+wvCreateWindow
+wvConvertFile -win $_nWave2 -o \
+           "/home/cdsllab/23BECF84_Wintern/neumann/verification/unit_level/ALU/alu_top.vcd.fsdb" \
+           "/home/cdsllab/23BECF84_Wintern/neumann/verification/unit_level/ALU/alu_top.vcd"
+wvSetPosition -win $_nWave2 {("G1" 0)}
+wvOpenFile -win $_nWave2 \
+           {/home/cdsllab/23BECF84_Wintern/neumann/verification/unit_level/ALU/alu_top.vcd.fsdb}
+wvSetPosition -win $_nWave2 {("G1" 0)}
+nMemSetPreference
+srcSetDisplayAttr -font {-fromGUI}
+srcSetDisplayAttr -annotFont {DejaVu Sans Mono 9}
+verdiSetActWin -win $_nWave2
+verdiWindowResize -win $_Verdi_1 "510" "169" "900" "700"
+verdiWindowResize -win $_Verdi_1 "510" "169" "900" "700"
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/alu_top"
+verdiSetActWin -win $_nWave2
+wvSetCursor -win $_nWave2 2456302.370408
+wvSetCursor -win $_nWave2 757551.198350
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+wvSetCursor -win $_nWave2 3282721.859517
+verdiSetActWin -win $_nWave2
+wvSelectGroup -win $_nWave2 {G1}
+wvSetCursor -win $_nWave2 3282721.859517
+wvSetCursor -win $_nWave2 658074.778365
+wvSaveSignal -win $_nWave2 \
+           "/home/cdsllab/23BECF84_Wintern/neumann/verification/unit_level/ALU/verdiLog/novas_autosave.ses.wave.0"
+debExit

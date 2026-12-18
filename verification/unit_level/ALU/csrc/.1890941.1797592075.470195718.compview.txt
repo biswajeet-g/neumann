@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1797592075.615870971, "rt":1.80, "ut":0.13, "st":0.06}}
+{"vcselab":{"timestamp_begin":1797592077.456573414, "rt":2.48, "ut":0.11, "st":0.05}}
+{"link":{"timestamp_begin":1797592079.966214763, "rt":0.22, "ut":0.05, "st":0.01}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1797592075.469506738}
+{"VCS_COMP_END_TIME": 1797592080.286993606}
+{"vcs1": {"peak_mem": 307116}}
+{"vcselab": {"peak_mem": 174084}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -f filelist.f -top alu_top -debug_access+all -l compile.log"}
