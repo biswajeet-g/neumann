@@ -2,11 +2,11 @@ Magic 271485
 Revision Verdi_W-2024.09-SP2-8
 
 ; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
-viewPort 0 11 1920 276 196 186
+viewPort 0 11 1920 713 181 50
 
 ; File list:
 ; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
-openDirFile -d / "" "/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb"
+openDirFile -d / "" "/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb"
 
 ; file time scale:
 ; fileTimeScale ### s|ms|us|ns|ps
@@ -16,16 +16,16 @@ signalSpacing 5
 
 ; windowTimeUnit is used for zoom, cursor & marker
 ; waveform viewport range
-zoom 475000.000000 475000.100000
-cursor 475000.000000
-marker 475000.000000
+zoom 1560670346.890850 1768759726.476297
+cursor 0.000000
+marker 0.000000
 
 ; user define markers
 ; userMarker time_pos marker_name color linestyle
 ; visible top row signal index
-top 28
+top 0
 ; marker line index
-markerPos 38
+markerPos 22
 
 ; event list
 ; addEvent event_name event_expression
@@ -46,72 +46,46 @@ curSTATUS ByChange
 
 
 addGroup "G1"
-activeDirFile "" "/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb"
-addSignal -h 16 /tb_hello/clk
-addSignal -expanded -h 16 -UNSIGNED -HEX /tb_hello/dut/u_core/alu_operand_a_ex[31:0]
-addSignal -h 16 -holdScope alu_operand_a_ex[31]
-addSignal -h 16 -holdScope alu_operand_a_ex[30]
-addSignal -h 16 -holdScope alu_operand_a_ex[29]
-addSignal -h 16 -holdScope alu_operand_a_ex[28]
-addSignal -h 16 -holdScope alu_operand_a_ex[27]
-addSignal -h 16 -holdScope alu_operand_a_ex[26]
-addSignal -h 16 -holdScope alu_operand_a_ex[25]
-addSignal -h 16 -holdScope alu_operand_a_ex[24]
-addSignal -h 16 -holdScope alu_operand_a_ex[23]
-addSignal -h 16 -holdScope alu_operand_a_ex[22]
-addSignal -h 16 -holdScope alu_operand_a_ex[21]
-addSignal -h 16 -holdScope alu_operand_a_ex[20]
-addSignal -h 16 -holdScope alu_operand_a_ex[19]
-addSignal -h 16 -holdScope alu_operand_a_ex[18]
-addSignal -h 16 -holdScope alu_operand_a_ex[17]
-addSignal -h 16 -holdScope alu_operand_a_ex[16]
-addSignal -h 16 -holdScope alu_operand_a_ex[15]
-addSignal -h 16 -holdScope alu_operand_a_ex[14]
-addSignal -h 16 -holdScope alu_operand_a_ex[13]
-addSignal -h 16 -holdScope alu_operand_a_ex[12]
-addSignal -h 16 -holdScope alu_operand_a_ex[11]
-addSignal -h 16 -holdScope alu_operand_a_ex[10]
-addSignal -h 16 -holdScope alu_operand_a_ex[9]
-addSignal -h 16 -holdScope alu_operand_a_ex[8]
-addSignal -h 16 -holdScope alu_operand_a_ex[7]
-addSignal -h 16 -holdScope alu_operand_a_ex[6]
-addSignal -h 16 -holdScope alu_operand_a_ex[5]
-addSignal -h 16 -holdScope alu_operand_a_ex[4]
-addSignal -h 16 -holdScope alu_operand_a_ex[3]
-addSignal -h 16 -holdScope alu_operand_a_ex[2]
-addSignal -h 16 -holdScope alu_operand_a_ex[1]
-addSignal -h 16 -holdScope alu_operand_a_ex[0]
-addSignal -h 16 -UNSIGNED -HEX -holdScope alu_operand_b_ex[31:0]
-addSignal -h 16 -UNSIGNED -HEX -holdScope alu_adder_result_ex[31:0]
-addSignal -h 16 -holdScope clk_i
-addSignal -h 16 /tb_hello/dut/u_rst/rst_ni
+activeDirFile "" "/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb"
+addSignal -h 16 /tb_bus/dut/u_core/debug_unit/clk
+addSignal -h 16 -holdScope debug_halted_o
+addSignal -h 16 -holdScope dbg_req_o
+addSignal -h 16 -holdScope csr_we_o
+addSignal -h 16 -UNSIGNED -HEX -holdScope dbg_rdata[31:0]
+addSignal -h 16 -UNSIGNED -HEX -holdScope addr_q[14:0]
+addSignal -h 16 -UNSIGNED -HEX -holdScope csr_addr_o[11:0]
+addSignal -h 16 -UNSIGNED -HEX -holdScope csr_rdata_i[31:0]
+addSignal -h 16 -holdScope csr_req_n
+addSignal -h 16 -holdScope csr_req_o
+addSignal -h 16 -holdScope csr_req_q
+addSignal -h 16 -UNSIGNED -HEX -holdScope csr_wdata_o[31:0]
+addSignal -h 16 -holdScope dbg_ack_i
+addSignal -h 16 -UNSIGNED -HEX -holdScope dbg_cause_n[5:0]
+addSignal -h 16 -UNSIGNED -HEX -holdScope dbg_cause_q[5:0]
+addSignal -h 16 -holdScope dbg_halt
+addSignal -h 16 -holdScope dbg_resume
+addSignal -h 16 -holdScope dbg_ssth_n
+addSignal -h 16 -holdScope dbg_ssth_q
+addSignal -h 16 -UNSIGNED -HEX -holdScope debug_addr_i[14:0]
+addSignal -h 16 -holdScope debug_gnt_o
+addSignal -h 16 -holdScope debug_halt_i
 addGroup "G2"
 
 ; getSignalForm Scope Hierarchy Status
 ; active file of getSignalForm
-activeDirFile "" "/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb"
+activeDirFile "" "/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb"
 
 GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
 getSignalForm close
 
-"/tb_hello"
-"/tb_hello/dut"
-"/tb_hello/dut/u_bi"
+"/tb_bus"
+"/tb_bus/dut"
+"/tb_bus/dut/u_core"
 
 SCOPE_LIST_BEGIN
-"/tb_hello"
-"/tb_hello/dut/u_bd"
-"/tb_hello/dut/u_bg"
-"/tb_hello/dut/u_core"
-"/tb_hello/dut/u_bi"
-"/tb_hello/dut/u_dbg/u_rx"
-"/tb_hello/dut"
-"/tb_hello/dut/u_dbg"
-"/tb_hello/dut/u_dram"
-"/tb_hello/dut/u_ebu"
-"/tb_hello/dut/u_rst"
-"/tb_hello/dut/u_uncore"
-"/tb_hello/dut/u_irq"
+"/tb_bus"
+"/tb_bus/dut/u_core/debug_unit"
+"/tb_bus/dut/u_core/id_stage_i"
 SCOPE_LIST_END
 
 GETSIGNALFORM_SCOPE_HIERARCHY_END

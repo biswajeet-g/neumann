@@ -25,16 +25,16 @@ fdb_proj =
 fdb_campaign = 
 fdb_tool = 
 [hb]
-postSimFile = /home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb
-syncTime = 475000
+postSimFile = /home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb
+syncTime = 0
 viewport = 0 32 1920 1027 0 0 249 1918
-activeNode = "tb_hello"
-activeScope = "tb_hello"
-activeFile = "verification/soc_level/Test_hello/tb/tb_hello.sv"
+activeNode = "tb_bus"
+activeScope = "tb_bus"
+activeFile = "verification/soc_level/Test_bus/tb/tb_bus.sv"
 interactiveMode = False
 viewType = Source
 simulatorMode = False
-sourceBeginLine = 5
+sourceBeginLine = 18
 baMode = False
 srcLineNum = True
 AutoWrap = True
@@ -51,23 +51,23 @@ DnDtraceCrossHierOnly = True
 leadingZero = False
 signalPane = False
 SourceVerticalScrollLines = 5
-Scope1 = "tb_hello"
-multipleSelection = 1 5 2 0 0
+Scope1 = "tb_bus"
+multipleSelection = 1 18 2 0 0
 sdfCheckUndef = FALSE
 simFlow = FALSE
 [hb.design]
-importCmd = "-dbdir" "vcs_work/simv_hello.daidir" 
+importCmd = "-dbdir" "vcs_work/simv_bus.daidir" 
 invokeDir = /home/cdsllab/23BECF84_Wintern/neumann
 [hb.sourceTab.1]
-scope = tb_hello
-File = /home/cdsllab/23BECF84_Wintern/neumann/verification/soc_level/Test_hello/tb/tb_hello.sv
-Line = 6
+scope = tb_bus
+File = /home/cdsllab/23BECF84_Wintern/neumann/verification/soc_level/Test_bus/tb/tb_bus.sv
+Line = 19
 [nMemoryManager]
-WaveformFile = /home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb
+WaveformFile = /home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb
 UserActionNum = 0
 nMemWindowNum = 0
 [wave.0]
-viewPort = 0 11 1920 276 196 186
+viewPort = 0 11 1920 713 181 50
 primaryWindow = TRUE
 SessionFile = /home/cdsllab/23BECF84_Wintern/neumann/verdiLog/novas_autosave.ses.wave.0
 displayGrid = FALSE

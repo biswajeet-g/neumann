@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798449405.335824989, "rt":3.40, "ut":0.58, "st":0.09}}
+{"vcselab":{"timestamp_begin":1798449408.773935923, "rt":3.05, "ut":0.12, "st":0.03}}
+{"link":{"timestamp_begin":1798449411.856767685, "rt":0.12, "ut":0.08, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798449405.114821082}
+{"VCS_COMP_END_TIME": 1798449412.045246179}
+{"vcs1": {"peak_mem": 469832}}
+{"vcselab": {"peak_mem": 183128}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -file neumann_soc.f verification/soc_level/Test_bus/tb/tb_bus.sv verification/soc_level/Test_bus/tb/dpi_getenv.c -top tb_bus -o vcs_work/simv_bus -l vcs_work/logs/bus_compile.log"}

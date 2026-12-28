@@ -228,11 +228,11 @@ autoSaveSession = FALSE
 TclAutoSource = 
 cmd_enter_form = FALSE
 SyncBrowserDir = TRUE
-recent_commands_Verdi = srcShowFile,hbInvokeWave
 FindBarVisible = 
 ColorThemeModern = bright
 version = Verdi_W-2024.09-SP2-8
-recent_commands_nWave = zoomAll,nextEvent,previousEvent,getSignal,zoomIn
+recent_commands_nWave = zoomIn,getSignal,zoomOut,zoomAll,nextEvent,previousEvent
+recent_commands_Verdi = dbgPrint,srcShowFile,hbInvokeWave
 prevColorThemeModern = bright
 SignalCaseInSensitive = FALSE
 [GlobalProp]
@@ -385,7 +385,8 @@ savePropDtl = TRUE
 [QtDialog]
 Verdi_OpenFile = 665,397,590,340
 QwWarnMsgDlg = 650,433,600,250
-qWaveSignalDialog = 560,285,800,479
+qWaveSignalDialog = 560,225,800,641
+PrintDialog = 100,100,376,192
 QwUserAskDlg = 798,503,324,128
 [Relationship]
 hideRecursiceNode = FALSE
@@ -470,8 +471,8 @@ bSVTBMode = TRUE
 SimMode = TRUE
 interactiveDebugging = TRUE
 KeepBreakPoints = FALSE
-vcs_svPath = vcs_work/simv_hello
-vcs_svOption = -no_save +ROM=sw/boot/rom.hex +IRAM=verification/soc_level/Test_hello/prebuilt/hello_iram.hex +GOLDEN=verification/soc_level/Test_hello/golden/hello.golden
+vcs_svPath = vcs_work/simv_bus
+vcs_svOption = -no_save -ucli +ROM=verification/soc_level/Test_bus/prebuilt/rom.hex +IRAM=verification/soc_level/Test_bus/prebuilt/bus_iram.hex +DRAM=verification/soc_level/Test_bus/prebuilt/bus_dram.hex +GOLDEN=verification/soc_level/Test_bus/golden/bus.golden +NAME=bus
 [SimulationPlus2]
 eventDumpUnfinish = FALSE
 [Source]
@@ -591,12 +592,12 @@ annotFont = FIXED12
 [Text.1]
 viewport = 0 32 1920 1027 45
 [TextPrinter]
-Orientation = Landscape
-Indicator = FALSE
-LineNum = TRUE
-FontSize = 7
 Column = 2
-Annotation = TRUE
+FontSize = 10
+LineNum = TRUE
+Indicator = FALSE
+Annotation = FALSE
+Orientation = Landscape
 [Texteditor]
 TexteditorFont = "Clean 14"
 TexteditorBG = white
@@ -687,24 +688,24 @@ isHidden = FALSE
 isUserChangeColumnVisible = FALSE
 isColFilterColorCoding = FALSE
 [VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column1]
-name = "Message"
-width = 2000
-visualIndex = 5
-isHidden = FALSE
-isUserChangeColumnVisible = FALSE
-isColFilterColorCoding = FALSE
-[VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column2]
-name = "Time"
-width = 60
-visualIndex = 0
-isHidden = FALSE
-isUserChangeColumnVisible = FALSE
-isColFilterColorCoding = FALSE
-[VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column3]
 name = "Code"
 width = 60
 visualIndex = 3
 isHidden = TRUE
+isUserChangeColumnVisible = FALSE
+isColFilterColorCoding = FALSE
+[VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column2]
+name = "Block's First Line"
+width = 120
+visualIndex = 1
+isHidden = TRUE
+isUserChangeColumnVisible = FALSE
+isColFilterColorCoding = FALSE
+[VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column3]
+name = "Time"
+width = 60
+visualIndex = 0
+isHidden = FALSE
 isUserChangeColumnVisible = FALSE
 isColFilterColorCoding = FALSE
 [VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column4]
@@ -715,10 +716,10 @@ isHidden = TRUE
 isUserChangeColumnVisible = FALSE
 isColFilterColorCoding = FALSE
 [VIA.oneSearch.preference.vgifColumnSettingRC.setting0.column5]
-name = "Block's First Line"
-width = 120
-visualIndex = 1
-isHidden = TRUE
+name = "Message"
+width = 2000
+visualIndex = 5
+isHidden = FALSE
 isUserChangeColumnVisible = FALSE
 isColFilterColorCoding = FALSE
 [VIA.ruleHistory]
@@ -797,8 +798,8 @@ AutoApplySeverityColor = TRUE
 scope_to_save_with_macro
 open_file_dir
 open_rc_file_dir
-getSignalForm = 560 306 800 479 245 387 461 181
-viewPort = 0 11 1920 276 196 186
+getSignalForm = 560 204 800 641 245 549 461 262
+viewPort = 0 11 1920 713 181 50
 legendBackground = -c ID_BLACK
 valueBackground = -c ID_BLACK
 curveBackground = -c ID_BLACK
@@ -964,7 +965,8 @@ printBasic = 1 0 0 TRUE FALSE
 printDest = -printer {}
 printSignature = {%f %h %t} {}
 curveWindow_Drag&Drop_Mode = TRUE
-RecentFile1 = "\"/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb\""
+RecentFile1 = "\"/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb\""
+RecentFile2 = "\"/home/cdsllab/23BECF84_Wintern/neumann/vcs_work/waves/hello.fsdb\""
 open_file_time_range = FALSE
 legend_window_font = -f COURIER12 -c ID_CYAN5
 value_window_font = -f COURIER12 -c ID_CYAN5
@@ -1340,7 +1342,7 @@ AddImportArgument = FALSE
 LineBreakWithScope = TRUE
 StopAfterCompileOption = -s
 [wave.0]
-viewPort = 0 11 1920 276 196 186
+viewPort = 0 11 1920 713 181 50
 [wave.1]
 viewPort = 0 11 1920 439 100 65
 [wave.2]

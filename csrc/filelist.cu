@@ -4,20 +4,20 @@ ifeq ($(LDVERSION), 0)
 endif
 
 ARCHIVE_OBJS=
-ARCHIVE_OBJS += _133063_archive_1.so
-_133063_archive_1.so : archive.9/_133063_archive_1.a
+ARCHIVE_OBJS += _153195_archive_1.so
+_153195_archive_1.so : archive.23/_153195_archive_1.a
 	@$(AR) -s $<
-	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_bus.daidir//_133063_archive_1.so --whole-archive $< --no-whole-archive
+	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_boot_nocg.daidir//_153195_archive_1.so --whole-archive $< --no-whole-archive
 	@rm -f $@
-	@ln -sf .//../vcs_work/simv_bus.daidir//_133063_archive_1.so $@
+	@ln -sf .//../vcs_work/simv_boot_nocg.daidir//_153195_archive_1.so $@
 
 
 ARCHIVE_OBJS += _prev_archive_1.so
-_prev_archive_1.so : archive.9/_prev_archive_1.a
+_prev_archive_1.so : archive.23/_prev_archive_1.a
 	@$(AR) -s $<
-	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_bus.daidir//_prev_archive_1.so --whole-archive $< --no-whole-archive
+	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_boot_nocg.daidir//_prev_archive_1.so --whole-archive $< --no-whole-archive
 	@rm -f $@
-	@ln -sf .//../vcs_work/simv_bus.daidir//_prev_archive_1.so $@
+	@ln -sf .//../vcs_work/simv_boot_nocg.daidir//_prev_archive_1.so $@
 
 
 

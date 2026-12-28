@@ -156,11 +156,13 @@ module tb_bus;
     end
     // x31: every data bit both ways, read back, restore; x0 stays 0
     for (int i = 0; i < 6; i++) begin
+      logic [7:0] reg_idx;
+      reg_idx = (i == 5) ? 8'd0 : 8'd31;
       v = (i == 0) ? 32'hFFFF_FFFF : (i == 1) ? 32'h0000_0000 : (i == 2) ? 32'hA5A5_5A5A :
           (i == 3) ? 32'h5A5A_A5A5 : (i == 4) ? save : 32'hFFFF_FFFF;
-      q = {8'h11, (i == 5) ? 8'd0 : 8'd31}; q32(q, v);
+      q = {8'h11, reg_idx}; q32(q, v);
       dx(q, 1, w); chk("WREG", w, 32'h90);
-      dx({8'h10, (i == 5) ? 8'd0 : 8'd31}, 4, w); chk("RREG after WREG", w, (i == 5) ? 32'h0 : v);
+      dx({8'h10, reg_idx}, 4, w); chk("RREG after WREG", w, (i == 5) ? 32'h0 : v);
     end
     // CSRs: read all 5, mepc write / read / restore
     for (int i = 0; i < 5; i++) begin

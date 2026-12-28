@@ -1,9 +1,121 @@
-simSetSimulator "-vcssv" -exec "vcs_work/simv_hello" -args
-debImport "-dbdir" "vcs_work/simv_hello.daidir"
+simSetSimulator "-vcssv" -exec "vcs_work/simv_bus" -args \
+           "-no_save -ucli +ROM=verification/soc_level/Test_bus/prebuilt/rom.hex +IRAM=verification/soc_level/Test_bus/prebuilt/bus_iram.hex +DRAM=verification/soc_level/Test_bus/prebuilt/bus_dram.hex +GOLDEN=verification/soc_level/Test_bus/golden/bus.golden +NAME=bus"
+debImport "-dbdir" "vcs_work/simv_bus.daidir"
+debLoadSimResult /home/cdsllab/23BECF84_Wintern/neumann/vcs_work/bus_debug.fsdb
 wvCreateWindow
-wvOpenFile -win $_nWave2 {/home/cdsllab/23BECF84_Wintern/neumann/*.fsdb}
 verdiSetActWin -win $_nWave2
-verdiWindowResize -win $_Verdi_1 "0" "32" "1920" "1027"
-verdiWindowResize -win $_Verdi_1 "0" "32" "1920" "1027"
 verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+srcHBSelect "tb_bus.dut" -win $_nTrace1
+srcSetScope "tb_bus.dut" -delim "." -win $_nTrace1
+srcHBSelect "tb_bus.dut" -win $_nTrace1
+srcHBSelect "tb_bus.dut" -win $_nTrace1
+srcSetScope "tb_bus.dut" -delim "." -win $_nTrace1
+srcHBSelect "tb_bus.dut" -win $_nTrace1
+srcHBSelect "tb_bus.dut.u_core" -win $_nTrace1
+srcSetScope "tb_bus.dut.u_core" -delim "." -win $_nTrace1
+srcHBSelect "tb_bus.dut.u_core" -win $_nTrace1
+srcHBSelect "tb_bus.dut.u_core.clk1" -win $_nTrace1
+srcSetScope "tb_bus.dut.u_core.clk1" -delim "." -win $_nTrace1
+srcHBSelect "tb_bus.dut.u_core.clk1" -win $_nTrace1
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/tb_bus"
+verdiSetActWin -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/clk1"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/cs_registers_i"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/debug_unit"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/id_stage_i"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/load_store"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_dbg"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_dram"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_uncore"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_rst"
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/tb_bus/dut/u_core/clk_i} -height 16 \
+{/tb_bus/dut/u_core/alu_operator_ex\[5:0\]} -height 16 \
+{/tb_bus/dut/u_core/alu_operand_b_ex\[31:0\]} -height 16 \
+{/tb_bus/dut/u_core/alu_operand_a_ex\[31:0\]} -height 16 \
+{/tb_bus/dut/u_core/alu_adder_result_ex\[31:0\]} -height 16 \
+{/tb_bus/dut/u_rst/rst_ni} -height 16 \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+}
+wvSelectSignal -win $_nWave2 {( "G1" 6 )} 
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvAddSignal -win $_nWave2 -clear
+wvAddSignal -win $_nWave2 -group {"G1" \
+{/tb_bus/dut/u_core/clk_i} -height 16 \
+{/tb_bus/dut/u_core/alu_operator_ex\[5:0\]} -height 16 \
+{/tb_bus/dut/u_core/alu_operand_b_ex\[31:0\]} -height 16 \
+{/tb_bus/dut/u_core/alu_operand_a_ex\[31:0\]} -height 16 \
+{/tb_bus/dut/u_core/alu_adder_result_ex\[31:0\]} -height 16 \
+{/tb_bus/dut/u_rst/rst_ni} -height 16 \
+}
+wvAddSignal -win $_nWave2 -group {"G2" \
+}
+wvSelectSignal -win $_nWave2 {( "G1" 6 )} 
+wvSetPosition -win $_nWave2 {("G1" 6)}
+wvGetSignalClose -win $_nWave2
+wvZoomAll -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomIn -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomOut -win $_nWave2
+wvZoomIn -win $_nWave2
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/tb_bus"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_rst"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_dbg"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_ebu"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_dram"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/ex_block"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus"
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+wvGetSignalOpen -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/tb_bus"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core"
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_rst"
+verdiSetActWin -win $_nWave2
+wvGetSignalSetScope -win $_nWave2 "/tb_bus/dut/u_core/debug_unit"
 debExit

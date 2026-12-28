@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798451995.581334807, "rt":2.13, "ut":0.64, "st":0.07}}
+{"vcselab":{"timestamp_begin":1798451997.753771972, "rt":1.19, "ut":0.12, "st":0.02}}
+{"link":{"timestamp_begin":1798451998.973351866, "rt":0.12, "ut":0.07, "st":0.04}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798451995.362915911}
+{"VCS_COMP_END_TIME": 1798451999.166944720}
+{"vcs1": {"peak_mem": 469848}}
+{"vcselab": {"peak_mem": 183112}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -pvalue+tb_hello.CLK_GATING=0 -file neumann_soc.f verification/soc_level/Test_hello/tb/tb_hello.sv verification/soc_level/Test_hello/tb/dpi_getenv.c -top tb_hello -o vcs_work/simv_hello_nocg -l vcs_work/logs/hello_nocg_compile.log"}

@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798450056.052561135, "rt":1.81, "ut":0.64, "st":0.09}}
+{"vcselab":{"timestamp_begin":1798450057.909586613, "rt":1.22, "ut":0.12, "st":0.03}}
+{"link":{"timestamp_begin":1798450059.164297807, "rt":0.12, "ut":0.08, "st":0.04}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798450055.830924133}
+{"VCS_COMP_END_TIME": 1798450059.351193803}
+{"vcs1": {"peak_mem": 469824}}
+{"vcselab": {"peak_mem": 183132}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -pvalue+tb_periph.CLK_GATING=0 -file neumann_soc.f verification/soc_level/Test_periph_irq/tb/spi_mem.sv verification/soc_level/Test_periph_irq/tb/tb_periph.sv verification/soc_level/Test_periph_irq/tb/dpi_getenv.c -top tb_periph -o vcs_work/simv_periph_nocg -l vcs_work/logs/periph_nocg_compile.log"}

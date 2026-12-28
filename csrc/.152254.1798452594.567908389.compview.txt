@@ -1,0 +1,6 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1798452594.796736940, "rt":1.22, "ut":0.08, "st":0.02}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798452594.567180168}
+{"VCS_COMP_END_TIME": 1798452596.056525836}
+{"vcs1": {"peak_mem": 471780}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -pvalue+tb_boot.CLK_GATING=0 -file neumann_soc.f verification/soc_level/Test_via_sdc/tb/spiflash.v verification/soc_level/Test_boot_programs/tb/tb_boot.sv verification/soc_level/Test_boot_programs/tb/dpi_getenv.c -top tb_boot -o vcs_work/simv_boot_nocg -l vcs_work/logs/boot_nocg_compile.log"}
