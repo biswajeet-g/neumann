@@ -70,6 +70,10 @@ module tb_hello;
     $display("step 4: golden answer = %08h (%0d)", expected, expected);
     if (answer === expected) $display("RESULT: PASS");
     else                     $display("RESULT: FAIL");
+
+    $fsdbDumpfile("vcs_work/waves/hello.fsdb");
+    $fsdbDumpvars(0, tb_hello);
+    
     $finish;
   end
 endmodule

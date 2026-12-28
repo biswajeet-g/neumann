@@ -1,0 +1,9 @@
+simSetSimulator "-vcssv" -exec "vcs_work/simv_hello" -args
+debImport "-dbdir" "vcs_work/simv_hello.daidir"
+wvCreateWindow
+wvOpenFile -win $_nWave2 {/home/cdsllab/23BECF84_Wintern/neumann/*.fsdb}
+verdiSetActWin -win $_nWave2
+verdiWindowResize -win $_Verdi_1 "0" "32" "1920" "1027"
+verdiWindowResize -win $_Verdi_1 "0" "32" "1920" "1027"
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+debExit

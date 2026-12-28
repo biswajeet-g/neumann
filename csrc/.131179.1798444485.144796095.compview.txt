@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798444485.372051662, "rt":1.84, "ut":0.65, "st":0.10}}
+{"vcselab":{"timestamp_begin":1798444487.254539477, "rt":1.21, "ut":0.12, "st":0.03}}
+{"link":{"timestamp_begin":1798444488.498364915, "rt":0.12, "ut":0.07, "st":0.04}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798444485.144115559}
+{"VCS_COMP_END_TIME": 1798444488.693167766}
+{"vcs1": {"peak_mem": 469824}}
+{"vcselab": {"peak_mem": 183116}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -file neumann_soc.f verification/soc_level/Test_via_sdc/flash/spiflash.v verification/soc_level/Test_boot_programs/tb/tb_boot.sv verification/soc_level/Test_boot_programs/tb/dpi_getenv.c -top tb_boot -o vcs_work/simv_boot -l vcs_work/logs/boot_compile.log"}
