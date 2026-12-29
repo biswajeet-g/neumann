@@ -350,3 +350,21 @@ Where the tests live and how to run them:
 | `verification/unit_level/` | per-module testbenches for the core units | `python verification/unit_level/run_verification.py` |
 
 The synthesis file list, memory/ROM/clock-gate wrappers and constraints are in `synth/` (see `synth/HANDOVER.md`).
+
+### SoC-Level RTL Regression (Synopsys VCS)
+
+Verified `neumann_soc` across all 7 test suites under both `CLK_GATING=1` and `CLK_GATING=0` using Synopsys VCS (`-full64 -sverilog -debug_access+all -kdb`).
+
+| Test Suite | `CLK_GATING=1` | `CLK_GATING=0` | Notes |
+| :--- | :--- | :--- | :--- |
+| **`Test_hello`** | PASS | PASS | 48 cycles, `SIG_STATUS=c0de0001`, golden match (`12`) |
+| **`Test_arch`** | PASS (65/65, 1 skip) | PASS (58/58 vs `.reference_output`) | `C-cebreak-01` skipped |
+| **`Test_via_sdc`** | PASS (4/4) | PASS (4/4) | SPI flash boot + bad header checks |
+| **`Test_boot_programs`** | PASS (6/6) | PASS (6/6) | `crc32`, `gcd`, `mathx`, `rtos`, `sieve`, `sort` via `firmware.hex` |
+| **`Test_bus`** | PASS (30/30, 0 errors) | PASS (30/30, 0 errors) | Fixed VCS ternary-in-queue quirk in `tb_bus.sv` |
+| **`Test_periph_irq`** | PASS (7/7) | PASS (7/7) | Peripheral IRQ matrix |
+| **`Test_random`** | PASS (100/100) | PASS (100/100) | Randomized stress suite |
+
+### Key Findings & Fixes
+- **`Test_bus` (`tb_bus.sv`):** Extracted `(i == 5) ? 8'd0 : 8'd31` out of the SystemVerilog queue literal `{8'h11, ...}` into a local `logic [7:0] reg_idx` variable to prevent VCS from sending an `X` register index over UART during `WREG`/`RREG` debug checks.
+- **`Test_boot_programs` (`BOOT=sdc`):** `spiflash.v` reads `firmware.hex` from the working directory; each test image (`flash_<prog>.hex`) is symlinked to `firmware.hex` before execution.
