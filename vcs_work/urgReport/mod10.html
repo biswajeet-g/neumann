@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: uart_tx</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_uart_tx'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_uart_tx')">uart_tx</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 84.87</td>
+<td class="s9 cl rt"><a href="mod10.html#Line" > 97.44</a></td>
+<td class="s10 cl rt"><a href="mod10.html#Cond" >100.00</a></td>
+<td class="s6 cl rt"><a href="mod10.html#Toggle" > 69.32</a></td>
+<td class="s6 cl rt"><a href="mod10.html#FSM" > 66.67</a></td>
+<td class="s9 cl rt"><a href="mod10.html#Branch" > 90.91</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/debug/uart_tx.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/debug/uart_tx.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod10.html#inst_tag_22"  onclick="showContent('inst_tag_22')">tb_bus.dut.u_dbg.u_tx</a></td>
+<td class="s8 cl rt"> 84.87</td>
+<td class="s9 cl rt"><a href="mod10.html#Line" > 97.44</a></td>
+<td class="s10 cl rt"><a href="mod10.html#Cond" >100.00</a></td>
+<td class="s6 cl rt"><a href="mod10.html#Toggle" > 69.32</a></td>
+<td class="s6 cl rt"><a href="mod10.html#FSM" > 66.67</a></td>
+<td class="s9 cl rt"><a href="mod10.html#Branch" > 90.91</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_uart_tx'>
+<hr>
+<a name="inst_tag_22"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_22" >tb_bus.dut.u_dbg.u_tx</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 84.87</td>
+<td class="s9 cl rt"><a href="mod10.html#Line" > 97.44</a></td>
+<td class="s10 cl rt"><a href="mod10.html#Cond" >100.00</a></td>
+<td class="s6 cl rt"><a href="mod10.html#Toggle" > 69.32</a></td>
+<td class="s6 cl rt"><a href="mod10.html#FSM" > 66.67</a></td>
+<td class="s9 cl rt"><a href="mod10.html#Branch" > 90.91</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 84.87</td>
+<td class="s9 cl rt"> 97.44</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s6 cl rt"> 69.32</td>
+<td class="s6 cl rt"> 66.67</td>
+<td class="s9 cl rt"> 90.91</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 86.31</td>
+<td class="s9 cl rt"> 96.73</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 76.79</td>
+<td class="s6 cl rt"> 69.57</td>
+<td class="s8 cl rt"> 88.46</td>
+<td><a href="mod17.html#inst_tag_44" >u_dbg</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_uart_tx'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod10.html" >uart_tx</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>39</td><td>38</td><td>97.44</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>15</td><td>39</td><td>38</td><td>97.44</td></tr>
+</table>
+<pre class="code"><br clear=all>
+14                        always @(posedge clk or negedge rst_n) begin
+15         1/1              if(~rst_n) begin
+16         7/7                st&lt;=S_IDLE; tx_o&lt;=1'b1; busy_o&lt;=0; done_o&lt;=0; cnt&lt;=0; bit_idx&lt;=0; shreg&lt;=0;
+17                          end else begin
+18         1/1                done_o&lt;=1'b0;
+19         1/1                case(st)
+20         4/4                  S_IDLE: begin tx_o&lt;=1'b1; busy_o&lt;=0; cnt&lt;=0; bit_idx&lt;=0;
+21         4/4                    if(send_i) begin shreg&lt;=data_i; busy_o&lt;=1; st&lt;=S_START; end
+                        MISSING_ELSE
+22                              end
+23         1/1                  S_START: begin tx_o&lt;=1'b0;
+24         4/4                    if(cnt&lt;BIT_END) cnt&lt;=cnt+1; else begin cnt&lt;=0; st&lt;=S_DATA; end
+25                              end
+26         1/1                  S_DATA: begin tx_o&lt;=shreg[bit_idx];
+27         2/2                    if(cnt&lt;BIT_END) cnt&lt;=cnt+1;
+28         1/1                    else begin cnt&lt;=0;
+29         3/3                      if(bit_idx==3'd7) begin bit_idx&lt;=0; st&lt;=S_STOP; end
+30         1/1                      else bit_idx&lt;=bit_idx+1;
+31                                end
+32                              end
+33         1/1                  S_STOP: begin tx_o&lt;=1'b1;
+34         2/2                    if(cnt&lt;BIT_END) cnt&lt;=cnt+1;
+35         4/4                    else begin cnt&lt;=0; done_o&lt;=1'b1; busy_o&lt;=0; st&lt;=S_IDLE; end
+36                              end
+37         <font color = "red">0/1     ==>          default: st&lt;=S_IDLE;</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod10.html" >uart_tx</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">Conditions</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">Logical</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       29
+ EXPRESSION (bit_idx == 3'd7)
+            --------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod10.html" >uart_tx</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Totals</td>
+<td class="rt">11</td>
+<td class="rt">8</td>
+<td class="rt">72.73 </td>
+</tr><tr class="s6">
+<td>Total Bits</td>
+<td class="rt">88</td>
+<td class="rt">61</td>
+<td class="rt">69.32 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">44</td>
+<td class="rt">31</td>
+<td class="rt">70.45 </td>
+</tr><tr class="s6">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">44</td>
+<td class="rt">30</td>
+<td class="rt">68.18 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s8">
+<td>Ports</td>
+<td class="rt">7</td>
+<td class="rt">6</td>
+<td class="rt">85.71 </td>
+</tr><tr class="s9">
+<td>Port Bits</td>
+<td class="rt">28</td>
+<td class="rt">27</td>
+<td class="rt">96.43 </td>
+</tr><tr class="s10">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">14</td>
+<td class="rt">14</td>
+<td class="rt">100.00</td>
+</tr><tr class="s9">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">14</td>
+<td class="rt">13</td>
+<td class="rt">92.86 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Signals</td>
+<td class="rt">4</td>
+<td class="rt">2</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">60</td>
+<td class="rt">34</td>
+<td class="rt">56.67 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">30</td>
+<td class="rt">17</td>
+<td class="rt">56.67 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">30</td>
+<td class="rt">17</td>
+<td class="rt">56.67 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>send_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_i[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>tx_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>busy_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>done_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>st[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>st[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>cnt[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>cnt[15:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>bit_idx[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shreg[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="FSM"></a>
+FSM Coverage for Module : <a href="mod10.html" >uart_tx</a><br clear=all>
+<table align=left class="noborder">
+<caption><b>Summary for FSM :: st</b></caption>
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th><th nowrap width=200></th></tr><tr class="wht">
+<td>States</td>
+<td class="rt">4</td>
+<td class="rt">4</td>
+<td class="rt">100.00</td>
+<td>(Not included in score)</td>
+</tr><tr class="s6">
+<td>Transitions</td>
+<td class="rt">6</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
+<td></td>
+</tr><tr class="wht">
+<td>Sequences</td>
+<td class="rt">0</td>
+<td class="rt">0</td>
+<td></td>
+<td></td>
+</tr></table><br clear=all>
+<b>State, Transition and Sequence Details for FSM :: st</b><hr>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">states</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>S_DATA</td>
+<td class="rt">24</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_IDLE</td>
+<td class="rt">16</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_START</td>
+<td class="rt">21</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_STOP</td>
+<td class="rt">29</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">transitions</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uRed">
+<td nowrap>S_DATA->S_IDLE</td>
+<td class="rt">16</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_DATA->S_STOP</td>
+<td class="rt">29</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_IDLE->S_START</td>
+<td class="rt">21</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_START->S_DATA</td>
+<td class="rt">24</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>S_START->S_IDLE</td>
+<td class="rt">16</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>S_STOP->S_IDLE</td>
+<td class="rt">16</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod10.html" >uart_tx</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s9">
+<td>Branches</td>
+<td></td>
+<td class="rt">11</td>
+<td class="rt">10</td>
+<td class="rt">90.91 </td>
+</tr><tr class="s9">
+<td>IF</td>
+<td class="rt">15</td>
+<td class="rt">11</td>
+<td class="rt">10</td>
+<td class="rt">90.91 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+15             if(~rst_n) begin
+               <font color = "green">-1-</font>  
+16               st<=S_IDLE; tx_o<=1'b1; busy_o<=0; done_o<=0; cnt<=0; bit_idx<=0; shreg<=0;
+           <font color = "green">      ==></font>
+17             end else begin
+18               done_o<=1'b0;
+19               case(st)
+                 <font color = "red">-2-</font>  
+20                 S_IDLE: begin tx_o<=1'b1; busy_o<=0; cnt<=0; bit_idx<=0;
+21                   if(send_i) begin shreg<=data_i; busy_o<=1; st<=S_START; end
+                     <font color = "green">-3-</font>  
+           <font color = "green">          ==></font>
+                     MISSING_ELSE
+           <font color = "green">          ==></font>
+22                 end
+23                 S_START: begin tx_o<=1'b0;
+24                   if(cnt<BIT_END) cnt<=cnt+1; else begin cnt<=0; st<=S_DATA; end
+                     <font color = "green">-4-</font>  
+                     <font color = "green">==></font>  
+                     <font color = "green">==></font>  
+25                 end
+26                 S_DATA: begin tx_o<=shreg[bit_idx];
+27                   if(cnt<BIT_END) cnt<=cnt+1;
+                     <font color = "green">-5-</font>  
+           <font color = "green">          ==></font>
+28                   else begin cnt<=0;
+29                     if(bit_idx==3'd7) begin bit_idx<=0; st<=S_STOP; end
+                       <font color = "green">-6-</font>  
+           <font color = "green">            ==></font>
+30                     else bit_idx<=bit_idx+1;
+           <font color = "green">            ==></font>
+31                   end
+32                 end
+33                 S_STOP: begin tx_o<=1'b1;
+34                   if(cnt<BIT_END) cnt<=cnt+1;
+                     <font color = "green">-7-</font>  
+           <font color = "green">          ==></font>
+35                   else begin cnt<=0; done_o<=1'b1; busy_o<=0; st<=S_IDLE; end
+           <font color = "green">          ==></font>
+36                 end
+37                 default: st<=S_IDLE;
+           <font color = "red">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_IDLE </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_IDLE </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_START </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_START </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_STOP </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>S_STOP </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_22">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_uart_tx">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

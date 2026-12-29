@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: rv32i_if_stage</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_rv32i_if_stage'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_rv32i_if_stage')">rv32i_if_stage</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 80.24</td>
+<td class="s9 cl rt"><a href="mod19.html#Line" > 90.00</a></td>
+<td class="s9 cl rt"><a href="mod19.html#Cond" > 92.31</a></td>
+<td class="s5 cl rt"><a href="mod19.html#Toggle" > 58.66</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod19.html#Branch" > 80.00</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_if_stage.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_if_stage.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod19.html#inst_tag_48"  onclick="showContent('inst_tag_48')">tb_bus.dut.u_core.rv32i_if_stage_inst</a></td>
+<td class="s8 cl rt"> 80.24</td>
+<td class="s9 cl rt"><a href="mod19.html#Line" > 90.00</a></td>
+<td class="s9 cl rt"><a href="mod19.html#Cond" > 92.31</a></td>
+<td class="s5 cl rt"><a href="mod19.html#Toggle" > 58.66</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod19.html#Branch" > 80.00</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_rv32i_if_stage'>
+<hr>
+<a name="inst_tag_48"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_48" >tb_bus.dut.u_core.rv32i_if_stage_inst</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 80.24</td>
+<td class="s9 cl rt"><a href="mod19.html#Line" > 90.00</a></td>
+<td class="s9 cl rt"><a href="mod19.html#Cond" > 92.31</a></td>
+<td class="s5 cl rt"><a href="mod19.html#Toggle" > 58.66</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod19.html#Branch" > 80.00</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 70.42</td>
+<td class="s8 cl rt"> 85.77</td>
+<td class="s7 cl rt"> 79.01</td>
+<td class="s6 cl rt"> 64.82</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="s7 cl rt"> 72.48</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 87.03</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 76.79</td>
+<td class="s7 cl rt"> 77.21</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 94.12</td>
+<td><a href="mod35.html#inst_tag_68" >u_core</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod43.html#inst_tag_88" id="tag_urg_inst_88">compressed_dec_i</a></td>
+<td class="s7 cl rt"> 72.04</td>
+<td class="s7 cl rt"> 72.13</td>
+<td class="s5 cl rt"> 57.14</td>
+<td class="s9 cl rt"> 96.97</td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"> 61.90</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod33.html#inst_tag_66" id="tag_urg_inst_66">prefetch_i</a></td>
+<td class="s7 cl rt"> 76.62</td>
+<td class="s9 cl rt"> 90.62</td>
+<td class="s9 cl rt"> 96.97</td>
+<td class="s6 cl rt"> 66.95</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="s7 cl rt"> 78.57</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_rv32i_if_stage'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod19.html" >rv32i_if_stage</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>50</td><td>45</td><td>90.00</td></tr>
+<tr class="s5"><td class="lf">ALWAYS</td><td>59</td><td>7</td><td>4</td><td>57.14</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>70</td><td>8</td><td>6</td><td>75.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>99</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>105</td><td>18</td><td>18</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>148</td><td>14</td><td>14</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+58                          always @(*) begin
+59         1/1                  exc_pc = 32'b0;
+60         1/1                  case (exc_pc_mux_i)
+61         <font color = "red">0/1     ==>              `EXC_PC_ILLINSN: exc_pc = {mtvec_i, `EXC_OFF_ILLINSN};</font>
+62         <font color = "red">0/1     ==>              `EXC_PC_ECALL:   exc_pc = {mtvec_i, `EXC_OFF_ECALL};</font>
+63         1/1                      `EXC_PC_LOAD:    exc_pc = {mtvec_i, `EXC_OFF_LSUERR};   // load/store access fault
+64         1/1                      `EXC_PC_IRQ:     exc_pc = {mtvec_i, 1'b0,
+65                                                              exc_vec_pc_mux_i[4:0], 2'b0};
+66         <font color = "red">0/1     ==>              default:;</font>
+67                              endcase
+68                          end
+69                          always @(*) begin
+70         1/1                  fetch_addr_n = 32'b0;
+71         1/1                  case (pc_mux_i)
+72         1/1                      `PC_BOOT:      fetch_addr_n = {boot_addr_i[31:8], `EXC_OFF_RST};
+73         1/1                      `PC_JUMP:      fetch_addr_n = jump_target_ex_i;
+74         1/1                      `PC_EXCEPTION: fetch_addr_n = exc_pc;
+75         1/1                      `PC_ERET:      fetch_addr_n = exception_pc_reg_i;
+76         <font color = "red">0/1     ==>              `PC_DBG_NPC:   fetch_addr_n = dbg_jump_addr_i;</font>
+77         <font color = "red">0/1     ==>              default:;</font>
+78                              endcase
+79                          end
+80                          rv32i_prefetch_buffer prefetch_i
+81                          (
+82                              .clk             (clk),
+83                              .rst_n           (rst_n),
+84                              .req_i           (req_i),
+85                              .branch_i        (branch_req),
+86                              .addr_i          ({fetch_addr_n[31:1], 1'b0}),
+87                              .ready_i         (fetch_ready),
+88                              .valid_o         (fetch_valid),
+89                              .rdata_o         (fetch_rdata),
+90                              .addr_o          (fetch_addr),
+91                              .instr_req_o     (instr_req_o),
+92                              .instr_addr_o    (instr_addr_o),
+93                              .instr_gnt_i     (instr_gnt_i),
+94                              .instr_rvalid_i  (instr_rvalid_i),
+95                              .instr_rdata_i   (instr_rdata_i),
+96                              .busy_o          (prefetch_busy)
+97                          );
+98                          always @(posedge clk or negedge rst_n) begin
+99         1/1                  if (!rst_n)
+100        1/1                      offset_fsm_cs &lt;= IDLE;
+101                             else
+102        1/1                      offset_fsm_cs &lt;= offset_fsm_ns;
+103                         end
+104                         always @(*) begin
+105        1/1                  offset_fsm_ns = offset_fsm_cs;
+106        1/1                  fetch_ready   = 1'b0;
+107        1/1                  branch_req    = 1'b0;
+108        1/1                  valid         = 1'b0;
+109                     
+110        1/1                  case (offset_fsm_cs)
+111                     
+112                                 IDLE: begin
+113        1/1                          if (req_i) begin
+114        1/1                              branch_req    = 1'b1;
+115        1/1                              offset_fsm_ns = WAIT;
+116                                     end
+                        MISSING_ELSE
+117                                 end
+118                                 WAIT: begin
+119        1/1                          if (fetch_valid) begin
+120        1/1                              valid = 1'b1;
+121        1/1                              if (req_i &amp;&amp; (~halt_if_i) &amp;&amp; id_ready_i) begin
+122        1/1                                  fetch_ready   = 1'b1;
+123        1/1                                  offset_fsm_ns = WAIT;
+124                                         end
+                        MISSING_ELSE
+125                                     end
+                        MISSING_ELSE
+126                                 end
+127                     
+128        1/1                      default: offset_fsm_ns = IDLE;
+129                     
+130                             endcase
+131        1/1                   if (pc_set_i) begin
+132        1/1                      valid         = 1'b0;
+133        1/1                      branch_req    = 1'b1;
+134        1/1                      offset_fsm_ns = WAIT;
+135                             end
+                        MISSING_ELSE
+136                         end
+137                         wire [31:0] instr_decompressed;
+138                         wire        illegal_c_insn;
+139                         wire        instr_compressed_int;
+140                         rv32i_compressed_decoder compressed_dec_i
+141                         (
+142                             .instr_i         (fetch_rdata),
+143                             .instr_o         (instr_decompressed),
+144                             .is_compressed_o (instr_compressed_int),
+145                             .illegal_instr_o (illegal_c_insn)
+146                         );
+147                        always @(posedge clk or negedge rst_n) begin
+148        1/1                  if (!rst_n) begin
+149        1/1                      instr_valid_id_o    &lt;= 1'b0;
+150        1/1                      instr_rdata_id_o    &lt;= 32'b0;
+151        1/1                      illegal_c_insn_id_o &lt;= 1'b0;
+152        1/1                      is_compressed_id_o  &lt;= 1'b0;
+153        1/1                      pc_id_o             &lt;= 32'b0;
+154                             end else begin
+155        1/1                      if (if_valid) begin
+156        1/1                          instr_valid_id_o    &lt;= 1'b1;
+157        1/1                          instr_rdata_id_o    &lt;= instr_decompressed;
+158        1/1                          illegal_c_insn_id_o &lt;= illegal_c_insn;
+159        1/1                          is_compressed_id_o  &lt;= instr_compressed_int;
+160        1/1                          pc_id_o             &lt;= pc_if_o;
+161        1/1                      end else if (clear_instr_valid_i) begin
+162        1/1                          instr_valid_id_o    &lt;= 1'b0;
+163                                 end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod19.html" >rv32i_if_stage</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">Conditions</td><td>13</td><td>12</td><td>92.31</td></tr>
+<tr class="s9"><td class="lf">Logical</td><td>13</td><td>12</td><td>92.31</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       121
+ EXPRESSION (req_i &amp;&amp; ((~halt_if_i)) &amp;&amp; id_ready_i)
+             --1--    -------2------    -----3----
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       166
+ EXPRESSION (valid &amp; id_ready_i)
+             --1--   -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       167
+ EXPRESSION (((~halt_if_i)) &amp; if_ready)
+             -------1------   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       170
+ EXPRESSION (((~fetch_valid)) | branch_req)
+             --------1-------   -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod19.html" >rv32i_if_stage</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Totals</td>
+<td class="rt">44</td>
+<td class="rt">26</td>
+<td class="rt">59.09 </td>
+</tr><tr class="s5">
+<td>Total Bits</td>
+<td class="rt">1016</td>
+<td class="rt">596</td>
+<td class="rt">58.66 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">508</td>
+<td class="rt">302</td>
+<td class="rt">59.45 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">508</td>
+<td class="rt">294</td>
+<td class="rt">57.87 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Ports</td>
+<td class="rt">28</td>
+<td class="rt">16</td>
+<td class="rt">57.14 </td>
+</tr><tr class="s5">
+<td>Port Bits</td>
+<td class="rt">674</td>
+<td class="rt">393</td>
+<td class="rt">58.31 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">337</td>
+<td class="rt">201</td>
+<td class="rt">59.64 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">337</td>
+<td class="rt">192</td>
+<td class="rt">56.97 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s6">
+<td>Signals</td>
+<td class="rt">16</td>
+<td class="rt">10</td>
+<td class="rt">62.50 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">342</td>
+<td class="rt">203</td>
+<td class="rt">59.36 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">171</td>
+<td class="rt">101</td>
+<td class="rt">59.06 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">171</td>
+<td class="rt">102</td>
+<td class="rt">59.65 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>boot_addr_i[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mtvec_i[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mtvec_i[4]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mtvec_i[22:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mtvec_i[23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>req_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_req_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_addr_o[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_addr_o[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_addr_o[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_addr_o[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_gnt_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_rvalid_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_rdata_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_valid_id_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_rdata_id_o[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_rdata_id_o[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>is_compressed_id_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>illegal_c_insn_id_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_if_o[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_if_o[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_if_o[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_if_o[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_id_o[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_id_o[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_id_o[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_id_o[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>clear_instr_valid_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_set_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[8:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_pc_reg_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_mux_i[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exc_pc_mux_i[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exc_pc_mux_i[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exc_vec_pc_mux_i[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exc_vec_pc_mux_i[4:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>jump_target_ex_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_jump_addr_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>halt_if_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>id_ready_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>if_busy_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>perf_imiss_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>if_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>offset_fsm_cs</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>offset_fsm_ns</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_req</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_addr_n[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fetch_addr_n[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_addr_n[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fetch_addr_n[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>exc_pc[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>exc_pc[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>exc_pc[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>exc_pc[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>exc_pc[11:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>exc_pc[12]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>exc_pc[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>exc_pc[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>prefetch_busy</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_rdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_addr[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fetch_addr[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fetch_addr[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fetch_addr[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>if_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>instr_decompressed[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>instr_decompressed[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>illegal_c_insn</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>instr_compressed_int</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod19.html" >rv32i_if_stage</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">25</td>
+<td class="rt">20</td>
+<td class="rt">80.00 </td>
+</tr><tr class="s4">
+<td>CASE</td>
+<td class="rt">60</td>
+<td class="rt">5</td>
+<td class="rt">2</td>
+<td class="rt">40.00 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">71</td>
+<td class="rt">6</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">99</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">110</td>
+<td class="rt">6</td>
+<td class="rt">6</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">131</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">148</td>
+<td class="rt">4</td>
+<td class="rt">4</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+60                 case (exc_pc_mux_i)
+                   <font color = "red">-1-</font>  
+61                     `EXC_PC_ILLINSN: exc_pc = {mtvec_i, `EXC_OFF_ILLINSN};
+           <font color = "red">            ==></font>
+62                     `EXC_PC_ECALL:   exc_pc = {mtvec_i, `EXC_OFF_ECALL};
+           <font color = "red">            ==></font>
+63                     `EXC_PC_LOAD:    exc_pc = {mtvec_i, `EXC_OFF_LSUERR};   // load/store access fault
+           <font color = "green">            ==></font>
+64                     `EXC_PC_IRQ:     exc_pc = {mtvec_i, 1'b0,
+           <font color = "green">            ==></font>
+65                                                 exc_vec_pc_mux_i[4:0], 2'b0};
+66                     default:;
+           <font color = "red">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>2'b00 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>2'b01 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b11 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+71                 case (pc_mux_i)
+                   <font color = "red">-1-</font>  
+72                     `PC_BOOT:      fetch_addr_n = {boot_addr_i[31:8], `EXC_OFF_RST};
+           <font color = "green">            ==></font>
+73                     `PC_JUMP:      fetch_addr_n = jump_target_ex_i;
+           <font color = "green">            ==></font>
+74                     `PC_EXCEPTION: fetch_addr_n = exc_pc;
+           <font color = "green">            ==></font>
+75                     `PC_ERET:      fetch_addr_n = exception_pc_reg_i;
+           <font color = "green">            ==></font>
+76                     `PC_DBG_NPC:   fetch_addr_n = dbg_jump_addr_i;
+           <font color = "red">            ==></font>
+77                     default:;
+           <font color = "red">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b000 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b100 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>3'b111 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+99                 if (!rst_n)
+                   <font color = "green">-1-</font>  
+100                    offset_fsm_cs <= IDLE;
+           <font color = "green">            ==></font>
+101                else
+102                    offset_fsm_cs <= offset_fsm_ns;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+110                case (offset_fsm_cs)
+                   <font color = "green">-1-</font>  
+111        
+112                    IDLE: begin
+113                        if (req_i) begin
+                           <font color = "green">-2-</font>  
+114                            branch_req    = 1'b1;
+           <font color = "green">                    ==></font>
+115                            offset_fsm_ns = WAIT;
+116                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+117                    end
+118                    WAIT: begin
+119                        if (fetch_valid) begin
+                           <font color = "green">-3-</font>  
+120                            valid = 1'b1;
+121                            if (req_i && (~halt_if_i) && id_ready_i) begin
+                               <font color = "green">-4-</font>                    
+122                                fetch_ready   = 1'b1;
+           <font color = "green">                        ==></font>
+123                                offset_fsm_ns = WAIT;
+124                            end
+                               MISSING_ELSE
+           <font color = "green">                    ==></font>
+125                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+126                    end
+127        
+128                    default: offset_fsm_ns = IDLE;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>IDLE </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>IDLE </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>WAIT </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>WAIT </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>WAIT </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+131                 if (pc_set_i) begin
+                    <font color = "green">-1-</font>  
+132                    valid         = 1'b0;
+           <font color = "green">            ==></font>
+133                    branch_req    = 1'b1;
+134                    offset_fsm_ns = WAIT;
+135                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+148                if (!rst_n) begin
+                   <font color = "green">-1-</font>  
+149                    instr_valid_id_o    <= 1'b0;
+           <font color = "green">            ==></font>
+150                    instr_rdata_id_o    <= 32'b0;
+151                    illegal_c_insn_id_o <= 1'b0;
+152                    is_compressed_id_o  <= 1'b0;
+153                    pc_id_o             <= 32'b0;
+154                end else begin
+155                    if (if_valid) begin
+                       <font color = "green">-2-</font>    
+156                        instr_valid_id_o    <= 1'b1;
+           <font color = "green">                ==></font>
+157                        instr_rdata_id_o    <= instr_decompressed;
+158                        illegal_c_insn_id_o <= illegal_c_insn;
+159                        is_compressed_id_o  <= instr_compressed_int;
+160                        pc_id_o             <= pc_if_o;
+161                    end else if (clear_instr_valid_i) begin
+                                <font color = "green">-3-</font>  
+162                        instr_valid_id_o    <= 1'b0;
+           <font color = "green">                ==></font>
+163                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_48">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_rv32i_if_stage">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

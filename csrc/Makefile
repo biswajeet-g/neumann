@@ -8,7 +8,7 @@ VSRC=..
 TARGET_ARCH=
 
 # Choose name of executable 
-PRODUCTBASE=$(VSRC)/vcs_work/simv_boot_nocg
+PRODUCTBASE=$(VSRC)/vcs_work/simv_boot_cov
 
 PRODUCT=$(PRODUCTBASE)
 
@@ -19,8 +19,9 @@ PRODUCT_TIMESTAMP=product_timestamp
 # Path to runtime library
 DEPLIBS=
 VCSUCLI=-lvcsucli
+BALIBS= 
 LLVM_FLAGS=
-RUNTIME=-lvcsnew -ldistsimclient -lsimprofile -luclinative /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/vcs_tls.o $(DEPLIBS) 
+RUNTIME=-lvcsnew -ldistsimclient -lsimprofile -lreader_common /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libBA.a -luclinative /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/vcs_tls.o $(DEPLIBS) 
 
 VCS_SAVE_RESTORE_OBJ=/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/vcs_save_restore_new.o
 
@@ -39,7 +40,7 @@ STDLIB =
 STRIPFLAGS= 
 
 PRE_LDFLAGS= # Loader Flags
-LDFLAGS= -rdynamic  -Wl,-rpath='$$ORIGIN'/simv_boot_nocg.daidir -Wl,-rpath=./simv_boot_nocg.daidir -Wl,-rpath=/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib -L/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib 
+LDFLAGS= -rdynamic  -Wl,-rpath='$$ORIGIN'/simv_boot_cov.daidir -Wl,-rpath=./simv_boot_cov.daidir -Wl,-rpath=/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib -L/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib 
 # Picarchive Flags
 PICLDFLAGS= -Wl,-rpath-link=./ 
 PIC_LD=ld
@@ -139,6 +140,6 @@ $(PRODUCT_TIMESTAMP) : elabMhIdDidWork_concat product_clean_order
 	@touch $(PRODUCT_TIMESTAMP)
 	@-if [ -d ./objs ]; then find ./objs -type d -empty -delete; fi
 
-$(PRODUCT) :  $(LD_VERSION_CHECK)  $(OBJS) $(DOTLIBS) $(DPI_STUB_OBJS) $(PLI_STUB_OBJS) $(CMODLIB) $(SYSC_STUB_LIB) $(DPI_ALLOW_MAIN_SO)  /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libvcsnew.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libdistsimclient.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libsimprofile.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libuclinative.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/vcs_tls.o /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libvcsucli.so  $(VCS_SAVE_RESTORE_OBJ) 
+$(PRODUCT) :  $(LD_VERSION_CHECK)  $(OBJS) $(DOTLIBS) $(DPI_STUB_OBJS) $(PLI_STUB_OBJS) $(CMODLIB) $(SYSC_STUB_LIB) $(DPI_ALLOW_MAIN_SO)  /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libvcsnew.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libdistsimclient.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libsimprofile.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libreader_common.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libBA.a /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libuclinative.so /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/vcs_tls.o /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libvcsucli.so  $(VCS_SAVE_RESTORE_OBJ) 
 	@touch $(PRODUCT)
 

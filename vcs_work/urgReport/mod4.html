@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: tb_bus</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_tb_bus'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_tb_bus')">tb_bus</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s4 cl rt"> 47.11</td>
+<td class="s8 cl rt"><a href="mod4.html#Line" > 85.60</a></td>
+<td class="s4 cl rt"><a href="mod4.html#Cond" > 47.83</a></td>
+<td class="s0 cl rt"><a href="mod4.html#Toggle" >  3.95</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod4.html#Branch" > 51.06</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/verification/soc_level/Test_bus/tb/tb_bus.sv')">/home/cdsllab/23BECF84_Wintern/neumann/verification/soc_level/Test_bus/tb/tb_bus.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod4.html#inst_tag_4"  onclick="showContent('inst_tag_4')">tb_bus</a></td>
+<td class="s4 cl rt"> 47.11</td>
+<td class="s8 cl rt"><a href="mod4.html#Line" > 85.60</a></td>
+<td class="s4 cl rt"><a href="mod4.html#Cond" > 47.83</a></td>
+<td class="s0 cl rt"><a href="mod4.html#Toggle" >  3.95</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod4.html#Branch" > 51.06</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_tb_bus'>
+<hr>
+<a name="inst_tag_4"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_4" >tb_bus</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s4 cl rt"> 47.11</td>
+<td class="s8 cl rt"><a href="mod4.html#Line" > 85.60</a></td>
+<td class="s4 cl rt"><a href="mod4.html#Cond" > 47.83</a></td>
+<td class="s0 cl rt"><a href="mod4.html#Toggle" >  3.95</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod4.html#Branch" > 51.06</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s5 cl rt"> 51.20</td>
+<td class="s7 cl rt"> 73.69</td>
+<td class="s3 cl rt"> 39.33</td>
+<td class="s5 cl rt"> 52.04</td>
+<td class="s2 cl rt"> 29.94</td>
+<td class="s6 cl rt"> 60.98</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<span class=inst>none</span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod24.html#inst_tag_55" id="tag_urg_inst_55">dut</a></td>
+<td class="s5 cl rt"> 51.08</td>
+<td class="s7 cl rt"> 72.51</td>
+<td class="s3 cl rt"> 39.28</td>
+<td class="s5 cl rt"> 52.36</td>
+<td class="s2 cl rt"> 29.94</td>
+<td class="s6 cl rt"> 61.30</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_tb_bus'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod4.html" >tb_bus</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>257</td><td>220</td><td>85.60</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>27</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>28</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>48</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>51</td><td>14</td><td>10</td><td>71.43</td></tr>
+<tr class="s10"><td class="lf">INITIAL</td><td>68</td><td>17</td><td>17</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>79</td><td>13</td><td>13</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>84</td><td>10</td><td>7</td><td>70.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>89</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>91</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>95</td><td>7</td><td>5</td><td>71.43</td></tr>
+<tr class="s6"><td class="lf">ROUTINE</td><td>100</td><td>6</td><td>4</td><td>66.67</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>109</td><td>7</td><td>7</td><td>100.00</td></tr>
+<tr class="s3"><td class="lf">ROUTINE</td><td>114</td><td>3</td><td>1</td><td>33.33</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>117</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s9"><td class="lf">ROUTINE</td><td>124</td><td>41</td><td>38</td><td>92.68</td></tr>
+<tr class="s9"><td class="lf">ROUTINE</td><td>147</td><td>58</td><td>56</td><td>96.55</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>198</td><td>12</td><td>12</td><td>100.00</td></tr>
+<tr class="s5"><td class="lf">ROUTINE</td><td>211</td><td>17</td><td>10</td><td>58.82</td></tr>
+<tr class="s7"><td class="lf">INITIAL</td><td>228</td><td>41</td><td>29</td><td>70.73</td></tr>
+</table>
+<pre class="code"><br clear=all>
+26                        logic clk = 0, rst_n = 0;
+27         2/2            always #5 clk = ~clk;
+28         1/1            always @(posedge clk) cyc++;
+29                      
+30                        logic        dbg_rx = 1;
+31                        wire         dbg_tx, uart_tx, halted;
+32                        wire  [31:0] gpio_o, gpio_oe;
+33                        wire  [31:0] gpio_i = {2'b01, 30'b0};
+34                        wire         spi_mosi, spi_sck, sdc_mosi, sdc_sck;
+35                        wire  [3:0]  spi_cs, sdc_cs;
+36                      
+37                        neumann_soc #(.CLK_GATING(CLK_GATING), .DBG_CLKS_PER_BIT(DBG_BIT)) dut (
+38                          .clk_i(clk), .rst_ni(rst_n), .test_en_i(1'b0), .fetch_enable_i(1'b1),
+39                          .dbg_rx_i(dbg_rx), .dbg_tx_o(dbg_tx), .dbg_halted_o(halted),
+40                          .uart_rx_i(1'b1), .uart_tx_o(uart_tx),
+41                          .gpio_i(gpio_i), .gpio_o(gpio_o), .gpio_oe_o(gpio_oe),
+42                          .spi_miso_i(1'b0), .spi_mosi_o(spi_mosi), .spi_cs_o(spi_cs), .spi_sck_o(spi_sck),
+43                          .sdc_miso_i(1'b0), .sdc_mosi_o(sdc_mosi), .sdc_cs_o(sdc_cs), .sdc_sck_o(sdc_sck));
+44                      
+45                        `define ROM  dut.u_uncore.bootrom.bootrom.memory.ROM
+46                        `define IRAM dut.u_uncore.ram.ram.memory.ram.RAM
+47                        `define DRAM dut.u_dram.memory.ram.RAM
+48         1/1            function automatic logic [31:0] dram(int unsigned byte_off); return `DRAM[byte_off / 4]; endfunction
+49                      
+50                        function automatic int load(string f, int which, int unsigned w0);
+51         1/1              int fd, n = 0; logic [31:0] w;
+52         1/1              fd = $fopen(f, &quot;r&quot;);
+53         <font color = "red">1/4     ==>      if (fd == 0) begin $display(&quot;ERROR: cannot open %s&quot;, f); errors++; return 0; end</font>
+                        MISSING_ELSE
+54         1/1              while ($fscanf(fd, &quot;%h&quot;, w) == 1) begin
+55         1/1                case (which)
+56         1/1                  0: `ROM[w0 + n]  = w;
+57         1/1                  1: `IRAM[w0 + n] = w;
+58         <font color = "red">0/1     ==>          default: `DRAM[w0 + n] = w;</font>
+59                            endcase
+60         1/1                n++;
+61                          end
+                   <font color = "red">==>  WHILE_FALSE</font>
+62         1/1              $fclose(fd);
+63         1/1              return n;
+64                        endfunction
+65                      
+66                        // ---------------------------------------------------------------- debug link (host side)
+67                        logic [7:0] dbg_rxq [$];
+68         1/1            initial forever begin
+69                          logic [7:0] c;
+70         3/3              do @(posedge clk); while (dbg_tx !== 1'b0);
+                   <font color = "red">==>  WHILE_FALSE</font>
+71         3/3              repeat (DBG_BIT / 2 - 1) @(posedge clk);
+                        REPEAT_FALSE
+72         1/1              if (dbg_tx == 0) begin
+73         4/4                for (int b = 0; b &lt; 8; b++) begin repeat (DBG_BIT) @(posedge clk); c[b] = dbg_tx; end
+                        REPEAT_FALSE
+73         1/1                for (int b = 0; b &lt; 8; b++) begin repeat (DBG_BIT) @(posedge clk); c[b] = dbg_tx; end
+74         3/3                repeat (DBG_BIT) @(posedge clk);
+                        REPEAT_FALSE
+75         1/1                dbg_rxq.push_back(c);
+76                          end
+                   <font color = "red">==>  MISSING_ELSE</font>
+77                        end
+78                        task automatic dsend(logic [7:0] c);
+79         4/4              dbg_rx = 0; repeat (DBG_BIT) @(posedge clk);
+                        REPEAT_FALSE
+80         5/5              for (int b = 0; b &lt; 8; b++) begin dbg_rx = c[b]; repeat (DBG_BIT) @(posedge clk); end
+81         4/4              dbg_rx = 1; repeat (DBG_BIT) @(posedge clk);
+82                        endtask
+83                        task automatic drecv(output logic [7:0] c);
+84         1/1              int t = 0;
+85         4/4              while (dbg_rxq.size() == 0 &amp;&amp; t &lt; 20000) begin @(posedge clk); t++; end
+                   <font color = "red">==>  WHILE_FALSE</font>
+86         <font color = "red">1/4     ==>      if (dbg_rxq.size() == 0) begin $display(&quot;ERROR: debug link: no reply&quot;); errors++; c = 8'h00; end</font>
+87         1/1              else c = dbg_rxq.pop_front();
+88                        endtask
+89         2/2            task automatic dword(logic [31:0] w); for (int b = 0; b &lt; 4; b++) dsend(w[8*b +: 8]); endtask
+90                        task automatic drecv32(output logic [31:0] w);
+91         3/3              logic [7:0] c; for (int b = 0; b &lt; 4; b++) begin drecv(c); w[8*b +: 8] = c; end
+92                        endtask
+93                        task automatic wmem(logic [31:0] a, logic [31:0] v);
+94                          logic [7:0] c;
+95         4/4              dsend(8'h41); dword(a); dword(v); drecv(c);
+96         <font color = "red">1/3     ==>      if (c !== 8'h90) begin $display(&quot;ERROR: WMEM %08h: reply %02h, expected ACK 90&quot;, a, c); errors++; end</font>
+                        MISSING_ELSE
+97                        endtask
+98                        task automatic rmem_check(logic [31:0] a, logic [31:0] exp);
+99                          logic [31:0] w;
+100        3/3              dsend(8'h40); dword(a); drecv32(w);
+101        <font color = "red">1/3     ==>      if (w !== exp) begin $display(&quot;ERROR: RMEM %08h = %08h, expected %08h&quot;, a, w, exp); errors++; end</font>
+                        MISSING_ELSE
+102                       endtask
+103                     
+104                       // One debug transaction: send the bytes, collect nrx reply bytes (w = first 4, LSB first).
+105                       // Table-driven on purpose: every call of a timed task is a coroutine for Verilator, and
+106                       // hundreds of call sites make the C++ build take tens of minutes.
+107                       task automatic dx(input logic [7:0] tx[$], input int nrx, output logic [31:0] w);
+108                         logic [7:0] c;
+109        2/2              foreach (tx[i]) dsend(tx[i]);
+110        1/1              w = 0;
+111        4/4              for (int i = 0; i &lt; nrx; i++) begin drecv(c); if (i &lt; 4) w[8*i +: 8] = c; end
+                        MISSING_ELSE
+112                       endtask
+113                       function automatic void chk(string what, logic [31:0] got, logic [31:0] exp);
+114        <font color = "red">1/3     ==>      if (got !== exp) begin $display(&quot;ERROR: %s: got %08h, expected %08h&quot;, what, got, exp); errors++; end</font>
+                        MISSING_ELSE
+115                       endfunction
+116                       function automatic void q32(ref logic [7:0] q[$], input logic [31:0] v);
+117        2/2              for (int b = 0; b &lt; 4; b++) q.push_back(v[8*b +: 8]);
+118                       endfunction
+119                     
+120                       // debug link robustness: bus-error reply, stalled-payload timeout, framing errors
+121                       task automatic debug_link_checks();
+122                         logic [31:0] w;
+123                         logic [7:0] q[$];
+124        3/3              q = {8'h41}; q32(q, 32'h2000_0000); q32(q, 32'h1234_5678);
+125        2/2              dx(q, 1, w); chk(&quot;WMEM to unmapped address&quot;, w, 32'h91);
+126        2/2              dx({8'h04}, 1, w); chk(&quot;STATUS after bus error&quot;, w, 32'h02);
+127        3/3              q = {8'h40}; q32(q, 32'h8000_0080); dx(q, 4, w);
+128        2/2              dx({8'h04}, 1, w); chk(&quot;STATUS after good RMEM&quot;, w, 32'h00);
+129                         // host stops after 0x41 + 3 address bytes: the unit must drop it, not glue the next bytes on
+130        1/1              dx({8'h41, 8'h00, 8'h00, 8'h01}, 0, w);
+131        3/3              repeat (4096 * DBG_BIT + 100) @(posedge clk);
+                        REPEAT_FALSE
+132        2/2              dx({8'h04}, 1, w); chk(&quot;STATUS after stalled WMEM&quot;, w, 32'h00);
+133                         // byte with a 0 stop bit (noise / wrong baud) must be ignored
+134        4/4              dbg_rx = 0; repeat (DBG_BIT) @(posedge clk);
+                        REPEAT_FALSE
+135        5/5              for (int b = 0; b &lt; 8; b++) begin dbg_rx = (8'h04 &gt;&gt; b) &amp; 1; repeat (DBG_BIT) @(posedge clk); end
+136        3/3              repeat (DBG_BIT) @(posedge clk); dbg_rx = 1; repeat (40 * DBG_BIT) @(posedge clk);
+                        REPEAT_FALSE
+136        4/4              repeat (DBG_BIT) @(posedge clk); dbg_rx = 1; repeat (40 * DBG_BIT) @(posedge clk);
+                        REPEAT_FALSE
+137        <font color = "red">1/4     ==>      if (dbg_rxq.size() != 0) begin $display(&quot;ERROR: framing-error byte got a reply&quot;); errors++; dbg_rxq.delete(); end</font>
+                        MISSING_ELSE
+138        2/2              dx({8'h04}, 1, w); chk(&quot;STATUS after framing error&quot;, w, 32'h00);
+139        1/1              $display(&quot;[cyc %0d] debug link checks done&quot;, cyc);
+140                       endtask
+141                     
+142                       // core debug commands while the program polls DRAM+0x24: halt, regs, CSRs, PC, step, resume.
+143                       // Every write is undone, so the program must still finish with the golden results.
+144                       task automatic core_debug_checks();
+145                         logic [31:0] w, npc, npc0, save, v;
+146                         logic [7:0] q[$];
+147        1/1              int moved = 0;
+148        2/2              dx({8'h01}, 1, w); chk(&quot;HALT&quot;, w, 32'h90);
+149        2/2              dx({8'h04}, 1, w); chk(&quot;STATUS while halted&quot;, w, 32'h01);
+150        1/1              dx({8'h30}, 8, npc0);
+151        2/2              dx({8'h30}, 8, npc); chk(&quot;NPC while halted&quot;, npc, npc0);
+152        1/1              for (int r = 0; r &lt; 32; r++) begin
+153        1/1                dx({8'h10, r[7:0]}, 4, w);
+154        2/2                if (r == 0) chk(&quot;x0&quot;, w, 0);
+                        MISSING_ELSE
+155        2/2                if (r == 31) save = w;
+                        MISSING_ELSE
+156                         end
+157                         // x31: every data bit both ways, read back, restore; x0 stays 0
+158        1/1              for (int i = 0; i &lt; 6; i++) begin
+159                           logic [7:0] reg_idx;
+160        1/1                reg_idx = (i == 5) ? 8'd0 : 8'd31;
+161        1/1                v = (i == 0) ? 32'hFFFF_FFFF : (i == 1) ? 32'h0000_0000 : (i == 2) ? 32'hA5A5_5A5A :
+162                               (i == 3) ? 32'h5A5A_A5A5 : (i == 4) ? save : 32'hFFFF_FFFF;
+163        2/2                q = {8'h11, reg_idx}; q32(q, v);
+164        2/2                dx(q, 1, w); chk(&quot;WREG&quot;, w, 32'h90);
+165        2/2                dx({8'h10, reg_idx}, 4, w); chk(&quot;RREG after WREG&quot;, w, (i == 5) ? 32'h0 : v);
+166                         end
+167                         // CSRs: read all 5, mepc write / read / restore
+168        1/1              for (int i = 0; i &lt; 5; i++) begin
+169                           logic [11:0] a;
+170        1/1                a = (i == 0) ? 12'h300 : (i == 1) ? 12'h305 : (i == 2) ? 12'h341 : (i == 3) ? 12'h342 : 12'hF14;
+171        1/1                dx({8'h20, a[7:0], {4'h0, a[11:8]}}, 4, w);
+172        2/2                if (i == 2) save = w;
+                        MISSING_ELSE
+173        2/2                if (i == 4) chk(&quot;mhartid&quot;, w, 0);
+                        MISSING_ELSE
+174                         end
+175        1/1              for (int i = 0; i &lt; 2; i++) begin
+176        1/1                v = i ? save : 32'h8000_1234;
+177        2/2                q = {8'h21, 8'h41, 8'h03}; q32(q, v);
+178        2/2                dx(q, 1, w); chk(&quot;WCSR mepc&quot;, w, 32'h90);
+179        2/2                dx({8'h20, 8'h41, 8'h03}, 4, w); chk(&quot;mepc after WCSR&quot;, w, v);
+180                         end
+181                         // single steps: still halted after each, and the PC moves
+182        1/1              for (int k = 0; k &lt; 8; k++) begin
+183        2/2                dx({8'h03}, 1, w); chk(&quot;STEP&quot;, w, 32'h90);
+184        3/3                repeat (50) @(posedge clk);
+                        REPEAT_FALSE
+185        2/2                dx({8'h04}, 1, w); chk(&quot;STATUS after STEP&quot;, w, 32'h01);
+186        1/1                dx({8'h30}, 8, npc);
+187        2/2                if (npc !== npc0) moved++;
+                   <font color = "red">==>  MISSING_ELSE</font>
+188        1/1                npc0 = npc;
+189                         end
+190        <font color = "red">1/3     ==>      if (moved == 0) begin $display(&quot;ERROR: 8 single steps did not move the PC&quot;); errors++; end</font>
+                        MISSING_ELSE
+191        2/2              dx({8'h02}, 1, w); chk(&quot;RESUME&quot;, w, 32'h90);
+192        2/2              dx({8'h04}, 1, w); chk(&quot;STATUS after RESUME&quot;, w, 32'h00);
+193        1/1              $display(&quot;[cyc %0d] core debug checks done (%0d of 8 steps moved the PC)&quot;, cyc, moved);
+194                       endtask
+195                     
+196                       task automatic three_masters();
+197                         int t0;
+198        3/3              while (dram('h20) != 32'h5741 &amp;&amp; cyc &lt; max_cyc) @(posedge clk);
+                   <font color = "red">==>  WHILE_FALSE</font>
+199        1/1              t0 = cyc;
+200        1/1              $display(&quot;[cyc %0d] program loop running: debug unit starts writing DRAM and reading IRAM&quot;, cyc);
+201        1/1              for (int i = 0; i &lt; 64; i++) begin
+202        1/1                wmem(32'h8001_1000 + 4 * i, 32'hDB00_0000 | ((i * 32'h0101_0101) &amp; 32'h00FF_FFFF));
+203        2/2                if (i % 8 == 7) rmem_check(32'h8000_0080 + 4 * i, `IRAM[('h80 + 4 * i) / 4]);
+                        MISSING_ELSE
+204                         end
+205        1/1              core_debug_checks();
+206        1/1              wmem(32'h8001_0024, 32'h0000_0D0E);
+207        1/1              $display(&quot;[cyc %0d] debug unit done (%0d cycles of concurrent traffic)&quot;, cyc, cyc - t0);
+208                       endtask
+209                     
+210                       task automatic check_results();
+211        1/1              int fd, n = 0; logic [31:0] g, r;
+212        1/1              fd = $fopen(golden_file, &quot;r&quot;);
+213        <font color = "red">1/4     ==>      if (fd == 0) begin $display(&quot;ERROR: cannot open %s&quot;, golden_file); errors++; return; end</font>
+                        MISSING_ELSE
+214        1/1              while ($fscanf(fd, &quot;%h&quot;, g) == 1) begin
+215        1/1                r = dram('h1C00 + 4 * n);
+216        <font color = "red">1/3     ==>        if (r !== g) begin $display(&quot;  [%2d] got %08h expected %08h  MISMATCH&quot;, n, r, g); errors++; end</font>
+                        MISSING_ELSE
+217        1/1                n++;
+218                         end
+                   <font color = "red">==>  WHILE_FALSE</font>
+219        1/1              $fclose(fd);
+220        1/1              if (dram('h1BFC) != n) begin
+221        <font color = "red">0/2     ==>        $display(&quot;ERROR: RESULT_N = %0d, golden has %0d&quot;, dram('h1BFC), n); errors++;</font>
+222                         end
+                        MISSING_ELSE
+223        1/1              $display(&quot;checked %0d results against %s: %0s&quot;, n, golden_file, errors ? &quot;FAIL&quot; : &quot;all match&quot;);
+224                       endtask
+225                     
+226                       initial begin
+227                         int nrom, ni, nd;
+228        <font color = "red">1/2     ==>      if (!$value$plusargs(&quot;ROM=%s&quot;, rom_file))       rom_file = &quot;sw/boot/rom.hex&quot;;</font>
+                        MISSING_ELSE
+229        <font color = "red">1/2     ==>      if (!$value$plusargs(&quot;IRAM=%s&quot;, iram_file))     iram_file = &quot;&quot;;</font>
+                        MISSING_ELSE
+230        <font color = "red">1/2     ==>      if (!$value$plusargs(&quot;DRAM=%s&quot;, dram_file))     dram_file = &quot;&quot;;</font>
+                        MISSING_ELSE
+231        <font color = "red">1/2     ==>      if (!$value$plusargs(&quot;GOLDEN=%s&quot;, golden_file)) golden_file = &quot;&quot;;</font>
+                        MISSING_ELSE
+232        <font color = "red">1/2     ==>      if (!$value$plusargs(&quot;NAME=%s&quot;, name))          name = &quot;?&quot;;</font>
+                        MISSING_ELSE
+233        2/2              if (!$value$plusargs(&quot;MAXCYC=%d&quot;, max_cyc))     max_cyc = 3000000;
+                   <font color = "red">==>  MISSING_ELSE</font>
+234        2/2              #1;
+235        1/1              nrom = load(rom_file, 0, 0);
+236        1/1              ni   = load(iram_file, 1, 0);
+237        1/1              nd   = (dram_file != &quot;&quot;) ? load(dram_file, 2, 'h40 / 4) : 0;
+238        1/1              $display(&quot;%s: ROM %0d, IRAM %0d, DRAM %0d words&quot;, name, nrom, ni, nd);
+239        <font color = "red">1/3     ==>      if (nrom == 0 || ni == 0) begin errors++; max_cyc = 0; end</font>
+                        MISSING_ELSE
+240        3/3              repeat (5) @(posedge clk);
+                        REPEAT_FALSE
+241        1/1              rst_n = (max_cyc != 0);
+242        3/3              if (rst_n) begin three_masters(); debug_link_checks(); end
+                   <font color = "red">==>  MISSING_ELSE</font>
+243        <font color = "red">1/3     ==>      while (dram('h00) != 32'hC0DE0001 &amp;&amp; (dram('h00) &gt;&gt; 20) != 32'hBAD &amp;&amp; cyc &lt; max_cyc) @(posedge clk);</font>
+                   <font color = "red">==>  WHILE_FALSE</font>
+244        1/1              if (dram('h00) != 32'hC0DE0001) begin
+245        <font color = "red">0/1     ==>        $display(&quot;ERROR: program did not finish: SIG_STATUS %08h, cycle %0d, RESULT_N %0d&quot;,</font>
+246                                    dram('h00), cyc, dram('h1BFC));
+247        <font color = "red">0/1     ==>        errors++;</font>
+248                         end else begin
+249        1/1                $display(&quot;[cyc %0d] program done&quot;, cyc);
+250        1/1                check_results();
+251                         end
+252        1/1              $display(&quot;tb_bus %s CLK_GATING=%0d: cycles %0d, errors %0d&quot;, name, CLK_GATING, cyc, errors);
+253        <font color = "red">2/3     ==>      if (errors == 0) $display(&quot;RESULT: PASS&quot;); else $display(&quot;RESULT: FAIL&quot;);</font>
+254        1/1              $finish;
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod4.html" >tb_bus</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s4"><td class="lf">Conditions</td><td>23</td><td>11</td><td>47.83</td></tr>
+<tr class="s4"><td class="lf">Logical</td><td>23</td><td>11</td><td>47.83</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       53
+ EXPRESSION (fd == 0)
+            ----1----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       72
+ EXPRESSION (dbg_tx == 1'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       190
+ EXPRESSION (moved == 0)
+            ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       213
+ EXPRESSION (fd == 0)
+            ----1----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       237
+ EXPRESSION ((dram_file != &quot;\000&quot;) ? load(dram_file, 2, ('h00000040 / 4)) : 0)
+             ----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       237
+ SUB-EXPRESSION (dram_file != &quot;\000&quot;)
+                ----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       239
+ EXPRESSION ((nrom == 0) || (ni == 0))
+             -----1-----    ----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       239
+ SUB-EXPRESSION (nrom == 0)
+                -----1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       239
+ SUB-EXPRESSION (ni == 0)
+                ----1----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       241
+ EXPRESSION (max_cyc != 0)
+            -------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       253
+ EXPRESSION (errors == 0)
+            ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod4.html" >tb_bus</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s2">
+<td>Totals</td>
+<td class="rt">15</td>
+<td class="rt">4</td>
+<td class="rt">26.67 </td>
+</tr><tr class="s0">
+<td>Total Bits</td>
+<td class="rt">228</td>
+<td class="rt">9</td>
+<td class="rt">3.95  </td>
+</tr><tr class="s0">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">114</td>
+<td class="rt">5</td>
+<td class="rt">4.39  </td>
+</tr><tr class="s0">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">114</td>
+<td class="rt">4</td>
+<td class="rt">3.51  </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s2">
+<td>Signals</td>
+<td class="rt">15</td>
+<td class="rt">4</td>
+<td class="rt">26.67 </td>
+</tr><tr class="s0">
+<td>Signal Bits</td>
+<td class="rt">228</td>
+<td class="rt">9</td>
+<td class="rt">3.95  </td>
+</tr><tr class="s0">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">114</td>
+<td class="rt">5</td>
+<td class="rt">4.39  </td>
+</tr><tr class="s0">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">114</td>
+<td class="rt">4</td>
+<td class="rt">3.51  </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_rx</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_tx</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>uart_tx</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>halted</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>gpio_o[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>gpio_oe[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>gpio_i[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>spi_mosi</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>spi_sck</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>sdc_mosi</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>sdc_sck</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>spi_cs[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>sdc_cs[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod4.html" >tb_bus</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Branches</td>
+<td></td>
+<td class="rt">47</td>
+<td class="rt">24</td>
+<td class="rt">51.06 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">72</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">228</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">229</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">230</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">231</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">232</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">233</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>TERNARY</td>
+<td class="rt">237</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">239</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">242</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">244</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">253</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">86</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">96</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">101</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">137</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">190</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">213</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">216</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">220</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">53</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">55</td>
+<td class="rt">3</td>
+<td class="rt">2</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">114</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+72             if (dbg_tx == 0) begin
+               <font color = "red">-1-</font>  
+73               for (int b = 0; b < 8; b++) begin repeat (DBG_BIT) @(posedge clk); c[b] = dbg_tx; end
+           <font color = "green">      ==></font>
+74               repeat (DBG_BIT) @(posedge clk);
+75               dbg_rxq.push_back(c);
+76             end
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+228            if (!$value$plusargs("ROM=%s", rom_file))       rom_file = "sw/boot/rom.hex";
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+229            if (!$value$plusargs("IRAM=%s", iram_file))     iram_file = "";
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+230            if (!$value$plusargs("DRAM=%s", dram_file))     dram_file = "";
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+231            if (!$value$plusargs("GOLDEN=%s", golden_file)) golden_file = "";
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+232            if (!$value$plusargs("NAME=%s", name))          name = "?";
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+233            if (!$value$plusargs("MAXCYC=%d", max_cyc))     max_cyc = 3000000;
+               <font color = "red">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+237            nd   = (dram_file != "") ? load(dram_file, 2, 'h40 / 4) : 0;
+                                        <font color = "red">-1-</font>  
+                                        <font color = "red">==></font>  
+                                        <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+239            if (nrom == 0 || ni == 0) begin errors++; max_cyc = 0; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+242            if (rst_n) begin three_masters(); debug_link_checks(); end
+               <font color = "red">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+244            if (dram('h00) != 32'hC0DE0001) begin
+               <font color = "red">-1-</font>  
+245              $display("ERROR: program did not finish: SIG_STATUS %08h, cycle %0d, RESULT_N %0d",
+           <font color = "red">      ==></font>
+246                       dram('h00), cyc, dram('h1BFC));
+247              errors++;
+248            end else begin
+249              $display("[cyc %0d] program done", cyc);
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+253            if (errors == 0) $display("RESULT: PASS"); else $display("RESULT: FAIL");
+               <font color = "red">-1-</font>  
+               <font color = "green">==></font>  
+               <font color = "red">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+86             if (dbg_rxq.size() == 0) begin $display("ERROR: debug link: no reply"); errors++; c = 8'h00; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+87             else c = dbg_rxq.pop_front();
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+96             if (c !== 8'h90) begin $display("ERROR: WMEM %08h: reply %02h, expected ACK 90", a, c); errors++; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+101            if (w !== exp) begin $display("ERROR: RMEM %08h = %08h, expected %08h", a, w, exp); errors++; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+137            if (dbg_rxq.size() != 0) begin $display("ERROR: framing-error byte got a reply"); errors++; dbg_rxq.delete(); end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+190            if (moved == 0) begin $display("ERROR: 8 single steps did not move the PC"); errors++; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+213            if (fd == 0) begin $display("ERROR: cannot open %s", golden_file); errors++; return; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+216              if (r !== g) begin $display("  [%2d] got %08h expected %08h  MISMATCH", n, r, g); errors++; end
+                 <font color = "red">-1-</font>  
+           <font color = "red">      ==></font>
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+220            if (dram('h1BFC) != n) begin
+               <font color = "red">-1-</font>  
+221              $display("ERROR: RESULT_N = %0d, golden has %0d", dram('h1BFC), n); errors++;
+           <font color = "red">      ==></font>
+222            end
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+53             if (fd == 0) begin $display("ERROR: cannot open %s", f); errors++; return 0; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+55               case (which)
+                 <font color = "red">-1-</font>  
+56                 0: `ROM[w0 + n]  = w;
+           <font color = "green">        ==></font>
+57                 1: `IRAM[w0 + n] = w;
+           <font color = "green">        ==></font>
+58                 default: `DRAM[w0 + n] = w;
+           <font color = "red">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>0 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+114            if (got !== exp) begin $display("ERROR: %s: got %08h, expected %08h", what, got, exp); errors++; end
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_4">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_tb_bus">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

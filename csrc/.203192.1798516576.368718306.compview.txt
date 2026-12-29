@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798516576.606838758, "rt":2.68, "ut":1.19, "st":0.08}}
+{"vcselab":{"timestamp_begin":1798516579.327139937, "rt":1.21, "ut":0.13, "st":0.03}}
+{"link":{"timestamp_begin":1798516580.564376811, "rt":0.14, "ut":0.07, "st":0.04}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798516576.368098566}
+{"VCS_COMP_END_TIME": 1798516580.774795156}
+{"vcs1": {"peak_mem": 469924}}
+{"vcselab": {"peak_mem": 183132}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -cm line+cond+fsm+tgl+branch -cm_dir vcs_work/cov.vdb -cm_name bus_cg1 -file neumann_soc.f verification/soc_level/Test_bus/tb/tb_bus.sv verification/soc_level/Test_bus/tb/dpi_getenv.c -top tb_bus -o vcs_work/simv_bus_cov -l vcs_work/logs/bus_cov_compile.log"}

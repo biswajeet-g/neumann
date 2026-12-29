@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: clint_apb</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_clint_apb'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_clint_apb')">clint_apb</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s3 cl rt"> 30.00</td>
+<td class="s3 cl rt"><a href="mod30.html#Line" > 37.50</a></td>
+<td class="s1 cl rt"><a href="mod30.html#Cond" > 13.04</a></td>
+<td class="s3 cl rt"><a href="mod30.html#Toggle" > 36.13</a></td>
+<td class="wht cl rt"></td>
+<td class="s3 cl rt"><a href="mod30.html#Branch" > 33.33</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/peripherals/src/uncore/clint_apb.sv')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/peripherals/src/uncore/clint_apb.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod30.html#inst_tag_62"  onclick="showContent('inst_tag_62')">tb_bus.dut.u_uncore.clint.clint</a></td>
+<td class="s3 cl rt"> 30.00</td>
+<td class="s3 cl rt"><a href="mod30.html#Line" > 37.50</a></td>
+<td class="s1 cl rt"><a href="mod30.html#Cond" > 13.04</a></td>
+<td class="s3 cl rt"><a href="mod30.html#Toggle" > 36.13</a></td>
+<td class="wht cl rt"></td>
+<td class="s3 cl rt"><a href="mod30.html#Branch" > 33.33</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_clint_apb'>
+<hr>
+<a name="inst_tag_62"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_62" >tb_bus.dut.u_uncore.clint.clint</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s3 cl rt"> 30.00</td>
+<td class="s3 cl rt"><a href="mod30.html#Line" > 37.50</a></td>
+<td class="s1 cl rt"><a href="mod30.html#Cond" > 13.04</a></td>
+<td class="s3 cl rt"><a href="mod30.html#Toggle" > 36.13</a></td>
+<td class="wht cl rt"></td>
+<td class="s3 cl rt"><a href="mod30.html#Branch" > 33.33</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s3 cl rt"> 30.00</td>
+<td class="s3 cl rt"> 37.50</td>
+<td class="s1 cl rt"> 13.04</td>
+<td class="s3 cl rt"> 36.13</td>
+<td class="wht cl rt"></td>
+<td class="s3 cl rt"> 33.33</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s5 cl rt"> 52.24</td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"> 61.54</td>
+<td class="s4 cl rt"> 42.95</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod32.html#inst_tag_65" >u_uncore</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_clint_apb'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod30.html" >clint_apb</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s3"><td class="lf">TOTAL</td><td></td><td>32</td><td>12</td><td>37.50</td></tr>
+<tr class="s4"><td class="lf">ALWAYS</td><td>87</td><td>7</td><td>3</td><td>42.86</td></tr>
+<tr class="s2"><td class="lf">ALWAYS</td><td>97</td><td>14</td><td>4</td><td>28.57</td></tr>
+<tr class="s4"><td class="lf">ALWAYS</td><td>113</td><td>11</td><td>5</td><td>45.45</td></tr>
+</table>
+<pre class="code"><br clear=all>
+86                          always_ff @(posedge PCLK) begin
+87         1/1                case (entry)
+88         1/1                  CLINT_MSIP:      PRDATA &lt;= {31'b0, MSIP};
+89         <font color = "red">0/1     ==>          CLINT_MTIMECMP:  PRDATA &lt;= MTIMECMP[31:0];</font>
+90         <font color = "red">0/1     ==>          CLINT_MTIMECMPH: PRDATA &lt;= MTIMECMP[63:32];</font>
+91         <font color = "red">0/1     ==>          CLINT_MTIME:     PRDATA &lt;= MTIME[31:0];</font>
+92         <font color = "red">0/1     ==>          CLINT_MTIMEH:    PRDATA &lt;= MTIME[63:32];</font>
+93         1/1                  default:         PRDATA &lt;= '0;
+94                            endcase
+95                          end
+96                          always_ff @(posedge PCLK)
+97         1/1                if (~PRESETn) begin
+98         1/1                  MSIP &lt;= 1'b0;
+99         1/1                  MTIMECMP &lt;= 64'hFFFFFFFFFFFFFFFF; // Spec says MTIMECMP is not reset, but we reset to maximum value to prevent spurious timer interrupts
+100        1/1                end else if (memwrite) begin
+101        <font color = "red">0/2     ==>          if ((entry == CLINT_MSIP) &amp; PSTRB[0]) MSIP &lt;= PWDATA[0]; // only a write of byte 0 changes MSIP</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+102        <font color = "red">0/1     ==>          if (entry == CLINT_MTIMECMP)</font>
+103        <font color = "red">0/1     ==>            for (j = 0; j &lt; P.XLEN/8; j++)</font>
+104        <font color = "red">0/1     ==>              if (PSTRB[j])</font>
+105        <font color = "red">0/1     ==>                MTIMECMP[j*8 +: 8] &lt;= PWDATA[j*8 +: 8];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+106        <font color = "red">0/1     ==>          if (entry == CLINT_MTIMECMPH)</font>
+107        <font color = "red">0/1     ==>            for (j = 0; j &lt; P.XLEN/8; j++)</font>
+108        <font color = "red">0/1     ==>              if (PSTRB[j])</font>
+109        <font color = "red">0/1     ==>                MTIMECMP[32 + j*8 +: 8] &lt;= PWDATA[j*8 +: 8];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+110                           end
+                        MISSING_ELSE
+111                     
+112                         always_ff @(posedge PCLK)
+113        1/1                if (~PRESETn) begin
+114        1/1                  MTIME &lt;= '0;
+115                             // MTIMECMP is not reset
+116        1/1                end else if (memwrite &amp; (entry == CLINT_MTIME)) begin
+117        <font color = "red">0/1     ==>          for (i = 0; i &lt; P.XLEN/8; i++)</font>
+118        <font color = "red">0/1     ==>            if (PSTRB[i])</font>
+119        <font color = "red">0/1     ==>              MTIME[i*8 +: 8] &lt;= PWDATA[i*8 +: 8];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+120        1/1                end else if (memwrite &amp; (entry == CLINT_MTIMEH)) begin
+121        <font color = "red">0/1     ==>          for (i = 0; i &lt; P.XLEN/8; i++)</font>
+122        <font color = "red">0/1     ==>            if (PSTRB[i])</font>
+123        <font color = "red">0/1     ==>              MTIME[32 + i*8 +: 8] &lt;= PWDATA[i*8 +: 8];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+124        1/1                end else MTIME &lt;= MTIME + 1;
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod30.html" >clint_apb</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s1"><td class="lf">Conditions</td><td>23</td><td>3</td><td>13.04</td></tr>
+<tr class="s1"><td class="lf">Logical</td><td>23</td><td>3</td><td>13.04</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       47
+ EXPRESSION (PWRITE &amp; PENABLE &amp; PSEL)
+             ---1--   ---2---   --3-
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       101
+ EXPRESSION ((entry == CLINT_MSIP) &amp; PSTRB[0])
+             ----------1----------   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       101
+ SUB-EXPRESSION (entry == CLINT_MSIP)
+                ----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       102
+ EXPRESSION (entry == CLINT_MTIMECMP)
+            ------------1------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       106
+ EXPRESSION (entry == CLINT_MTIMECMPH)
+            -------------1------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       116
+ EXPRESSION (memwrite &amp; (entry == CLINT_MTIME))
+             ----1---   -----------2----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       116
+ SUB-EXPRESSION (entry == CLINT_MTIME)
+                -----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       120
+ EXPRESSION (memwrite &amp; (entry == CLINT_MTIMEH))
+             ----1---   -----------2-----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       120
+ SUB-EXPRESSION (entry == CLINT_MTIMEH)
+                -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod30.html" >clint_apb</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s2">
+<td>Totals</td>
+<td class="rt">17</td>
+<td class="rt">5</td>
+<td class="rt">29.41 </td>
+</tr><tr class="s3">
+<td>Total Bits</td>
+<td class="rt">476</td>
+<td class="rt">172</td>
+<td class="rt">36.13 </td>
+</tr><tr class="s3">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">238</td>
+<td class="rt">87</td>
+<td class="rt">36.55 </td>
+</tr><tr class="s3">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">238</td>
+<td class="rt">85</td>
+<td class="rt">35.71 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Ports</td>
+<td class="rt">13</td>
+<td class="rt">5</td>
+<td class="rt">38.46 </td>
+</tr><tr class="s4">
+<td>Port Bits</td>
+<td class="rt">312</td>
+<td class="rt">146</td>
+<td class="rt">46.79 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">156</td>
+<td class="rt">74</td>
+<td class="rt">47.44 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">156</td>
+<td class="rt">72</td>
+<td class="rt">46.15 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s0">
+<td>Signals</td>
+<td class="rt">4</td>
+<td class="rt">0</td>
+<td class="rt">0.00  </td>
+</tr><tr class="s1">
+<td>Signal Bits</td>
+<td class="rt">164</td>
+<td class="rt">26</td>
+<td class="rt">15.85 </td>
+</tr><tr class="s1">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">82</td>
+<td class="rt">13</td>
+<td class="rt">15.85 </td>
+</tr><tr class="s1">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">82</td>
+<td class="rt">13</td>
+<td class="rt">15.85 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>PCLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRESETn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSTRB[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>MTIME[17:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>MTIME[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>MTIME[63:19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>MTimerInt</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>MSwInt</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>MSIP</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>entry[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>entry[14:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>entry[15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>memwrite</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>MTIMECMP[63:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod30.html" >clint_apb</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s3">
+<td>Branches</td>
+<td></td>
+<td class="rt">18</td>
+<td class="rt">6</td>
+<td class="rt">33.33 </td>
+</tr><tr class="s3">
+<td>CASE</td>
+<td class="rt">87</td>
+<td class="rt">6</td>
+<td class="rt">2</td>
+<td class="rt">33.33 </td>
+</tr><tr class="s2">
+<td>IF</td>
+<td class="rt">97</td>
+<td class="rt">8</td>
+<td class="rt">2</td>
+<td class="rt">25.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">113</td>
+<td class="rt">4</td>
+<td class="rt">2</td>
+<td class="rt">50.00 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+87               case (entry)
+                 <font color = "red">-1-</font>  
+88                 CLINT_MSIP:      PRDATA <= {31'b0, MSIP};
+           <font color = "green">        ==></font>
+89                 CLINT_MTIMECMP:  PRDATA <= MTIMECMP[31:0];
+           <font color = "red">        ==></font>
+90                 CLINT_MTIMECMPH: PRDATA <= MTIMECMP[63:32];
+           <font color = "red">        ==></font>
+91                 CLINT_MTIME:     PRDATA <= MTIME[31:0];
+           <font color = "red">        ==></font>
+92                 CLINT_MTIMEH:    PRDATA <= MTIME[63:32];
+           <font color = "red">        ==></font>
+93                 default:         PRDATA <= '0;
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>CLINT_MSIP </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>CLINT_MTIMECMP </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>CLINT_MTIMECMPH </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>CLINT_MTIME </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>CLINT_MTIMEH </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+97               if (~PRESETn) begin
+                 <font color = "green">-1-</font>  
+98                 MSIP <= 1'b0;
+           <font color = "green">        ==></font>
+99                 MTIMECMP <= 64'hFFFFFFFFFFFFFFFF; // Spec says MTIMECMP is not reset, but we reset to maximum value to prevent spurious timer interrupts
+100              end else if (memwrite) begin
+                          <font color = "red">-2-</font>  
+101                if ((entry == CLINT_MSIP) & PSTRB[0]) MSIP <= PWDATA[0]; // only a write of byte 0 changes MSIP
+                   <font color = "red">-3-</font>  
+           <font color = "red">        ==></font>
+                   MISSING_ELSE
+           <font color = "red">        ==></font>
+102                if (entry == CLINT_MTIMECMP)
+                   <font color = "red">-4-</font>  
+103                  for (j = 0; j < P.XLEN/8; j++)
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+104                    if (PSTRB[j])
+105                      MTIMECMP[j*8 +: 8] <= PWDATA[j*8 +: 8];
+106                if (entry == CLINT_MTIMECMPH)
+                   <font color = "red">-5-</font>  
+107                  for (j = 0; j < P.XLEN/8; j++)
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+108                    if (PSTRB[j])
+109                      MTIMECMP[32 + j*8 +: 8] <= PWDATA[j*8 +: 8];
+110              end
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+113              if (~PRESETn) begin
+                 <font color = "green">-1-</font>  
+114                MTIME <= '0;
+           <font color = "green">        ==></font>
+115                // MTIMECMP is not reset
+116              end else if (memwrite & (entry == CLINT_MTIME)) begin
+                          <font color = "red">-2-</font>  
+117                for (i = 0; i < P.XLEN/8; i++)
+           <font color = "red">        ==></font>
+118                  if (PSTRB[i])
+119                    MTIME[i*8 +: 8] <= PWDATA[i*8 +: 8];
+120              end else if (memwrite & (entry == CLINT_MTIMEH)) begin
+                          <font color = "red">-3-</font>  
+121                for (i = 0; i < P.XLEN/8; i++)
+           <font color = "red">        ==></font>
+122                  if (PSTRB[i])
+123                    MTIME[32 + i*8 +: 8] <= PWDATA[i*8 +: 8];
+124              end else MTIME <= MTIME + 1;
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_62">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_clint_apb">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

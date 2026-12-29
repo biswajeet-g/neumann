@@ -1,0 +1,246 @@
+Design Hierarchy
+
+
+----------------
+SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+ 51.20  73.69  39.33  52.04  29.94  60.98 tb_bus 
+  
+  ----------------
+  SCORE  LINE   COND   TOGGLE FSM    BRANCH     
+   51.08  72.51  39.28  52.36  29.94  61.30 dut 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+     93.64  91.18  95.00  97.07 --      91.30 u_bd   
+     59.90  47.06  75.00  69.73 --      47.83 u_bg   
+     88.34 100.00  87.50  65.88 --     100.00 u_bi   
+     65.30  77.57  75.03  69.10  34.92  69.87 u_core 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH                
+       72.50 100.00  50.00  40.00 --     100.00 clk1           
+       61.53  69.92  77.78  36.88 --      61.54 cs_registers_i 
+       69.46  83.33  55.00  70.66  75.00  63.33 debug_unit     
+       66.99  64.00  43.59  99.50 --      60.87 ex_block       
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH       
+         66.26  62.50  43.59  99.25 --      59.70 alu_i 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+       60.27  73.12  75.92  62.34  21.62  68.35 id_stage_i 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH                  
+         44.77  57.22  33.33  57.47  24.24  51.56 controller_i     
+         69.23  71.72  66.67  83.33 --      55.21 decoder_i        
+         17.34  35.71  20.00   6.00   0.00  25.00 int_controller_i 
+         81.88  94.62  84.81  48.10 --     100.00 registers_i      
+          
+          ----------------
+          SCORE  LINE   COND   TOGGLE FSM    BRANCH                        
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[10].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[11].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[12].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[13].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[14].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[15].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[16].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[17].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[18].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[19].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[1].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[20].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[21].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[22].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[23].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[24].g_cg.CG_Inst 
+           63.33 100.00  33.33  20.00 --     100.00 g_reg[25].g_cg.CG_Inst 
+           63.33 100.00  33.33  20.00 --     100.00 g_reg[26].g_cg.CG_Inst 
+           63.33 100.00  33.33  20.00 --     100.00 g_reg[27].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[28].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[29].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[2].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[30].g_cg.CG_Inst 
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[31].g_cg.CG_Inst 
+           63.33 100.00  33.33  20.00 --     100.00 g_reg[3].g_cg.CG_Inst  
+           63.33 100.00  33.33  20.00 --     100.00 g_reg[4].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[5].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[6].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[7].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[8].g_cg.CG_Inst  
+           90.83 100.00  83.33  80.00 --     100.00 g_reg[9].g_cg.CG_Inst  
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH                     
+       81.09  88.16  89.83  95.25  50.00  82.22 load_store          
+       70.42  85.77  79.01  64.82  50.00  72.48 rv32i_if_stage_inst 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH                  
+         72.04  72.13  57.14  96.97 --      61.90 compressed_dec_i 
+         76.62  90.62  96.97  66.95  50.00  78.57 prefetch_i       
+          
+          ----------------
+          SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+           92.21 100.00 100.00  75.11 --      93.75 fifo_i 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH       
+     86.55  96.94 100.00  74.76  71.43  89.61 u_dbg 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH      
+       87.20  97.30 100.00  62.50  83.33  92.86 u_rx 
+       84.87  97.44 100.00  69.32  66.67  90.91 u_tx 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+     83.58  85.71  87.50  78.76 --      82.35 u_dram 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH          
+       88.35 --     100.00  65.05 --     100.00 adrmux   
+       88.50 100.00 --      65.49 --     100.00 haddrreg 
+       73.03  70.00  66.67  98.29 --      57.14 memory   
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+         81.94 100.00 --      95.83 --      50.00 ram.adrreg 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH             
+       96.67 100.00 --      90.00 --     100.00 memwritereg 
+       95.83 100.00 --      87.50 --     100.00 readyreg    
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH          
+     92.05 100.00 100.00  68.21 --     100.00 u_ebu    
+     21.67 --      40.00   0.00 --      25.00 u_irq    
+     68.75 100.00  50.00  50.00 --      75.00 u_rst    
+     31.97  58.34  26.54  28.81   0.00  46.13 u_uncore 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH         
+       24.37 --      25.00  23.73 --     --     adrdecs 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH              
+         31.50 --      40.00  23.01 --     --     bootromdec   
+         20.62 --      20.00  21.24 --     --     clintdec     
+         31.50 --      40.00  23.01 --     --     ddr4dec      
+         21.06 --      20.00  22.12 --     --     dtimdec      
+         31.95 --      40.00  23.89 --     --     gpiodec      
+         21.06 --      20.00  22.12 --     --     iromdec      
+         21.06 --      20.00  22.12 --     --     plicdec      
+         11.06 --       0.00  22.12 --     --     pwmdec       
+         21.06 --      20.00  22.12 --     --     sdcdec       
+         21.06 --      20.00  22.12 --     --     spidec       
+         21.06 --      20.00  22.12 --     --     uartdec      
+         31.50 --      40.00  23.01 --     --     uncoreramdec 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH              
+       84.09 100.00  90.91  45.45 --     100.00 ahbapbbridge 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH              
+         89.90 100.00 --      69.70 --     100.00 addrreg      
+         95.83 100.00 --      87.50 --     100.00 enablereg    
+         95.83 100.00 --      87.50 --     100.00 inittransreg 
+         75.49 100.00 --      26.47 --     100.00 selreg       
+         96.67 100.00 --      90.00 --     100.00 writereg     
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH                 
+       58.67  50.00 --      86.02 --      40.00 bootrom.bootrom 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+         62.58  50.00 --      97.73 --      40.00 memory 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH             
+       30.00  37.50  13.04  36.13 --      33.33 clint.clint 
+       95.83 100.00 --      87.50 --     100.00 deferr1reg  
+       95.83 100.00 --      87.50 --     100.00 deferr2reg  
+       59.45  82.35  75.00  14.93 --      65.52 gpio.gpio   
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH           
+         51.54 100.00 --       3.08 --     --     edgereg   
+         51.16 100.00 --       2.33 --     --     inputsync 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH                    
+       96.67 100.00 --      90.00 --     100.00 hselbridgedelayreg 
+       76.59 100.00 --      29.76 --     100.00 hseldelayreg       
+       27.37  53.09  19.57  16.41 --      20.41 plic.plic          
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH                
+         68.33 100.00 --       5.00 --     100.00 intPendingFlop 
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH         
+       72.97  71.43  66.67  77.30 --      76.47 ram.ram 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH          
+         88.35 --     100.00  65.05 --     100.00 adrmux   
+         88.50 100.00 --      65.49 --     100.00 haddrreg 
+         53.43  40.00  33.33  97.52 --      42.86 memory   
+          
+          ----------------
+          SCORE  LINE   COND   TOGGLE FSM    BRANCH            
+           82.05 100.00 --      96.15 --      50.00 ram.adrreg 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH             
+         83.33 100.00 --      50.00 --     100.00 memwritereg 
+         83.33 100.00 --      50.00 --     100.00 readyreg    
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH         
+       32.90  59.55  35.98  18.65   0.00  50.33 sdc.sdc 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH               
+         20.89  40.21  28.37   3.69   0.00  32.20 controller    
+         57.22  75.00 --      30.00 --      66.67 framedirreg   
+         51.95  88.89  42.86   4.63 --      71.43 rxFIFO        
+         79.17 100.00 --      37.50 --     100.00 rxfiforincreg 
+         83.33 100.00 --      50.00 --     100.00 rxfifowincreg 
+         51.95  88.89  42.86   4.63 --      71.43 txFIFO        
+         83.33 100.00 --      50.00 --     100.00 txrincreg     
+         79.17 100.00 --      37.50 --     100.00 txwincreg     
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH         
+       32.90  59.55  35.98  18.65   0.00  50.33 spi.spi 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH               
+         20.89  40.21  28.37   3.69   0.00  32.20 controller    
+         57.22  75.00 --      30.00 --      66.67 framedirreg   
+         51.95  88.89  42.86   4.63 --      71.43 rxFIFO        
+         79.17 100.00 --      37.50 --     100.00 rxfiforincreg 
+         83.33 100.00 --      50.00 --     100.00 rxfifowincreg 
+         51.95  88.89  42.86   4.63 --      71.43 txFIFO        
+         83.33 100.00 --      50.00 --     100.00 txrincreg     
+         79.17 100.00 --      37.50 --     100.00 txwincreg     
+      
+      ----------------
+      SCORE  LINE   COND   TOGGLE FSM    BRANCH              
+       24.61  49.24  25.95  14.13   0.00  33.72 uartgen.uart 
+        
+        ----------------
+        SCORE  LINE   COND   TOGGLE FSM    BRANCH        
+         22.89  49.24  25.97   5.51   0.00  33.72 uartPC 
+          
+          ----------------
+          SCORE  LINE   COND   TOGGLE FSM    BRANCH                  
+           52.38 100.00 --       4.76 --     --     inputsync        
+           79.17 100.00 --      37.50 --     100.00 squashTHRE_IPreg 
+

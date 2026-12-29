@@ -1,0 +1,3 @@
+tb_boot.dut.u_core.id_stage_i.int_controller_i.IDLE0
+tb_boot.dut.u_core.id_stage_i.int_controller_i.IRQ_DONE2
+tb_boot.dut.u_core.id_stage_i.int_controller_i.IRQ_PENDING1

@@ -1,0 +1,27 @@
+Dashboard
+
+Date: Tue Dec 29 09:44:21 2026
+
+User: cdsllab
+
+Version: W-2024.09-SP2-8
+Command line: urg -full64 -dir vcs_work/cov_bus.vdb vcs_work/cov_boot.vdb -flex_merge union -format both -report vcs_work/urgReport -metric line+cond+fsm+tgl+branch
+Number of tests: 7
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 51.20  73.69  39.33  52.04  29.94  60.98 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME   
+ 51.20  73.69  39.33  52.04  29.94  60.98 tb_bus 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 52.27  74.07  37.39  55.25  35.34  59.29 
+

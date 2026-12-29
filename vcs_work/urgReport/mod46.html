@@ -1,0 +1,1867 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: rv32i_cs_registers</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_rv32i_cs_registers'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_rv32i_cs_registers')">rv32i_cs_registers</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 61.53</td>
+<td class="s6 cl rt"><a href="mod46.html#Line" > 69.92</a></td>
+<td class="s7 cl rt"><a href="mod46.html#Cond" > 77.78</a></td>
+<td class="s3 cl rt"><a href="mod46.html#Toggle" > 36.88</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod46.html#Branch" > 61.54</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_cs_registers.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_cs_registers.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod46.html#inst_tag_92"  onclick="showContent('inst_tag_92')">tb_bus.dut.u_core.cs_registers_i</a></td>
+<td class="s6 cl rt"> 61.53</td>
+<td class="s6 cl rt"><a href="mod46.html#Line" > 69.92</a></td>
+<td class="s7 cl rt"><a href="mod46.html#Cond" > 77.78</a></td>
+<td class="s3 cl rt"><a href="mod46.html#Toggle" > 36.88</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod46.html#Branch" > 61.54</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_rv32i_cs_registers'>
+<hr>
+<a name="inst_tag_92"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_92" >tb_bus.dut.u_core.cs_registers_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 61.53</td>
+<td class="s6 cl rt"><a href="mod46.html#Line" > 69.92</a></td>
+<td class="s7 cl rt"><a href="mod46.html#Cond" > 77.78</a></td>
+<td class="s3 cl rt"><a href="mod46.html#Toggle" > 36.88</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod46.html#Branch" > 61.54</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 61.53</td>
+<td class="s6 cl rt"> 69.92</td>
+<td class="s7 cl rt"> 77.78</td>
+<td class="s3 cl rt"> 36.88</td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"> 61.54</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 87.03</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 76.79</td>
+<td class="s7 cl rt"> 77.21</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 94.12</td>
+<td><a href="mod35.html#inst_tag_68" >u_core</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_rv32i_cs_registers'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod46.html" >rv32i_cs_registers</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s6"><td class="lf">TOTAL</td><td></td><td>123</td><td>86</td><td>69.92</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>81</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>93</td><td>29</td><td>26</td><td>89.66</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>136</td><td>9</td><td>7</td><td>77.78</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>153</td><td>3</td><td>2</td><td>66.67</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>161</td><td>13</td><td>13</td><td>100.00</td></tr>
+<tr class="s4"><td class="lf">ALWAYS</td><td>204</td><td>22</td><td>10</td><td>45.45</td></tr>
+<tr class="s4"><td class="lf">ALWAYS</td><td>247</td><td>12</td><td>5</td><td>41.67</td></tr>
+<tr class="s2"><td class="lf">ALWAYS</td><td>268</td><td>16</td><td>4</td><td>25.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>295</td><td>11</td><td>11</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+<span style="margin-left:8px;"></span>80                          always @(*) begin
+<span style="margin-left:8px;"></span>81         1/1                  csr_rdata_int = 32'b0;
+<span style="margin-left:8px;"></span>82         1/1                  case (csr_addr_i)
+<span style="margin-left:8px;"></span>83         1/1                      12'h300: csr_rdata_int = {19'b0, `PRIV_LVL_M, 3'b0, mstatus_mpie_q, 3'b0, mstatus_mie_q, 3'b0};
+<span style="margin-left:8px;"></span>84         1/1                      12'h305: csr_rdata_int = {mtvec_base, 8'h0};
+<span style="margin-left:8px;"></span>85         1/1                      12'h341: csr_rdata_int = mepc_q;
+<span style="margin-left:8px;"></span>86         1/1                      12'h342: csr_rdata_int = {mcause_q[5], 26'b0, mcause_q[4:0]};
+<span style="margin-left:8px;"></span>87         1/1                      12'hF14: csr_rdata_int = {21'b0, cluster_id_i[5:0], 1'b0, core_id_i[3:0]};
+<span style="margin-left:8px;"></span>88         1/1                      default: ;
+<span style="margin-left:8px;"></span>89                              endcase
+<span style="margin-left:8px;"></span>90                          end
+<span style="margin-left:8px;"></span>91                          // CSR write logic
+<span style="margin-left:8px;"></span>92                          always @(*) begin
+<span style="margin-left:8px;"></span>93         1/1                  mepc_n = mepc_q;
+<span style="margin-left:8px;"></span>94         1/1                  mstatus_mie_n  = mstatus_mie_q;
+<span style="margin-left:8px;"></span>95         1/1                  mstatus_mpie_n = mstatus_mpie_q;
+<span style="margin-left:8px;"></span>96         1/1                  mcause_n = mcause_q;
+<span style="margin-left:8px;"></span>97         1/1                  mtvec_n = mtvec_q;
+<span style="margin-left:8px;"></span>98         1/1                  mtvec_set_n = mtvec_set_q;
+<span style="margin-left:8px;"></span>99         1/1                  case (csr_addr_i)
+<span style="margin-left:8px;"></span>100                                 12'h300: 
+<span style="margin-left:8px;"></span>101        1/1                      if (csr_we_int) 
+<span style="margin-left:8px;"></span>102                                 begin
+<span style="margin-left:8px;"></span>103        <font color = "red">0/1     ==>                  mstatus_mie_n  = csr_wdata_int[3];</font>
+<span style="margin-left:8px;"></span>104        <font color = "red">0/1     ==>                  mstatus_mpie_n = csr_wdata_int[7];</font>
+<span style="margin-left:8px;"></span>105                                 end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>106                                 12'h305: 
+<span style="margin-left:8px;"></span>107        1/1                      if (csr_we_int) 
+<span style="margin-left:8px;"></span>108                                 begin
+<span style="margin-left:8px;"></span>109        1/1                          mtvec_n     = csr_wdata_int[31:8];
+<span style="margin-left:8px;"></span>110        1/1                          mtvec_set_n = 1'b1;
+<span style="margin-left:8px;"></span>111                                 end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>112        2/2                      12'h341: if (csr_we_int) mepc_n = csr_wdata_int;
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>113        2/2                      12'h342: if (csr_we_int) mcause_n = {csr_wdata_int[31], csr_wdata_int[4:0]};
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>114        1/1                      default: ;
+<span style="margin-left:8px;"></span>115                             endcase
+<span style="margin-left:8px;"></span>116                             // exception controller gets priority
+<span style="margin-left:8px;"></span>117        1/1                  if (csr_save_cause_i) 
+<span style="margin-left:8px;"></span>118                             begin
+<span style="margin-left:8px;"></span>119        1/1                      if (csr_save_if_i)
+<span style="margin-left:8px;"></span>120        <font color = "red">0/1     ==>                  mepc_n = pc_if_i;</font>
+<span style="margin-left:8px;"></span>121        1/1                      else if (csr_save_id_i)
+<span style="margin-left:8px;"></span>122        1/1                          mepc_n = pc_id_i;
+                   <font color = "red">==>  MISSING_ELSE</font>
+<span style="margin-left:8px;"></span>123        1/1                      mstatus_mpie_n = mstatus_mie_q;
+<span style="margin-left:8px;"></span>124        1/1                      mstatus_mie_n  = 1'b0;
+<span style="margin-left:8px;"></span>125        1/1                      mcause_n       = csr_cause_i;
+<span style="margin-left:8px;"></span>126                             end 
+<span style="margin-left:8px;"></span>127        1/1                  else if (csr_restore_mret_i) 
+<span style="margin-left:8px;"></span>128                             begin
+<span style="margin-left:8px;"></span>129        1/1                      mstatus_mie_n  = mstatus_mpie_q;
+<span style="margin-left:8px;"></span>130        1/1                      mstatus_mpie_n = 1'b1;
+<span style="margin-left:8px;"></span>131                             end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>132                         end
+<span style="margin-left:8px;"></span>133                         // CSR operation logic
+<span style="margin-left:8px;"></span>134                         always @(*) 
+<span style="margin-left:8px;"></span>135                         begin
+<span style="margin-left:8px;"></span>136        1/1                  csr_wdata_int = csr_wdata_i;
+<span style="margin-left:8px;"></span>137        1/1                  csr_we_int    = 1'b1;
+<span style="margin-left:8px;"></span>138        1/1                  case (csr_op_i)
+<span style="margin-left:8px;"></span>139        1/1                      `CSR_OP_WRITE: csr_wdata_int = csr_wdata_i;
+<span style="margin-left:8px;"></span>140        1/1                      `CSR_OP_SET:   csr_wdata_int = csr_wdata_i | csr_rdata_o;
+<span style="margin-left:8px;"></span>141        <font color = "red">0/1     ==>              `CSR_OP_CLEAR: csr_wdata_int = (~csr_wdata_i) &amp; csr_rdata_o;</font>
+<span style="margin-left:8px;"></span>142                                 `CSR_OP_NONE: 
+<span style="margin-left:8px;"></span>143                                 begin
+<span style="margin-left:8px;"></span>144        1/1                          csr_wdata_int = csr_wdata_i;
+<span style="margin-left:8px;"></span>145        1/1                          csr_we_int    = 1'b0;
+<span style="margin-left:8px;"></span>146                                 end
+<span style="margin-left:8px;"></span>147        <font color = "red">0/1     ==>              default: ;</font>
+<span style="margin-left:8px;"></span>148                             endcase
+<span style="margin-left:8px;"></span>149                         end
+<span style="margin-left:8px;"></span>150                         // output mux
+<span style="margin-left:8px;"></span>151                         always @(*) 
+<span style="margin-left:8px;"></span>152                         begin
+<span style="margin-left:8px;"></span>153        1/1                  csr_rdata_o = csr_rdata_int;
+<span style="margin-left:8px;"></span>154        1/1                  if (is_pccr || is_pcer || is_pcmr)
+<span style="margin-left:8px;"></span>155        <font color = "red">0/1     ==>              csr_rdata_o = perf_rdata;</font>
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>156                         end
+<span style="margin-left:8px;"></span>157                     
+<span style="margin-left:8px;"></span>158                         // CSR registers
+<span style="margin-left:8px;"></span>159                         always @(posedge clk or negedge rst_n) 
+<span style="margin-left:8px;"></span>160                         begin
+<span style="margin-left:8px;"></span>161        1/1                  if (!rst_n) 
+<span style="margin-left:8px;"></span>162                             begin
+<span style="margin-left:8px;"></span>163        1/1                      mstatus_mie_q  &lt;= 1'b0;
+<span style="margin-left:8px;"></span>164        1/1                      mstatus_mpie_q &lt;= 1'b0;
+<span style="margin-left:8px;"></span>165        1/1                      mepc_q         &lt;= 32'b0;
+<span style="margin-left:8px;"></span>166        1/1                      mcause_q       &lt;= 6'b0;
+<span style="margin-left:8px;"></span>167        1/1                      mtvec_q        &lt;= 24'b0;
+<span style="margin-left:8px;"></span>168        1/1                      mtvec_set_q    &lt;= 1'b0;
+<span style="margin-left:8px;"></span>169                             end 
+<span style="margin-left:8px;"></span>170                             else 
+<span style="margin-left:8px;"></span>171                             begin
+<span style="margin-left:8px;"></span>172        1/1                      mtvec_q        &lt;= mtvec_n;
+<span style="margin-left:8px;"></span>173        1/1                      mtvec_set_q    &lt;= mtvec_set_n;
+<span style="margin-left:8px;"></span>174        1/1                      mstatus_mie_q  &lt;= mstatus_mie_n;
+<span style="margin-left:8px;"></span>175        1/1                      mstatus_mpie_q &lt;= mstatus_mpie_n;
+<span style="margin-left:8px;"></span>176        1/1                      mepc_q         &lt;= mepc_n;
+<span style="margin-left:8px;"></span>177        1/1                      mcause_q       &lt;= mcause_n;
+<span style="margin-left:8px;"></span>178                             end
+<span style="margin-left:8px;"></span>179                         end
+<span style="margin-left:8px;"></span>180                         // =========================================================
+<span style="margin-left:8px;"></span>181                         // Performance Counters
+<span style="margin-left:8px;"></span>182                         // =========================================================
+<span style="margin-left:8px;"></span>183                         // Full event list. Only the first N_PERF_CNT entries get a counter;
+<span style="margin-left:8px;"></span>184                         // the rest are left unconnected and removed by synthesis.
+<span style="margin-left:8px;"></span>185                         wire [10:0] perf_events;
+<span style="margin-left:8px;"></span>186                         assign perf_events[0]  = 1'b1;                                      // cycles
+<span style="margin-left:8px;"></span>187                         assign perf_events[1]  = id_valid_i &amp; is_decoding_i;                // instructions issued
+<span style="margin-left:8px;"></span>188                         assign perf_events[2]  = 1'b0;                                      // reserved
+<span style="margin-left:8px;"></span>189                         assign perf_events[3]  = 1'b0;                                      // reserved
+<span style="margin-left:8px;"></span>190                         assign perf_events[4]  = imiss_i &amp; (~pc_set_i);                     // instruction fetch wait cycles
+<span style="margin-left:8px;"></span>191                         assign perf_events[5]  = mem_load_i;                                // loads
+<span style="margin-left:8px;"></span>192                         assign perf_events[6]  = mem_store_i;                               // stores
+<span style="margin-left:8px;"></span>193                         assign perf_events[7]  = jump_i;                                    // jumps
+<span style="margin-left:8px;"></span>194                         assign perf_events[8]  = branch_i;                                  // branches
+<span style="margin-left:8px;"></span>195                         assign perf_events[9]  = branch_taken_i;                            // taken branches
+<span style="margin-left:8px;"></span>196                         assign perf_events[10] = id_valid_i &amp; is_decoding_i &amp; is_compressed_i; // compressed instructions
+<span style="margin-left:8px;"></span>197                     
+<span style="margin-left:8px;"></span>198                         assign PCCR_in[N_PERF_CNT-1:0] = perf_events[N_PERF_CNT-1:0];
+<span style="margin-left:8px;"></span>199                     
+<span style="margin-left:8px;"></span>200                         // perf counter address decoder
+<span style="margin-left:8px;"></span>201                         integer rdi;
+<span style="margin-left:8px;"></span>202                         always @(*) 
+<span style="margin-left:8px;"></span>203                         begin
+<span style="margin-left:8px;"></span>204        1/1                  is_pccr      = 1'b0;
+<span style="margin-left:8px;"></span>205        1/1                  is_pcmr      = 1'b0;
+<span style="margin-left:8px;"></span>206        1/1                  is_pcer      = 1'b0;
+<span style="margin-left:8px;"></span>207        1/1                  pccr_all_sel = 1'b0;
+<span style="margin-left:8px;"></span>208        1/1                  pccr_index   = 5'b0;
+<span style="margin-left:8px;"></span>209        1/1                  perf_rdata   = 32'b0;
+<span style="margin-left:8px;"></span>210                     
+<span style="margin-left:8px;"></span>211        1/1                  if (csr_access_i) 
+<span style="margin-left:8px;"></span>212                             begin
+<span style="margin-left:8px;"></span>213        1/1                      case (csr_addr_i)
+<span style="margin-left:8px;"></span>214                                     12'h7A0: 
+<span style="margin-left:8px;"></span>215                                     begin
+<span style="margin-left:8px;"></span>216        <font color = "red">0/1     ==>                      is_pcer = 1'b1;</font>
+<span style="margin-left:8px;"></span>217        <font color = "red">0/1     ==>                      perf_rdata[N_PERF_COUNTERS-1:0] = PCER_q;</font>
+<span style="margin-left:8px;"></span>218                                     end
+<span style="margin-left:8px;"></span>219                                     12'h7A1: 
+<span style="margin-left:8px;"></span>220                                     begin
+<span style="margin-left:8px;"></span>221        <font color = "red">0/1     ==>                      is_pcmr = 1'b1;</font>
+<span style="margin-left:8px;"></span>222        <font color = "red">0/1     ==>                      perf_rdata[1:0] = PCMR_q;</font>
+<span style="margin-left:8px;"></span>223                                     end
+<span style="margin-left:8px;"></span>224                                     12'h79F: 
+<span style="margin-left:8px;"></span>225                                     begin
+<span style="margin-left:8px;"></span>226        <font color = "red">0/1     ==>                      is_pccr = 1'b1;</font>
+<span style="margin-left:8px;"></span>227        <font color = "red">0/1     ==>                      pccr_all_sel = 1'b1;</font>
+<span style="margin-left:8px;"></span>228                                     end
+<span style="margin-left:8px;"></span>229        1/1                          default: ;
+<span style="margin-left:8px;"></span>230                                 endcase
+<span style="margin-left:8px;"></span>231        1/1                      if (csr_addr_i[11:5] == 7'b0111100) 
+<span style="margin-left:8px;"></span>232                                 begin
+<span style="margin-left:8px;"></span>233        <font color = "red">0/1     ==>                  is_pccr    = 1'b1;</font>
+<span style="margin-left:8px;"></span>234        <font color = "red">0/1     ==>                  pccr_index = csr_addr_i[4:0];</font>
+<span style="margin-left:8px;"></span>235                                     // counters above N_PERF_REGS do not exist, read them as 0 instead of X
+<span style="margin-left:8px;"></span>236        <font color = "red">0/1     ==>                  perf_rdata = 32'b0;</font>
+<span style="margin-left:8px;"></span>237        <font color = "red">0/1     ==>                  for (rdi = 0; rdi &lt; N_PERF_REGS; rdi = rdi + 1)</font>
+<span style="margin-left:8px;"></span>238        <font color = "red">0/1     ==>                      if (csr_addr_i[4:0] == rdi[4:0])</font>
+<span style="margin-left:8px;"></span>239        <font color = "red">0/1     ==>                          perf_rdata = PCCR_q[rdi];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+<span style="margin-left:8px;"></span>240                                 end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>241                             end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>242                         end
+<span style="margin-left:8px;"></span>243                         // perf counter update logic
+<span style="margin-left:8px;"></span>244                         integer pi;
+<span style="margin-left:8px;"></span>245                         always @(*) 
+<span style="margin-left:8px;"></span>246                         begin
+<span style="margin-left:8px;"></span>247        1/1                  for (pi = 0; pi &lt; N_PERF_COUNTERS; pi = pi + 1) 
+<span style="margin-left:8px;"></span>248                             begin
+<span style="margin-left:8px;"></span>249        1/1                      PCCR_inc[pi] = PCCR_in[pi] &amp; PCER_q[pi] &amp; PCMR_q[0];
+<span style="margin-left:8px;"></span>250        1/1                      PCCR_n[pi]   = PCCR_q[pi];
+<span style="margin-left:8px;"></span>251        1/1                      if ((PCCR_inc_q[pi] == 1'b1) &amp;&amp; ((PCCR_q[pi] != 32'hFFFFFFFF) || (PCMR_q[1] == 1'b0)))
+<span style="margin-left:8px;"></span>252        <font color = "red">0/1     ==>                  PCCR_n[pi] = PCCR_q[pi] + 32'd1;</font>
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>253        1/1                      if (is_pccr == 1'b1 &amp;&amp; (pccr_all_sel == 1'b1 || pccr_index == pi[4:0])) 
+<span style="margin-left:8px;"></span>254                                 begin
+<span style="margin-left:8px;"></span>255        <font color = "red">0/1     ==>                  case (csr_op_i)</font>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAWklEQVQoU2P8DwQMeAATPkmQHOPdu3f/d3R0MEhJSaGoffHiBUNeXh4DA8iK5ORkkDUoODAwECT1H6wABIqLi+EKEhMTYcIIBSCRtLS0/0FBQXBJEIORYl8AAFaWVAK2EPn+AAAAAElFTkSuQmCC" onclick="var macroSpan=$(this).next().next('#macro_-1518428506_256');if (macroSpan.css('display')=='none') {macroSpan.css('display', 'block');this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAWklEQVQoU2P8DwQMeAATPkmQHOPdu3f/d3R0MEhJSaGoffHiBUNeXh4DA8iK5ORkkDUoODAwECT1H6wABIqLi+EKEhMTYcIIBSCRtLS0/0FBQXBJEIORYl8AAFaWVAK2EPn+AAAAAElFTkSuQmCC';} else {macroSpan.css('display', 'none');this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAV0lEQVQoU4VP2w3AIAi8dg3ngwVwDSZAR3MVak2KiamJ98Pd5Xjh+dBaC7rUayi8YGa4O0opQ07cwVJKqLUi57wPhKuqIKL/hKVttyI8EYGZzcjxSJze7GaHXHvKclWLAAAAAElFTkSuQmCC';}">256        <span onclick="var macroSpan=$(this).next('#macro_-1518428506_256');if (macroSpan.css('display')=='none') {macroSpan.css('display', 'block');} else {macroSpan.css('display', 'none');}"><font color = "red">0/1     ==>                      `CSR_OP_NONE:  ;</font><br/></span><span id="macro_-1518428506_256" style="background-color:#F0F0F0; display:block;"><span style="margin-left:8px;"></span><a href="/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_defines.vh" target="_blank">CSR_OP_NONE:</a>
+<span style="margin-left:8px;"></span>256.1      <font color = "red">0/1     ==>  2'b00</font></span><span style="margin-left:8px;"></span>257        <font color = "red">0/1     ==>                      `CSR_OP_WRITE: PCCR_n[pi] = csr_wdata_i;</font>
+<span style="margin-left:8px;"></span>258        <font color = "red">0/1     ==>                      `CSR_OP_SET:   PCCR_n[pi] = csr_wdata_i | PCCR_q[pi];</font>
+<span style="margin-left:8px;"></span>259        <font color = "red">0/1     ==>                      `CSR_OP_CLEAR: PCCR_n[pi] = PCCR_q[pi] &amp; ~csr_wdata_i;</font>
+<span style="margin-left:8px;"></span>260        <font color = "red">0/1     ==>                      default: ;</font>
+<span style="margin-left:8px;"></span>261                                     endcase
+<span style="margin-left:8px;"></span>262                                 end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>263                             end
+<span style="margin-left:8px;"></span>264                         end
+<span style="margin-left:8px;"></span>265                         // PCMR and PCER update
+<span style="margin-left:8px;"></span>266                         always @(*) 
+<span style="margin-left:8px;"></span>267                         begin
+<span style="margin-left:8px;"></span>268        1/1                  PCMR_n = PCMR_q;
+<span style="margin-left:8px;"></span>269        1/1                  PCER_n = PCER_q;
+<span style="margin-left:8px;"></span>270        1/1                  if (is_pcmr) 
+<span style="margin-left:8px;"></span>271                             begin
+<span style="margin-left:8px;"></span>272        <font color = "red">0/1     ==>              case (csr_op_i)</font>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAWklEQVQoU2P8DwQMeAATPkmQHOPdu3f/d3R0MEhJSaGoffHiBUNeXh4DA8iK5ORkkDUoODAwECT1H6wABIqLi+EKEhMTYcIIBSCRtLS0/0FBQXBJEIORYl8AAFaWVAK2EPn+AAAAAElFTkSuQmCC" onclick="var macroSpan=$(this).next().next('#macro_-1518428506_273');if (macroSpan.css('display')=='none') {macroSpan.css('display', 'block');this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAWklEQVQoU2P8DwQMeAATPkmQHOPdu3f/d3R0MEhJSaGoffHiBUNeXh4DA8iK5ORkkDUoODAwECT1H6wABIqLi+EKEhMTYcIIBSCRtLS0/0FBQXBJEIORYl8AAFaWVAK2EPn+AAAAAElFTkSuQmCC';} else {macroSpan.css('display', 'none');this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAV0lEQVQoU4VP2w3AIAi8dg3ngwVwDSZAR3MVak2KiamJ98Pd5Xjh+dBaC7rUayi8YGa4O0opQ07cwVJKqLUi57wPhKuqIKL/hKVttyI8EYGZzcjxSJze7GaHXHvKclWLAAAAAElFTkSuQmCC';}">273        <span onclick="var macroSpan=$(this).next('#macro_-1518428506_273');if (macroSpan.css('display')=='none') {macroSpan.css('display', 'block');} else {macroSpan.css('display', 'none');}"><font color = "red">0/1     ==>                  `CSR_OP_NONE:  ;</font><br/></span><span id="macro_-1518428506_273" style="background-color:#F0F0F0; display:block;"><span style="margin-left:8px;"></span><a href="/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_defines.vh" target="_blank">CSR_OP_NONE:</a>
+<span style="margin-left:8px;"></span>273.1      <font color = "red">0/1     ==>  2'b00</font></span><span style="margin-left:8px;"></span>274        <font color = "red">0/1     ==>                  `CSR_OP_WRITE: PCMR_n = csr_wdata_i[1:0];</font>
+<span style="margin-left:8px;"></span>275        <font color = "red">0/1     ==>                  `CSR_OP_SET:   PCMR_n = csr_wdata_i[1:0] | PCMR_q;</font>
+<span style="margin-left:8px;"></span>276        <font color = "red">0/1     ==>                  `CSR_OP_CLEAR: PCMR_n = PCMR_q &amp; ~csr_wdata_i[1:0];</font>
+<span style="margin-left:8px;"></span>277        <font color = "red">0/1     ==>                  default: ;</font>
+<span style="margin-left:8px;"></span>278                                 endcase
+<span style="margin-left:8px;"></span>279                             end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>280        1/1                  if (is_pcer) 
+<span style="margin-left:8px;"></span>281                             begin
+<span style="margin-left:8px;"></span>282        <font color = "red">0/1     ==>              case (csr_op_i)</font>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAWklEQVQoU2P8DwQMeAATPkmQHOPdu3f/d3R0MEhJSaGoffHiBUNeXh4DA8iK5ORkkDUoODAwECT1H6wABIqLi+EKEhMTYcIIBSCRtLS0/0FBQXBJEIORYl8AAFaWVAK2EPn+AAAAAElFTkSuQmCC" onclick="var macroSpan=$(this).next().next('#macro_-1518428506_283');if (macroSpan.css('display')=='none') {macroSpan.css('display', 'block');this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAWklEQVQoU2P8DwQMeAATPkmQHOPdu3f/d3R0MEhJSaGoffHiBUNeXh4DA8iK5ORkkDUoODAwECT1H6wABIqLi+EKEhMTYcIIBSCRtLS0/0FBQXBJEIORYl8AAFaWVAK2EPn+AAAAAElFTkSuQmCC';} else {macroSpan.css('display', 'none');this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAEFkb2JlIEltYWdlUmVhZHlxyWU8AAAAV0lEQVQoU4VP2w3AIAi8dg3ngwVwDSZAR3MVak2KiamJ98Pd5Xjh+dBaC7rUayi8YGa4O0opQ07cwVJKqLUi57wPhKuqIKL/hKVttyI8EYGZzcjxSJze7GaHXHvKclWLAAAAAElFTkSuQmCC';}">283        <span onclick="var macroSpan=$(this).next('#macro_-1518428506_283');if (macroSpan.css('display')=='none') {macroSpan.css('display', 'block');} else {macroSpan.css('display', 'none');}"><font color = "red">0/1     ==>                  `CSR_OP_NONE:  ;</font><br/></span><span id="macro_-1518428506_283" style="background-color:#F0F0F0; display:block;"><span style="margin-left:8px;"></span><a href="/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_defines.vh" target="_blank">CSR_OP_NONE:</a>
+<span style="margin-left:8px;"></span>283.1      <font color = "red">0/1     ==>  2'b00</font></span><span style="margin-left:8px;"></span>284        <font color = "red">0/1     ==>                  `CSR_OP_WRITE: PCER_n = csr_wdata_i[N_PERF_COUNTERS-1:0];</font>
+<span style="margin-left:8px;"></span>285        <font color = "red">0/1     ==>                  `CSR_OP_SET:   PCER_n = csr_wdata_i[N_PERF_COUNTERS-1:0] | PCER_q;</font>
+<span style="margin-left:8px;"></span>286        <font color = "red">0/1     ==>                  `CSR_OP_CLEAR: PCER_n = PCER_q &amp; ~csr_wdata_i[N_PERF_COUNTERS-1:0];</font>
+<span style="margin-left:8px;"></span>287        <font color = "red">0/1     ==>                  default: ;</font>
+<span style="margin-left:8px;"></span>288                                 endcase
+<span style="margin-left:8px;"></span>289                             end
+                        MISSING_ELSE
+<span style="margin-left:8px;"></span>290                         end
+<span style="margin-left:8px;"></span>291                         // perf counter registers
+<span style="margin-left:8px;"></span>292                         integer ri;
+<span style="margin-left:8px;"></span>293                         always @(posedge clk or negedge rst_n) 
+<span style="margin-left:8px;"></span>294                         begin
+<span style="margin-left:8px;"></span>295        1/1                  if (!rst_n) 
+<span style="margin-left:8px;"></span>296                             begin
+<span style="margin-left:8px;"></span>297        1/1                      PCER_q     &lt;= {N_PERF_COUNTERS{1'b0}};
+<span style="margin-left:8px;"></span>298        1/1                      PCMR_q     &lt;= 2'h3;
+<span style="margin-left:8px;"></span>299        1/1                      for(ri = 0; ri &lt; N_PERF_REGS; ri = ri + 1) 
+<span style="margin-left:8px;"></span>300                                 begin
+<span style="margin-left:8px;"></span>301        1/1                          PCCR_q[ri]     &lt;= 32'b0;
+<span style="margin-left:8px;"></span>302        1/1                          PCCR_inc_q[ri] &lt;= 1'b0;
+<span style="margin-left:8px;"></span>303                                 end
+<span style="margin-left:8px;"></span>304                             end 
+<span style="margin-left:8px;"></span>305                             else 
+<span style="margin-left:8px;"></span>306                             begin
+<span style="margin-left:8px;"></span>307        1/1                      PCER_q &lt;= PCER_n;
+<span style="margin-left:8px;"></span>308        1/1                      PCMR_q &lt;= PCMR_n;
+<span style="margin-left:8px;"></span>309        1/1                      for (ri = 0; ri &lt; N_PERF_REGS; ri = ri + 1) 
+<span style="margin-left:8px;"></span>310                                 begin
+<span style="margin-left:8px;"></span>311        1/1                          PCCR_q[ri]     &lt;= PCCR_n[ri];
+<span style="margin-left:8px;"></span>312        1/1                          PCCR_inc_q[ri] &lt;= PCCR_inc[ri];
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod46.html" >rv32i_cs_registers</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s7"><td class="lf">Conditions</td><td>18</td><td>14</td><td>77.78</td></tr>
+<tr class="s7"><td class="lf">Logical</td><td>18</td><td>14</td><td>77.78</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       57
+ EXPRESSION (mtvec_set_q ? mtvec_q : boot_addr_i)
+             -----1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       154
+ EXPRESSION (is_pccr || is_pcer || is_pcmr)
+             ---1---    ---2---    ---3---
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       187
+ EXPRESSION (id_valid_i &amp; is_decoding_i)
+             -----1----   ------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       190
+ EXPRESSION (imiss_i &amp; ((~pc_set_i)))
+             ---1---   ------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       196
+ EXPRESSION (id_valid_i &amp; is_decoding_i &amp; is_compressed_i)
+             -----1----   ------2------   -------3-------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       231
+ EXPRESSION (csr_addr_i[11:5] == 7'b0111100)
+            ----------------1---------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod46.html" >rv32i_cs_registers</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s3">
+<td>Totals</td>
+<td class="rt">60</td>
+<td class="rt">21</td>
+<td class="rt">35.00 </td>
+</tr><tr class="s3">
+<td>Total Bits</td>
+<td class="rt">1082</td>
+<td class="rt">399</td>
+<td class="rt">36.88 </td>
+</tr><tr class="s3">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">541</td>
+<td class="rt">208</td>
+<td class="rt">38.45 </td>
+</tr><tr class="s3">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">541</td>
+<td class="rt">191</td>
+<td class="rt">35.30 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Ports</td>
+<td class="rt">30</td>
+<td class="rt">17</td>
+<td class="rt">56.67 </td>
+</tr><tr class="s4">
+<td>Port Bits</td>
+<td class="rt">512</td>
+<td class="rt">225</td>
+<td class="rt">43.95 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">256</td>
+<td class="rt">115</td>
+<td class="rt">44.92 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">256</td>
+<td class="rt">110</td>
+<td class="rt">42.97 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s1">
+<td>Signals</td>
+<td class="rt">30</td>
+<td class="rt">4</td>
+<td class="rt">13.33 </td>
+</tr><tr class="s3">
+<td>Signal Bits</td>
+<td class="rt">570</td>
+<td class="rt">174</td>
+<td class="rt">30.53 </td>
+</tr><tr class="s3">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">285</td>
+<td class="rt">93</td>
+<td class="rt">32.63 </td>
+</tr><tr class="s2">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">285</td>
+<td class="rt">81</td>
+<td class="rt">28.42 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>core_id_i[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cluster_id_i[5:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>boot_addr_i[23:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_access_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_addr_i[11:8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_wdata_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_op_i[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rdata_o[12:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_rdata_o[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_rdata_o[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>m_irq_enable_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[8:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mepc_o[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mtvec_o[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mtvec_o[4]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mtvec_o[22:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mtvec_o[23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_if_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[12:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_save_if_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_save_id_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_restore_mret_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_cause_i[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_cause_i[5:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_save_cause_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>id_valid_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>is_compressed_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>is_decoding_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>imiss_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_set_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>jump_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>branch_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>branch_taken_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mem_load_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mem_store_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>mstatus_mie_q</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_mie_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_mpie_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_mpie_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_q[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_q[8:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_q[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_q[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_q[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_q[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_q[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_q[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_n[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_n[8:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_n[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_n[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_n[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_n[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_n[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_n[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_q[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_q[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_q[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_q[5:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mcause_n[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_n[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_n[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_n[5:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_q[22:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_q[23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_n[22:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_n[23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_set_q</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_set_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_base[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_base[4]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_base[22:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_base[23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_wdata_int[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_rdata_int[12:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_rdata_int[30:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>csr_rdata_int[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_we_int</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>PCCR_in[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PCCR_in[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>PCCR_inc[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PCCR_inc_q[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PCMR_n[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PCMR_q[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PCER_n[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PCER_q[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>perf_rdata[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>pccr_index[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>pccr_all_sel</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>is_pccr</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>is_pcer</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>is_pcmr</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>perf_events[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>perf_events[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>perf_events[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>perf_events[10:4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod46.html" >rv32i_cs_registers</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Branches</td>
+<td></td>
+<td class="rt">52</td>
+<td class="rt">32</td>
+<td class="rt">61.54 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">57</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">82</td>
+<td class="rt">6</td>
+<td class="rt">6</td>
+<td class="rt">100.00</td>
+</tr><tr class="s8">
+<td>CASE</td>
+<td class="rt">99</td>
+<td class="rt">9</td>
+<td class="rt">8</td>
+<td class="rt">88.89 </td>
+</tr><tr class="s6">
+<td>IF</td>
+<td class="rt">117</td>
+<td class="rt">5</td>
+<td class="rt">3</td>
+<td class="rt">60.00 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">138</td>
+<td class="rt">5</td>
+<td class="rt">3</td>
+<td class="rt">60.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">154</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">161</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s4">
+<td>IF</td>
+<td class="rt">211</td>
+<td class="rt">7</td>
+<td class="rt">3</td>
+<td class="rt">42.86 </td>
+</tr><tr class="s1">
+<td>IF</td>
+<td class="rt">270</td>
+<td class="rt">6</td>
+<td class="rt">1</td>
+<td class="rt">16.67 </td>
+</tr><tr class="s1">
+<td>IF</td>
+<td class="rt">280</td>
+<td class="rt">6</td>
+<td class="rt">1</td>
+<td class="rt">16.67 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">295</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+57             assign mtvec_base = mtvec_set_q ? mtvec_q : boot_addr_i;
+                                               <font color = "green">-1-</font>  
+                                               <font color = "green">==></font>  
+                                               <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+82                 case (csr_addr_i)
+                   <font color = "green">-1-</font>  
+83                     12'h300: csr_rdata_int = {19'b0, `PRIV_LVL_M, 3'b0, mstatus_mpie_q, 3'b0, mstatus_mie_q, 3'b0};
+           <font color = "green">            ==></font>
+84                     12'h305: csr_rdata_int = {mtvec_base, 8'h0};
+           <font color = "green">            ==></font>
+85                     12'h341: csr_rdata_int = mepc_q;
+           <font color = "green">            ==></font>
+86                     12'h342: csr_rdata_int = {mcause_q[5], 26'b0, mcause_q[4:0]};
+           <font color = "green">            ==></font>
+87                     12'hF14: csr_rdata_int = {21'b0, cluster_id_i[5:0], 1'b0, core_id_i[3:0]};
+           <font color = "green">            ==></font>
+88                     default: ;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf14 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+99                 case (csr_addr_i)
+                   <font color = "green">-1-</font>  
+100                    12'h300: 
+101                    if (csr_we_int) 
+                       <font color = "red">-2-</font>  
+102                    begin
+103                        mstatus_mie_n  = csr_wdata_int[3];
+           <font color = "red">                ==></font>
+104                        mstatus_mpie_n = csr_wdata_int[7];
+105                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+106                    12'h305: 
+107                    if (csr_we_int) 
+                       <font color = "green">-3-</font>  
+108                    begin
+109                        mtvec_n     = csr_wdata_int[31:8];
+           <font color = "green">                ==></font>
+110                        mtvec_set_n = 1'b1;
+111                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+112                    12'h341: if (csr_we_int) mepc_n = csr_wdata_int;
+                                <font color = "green">-4-</font>  
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+113                    12'h342: if (csr_we_int) mcause_n = {csr_wdata_int[31], csr_wdata_int[4:0]};
+                                <font color = "green">-5-</font>  
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+114                    default: ;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>12'h300 </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+117                if (csr_save_cause_i) 
+                   <font color = "green">-1-</font>  
+118                begin
+119                    if (csr_save_if_i)
+                       <font color = "red">-2-</font>             
+120                        mepc_n = pc_if_i;
+           <font color = "red">                ==></font>
+121                    else if (csr_save_id_i)
+                            <font color = "red">-3-</font>  
+122                        mepc_n = pc_id_i;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "red">                ==></font>
+123                    mstatus_mpie_n = mstatus_mie_q;
+124                    mstatus_mie_n  = 1'b0;
+125                    mcause_n       = csr_cause_i;
+126                end 
+127                else if (csr_restore_mret_i) 
+                        <font color = "green">-4-</font>  
+128                begin
+129                    mstatus_mie_n  = mstatus_mpie_q;
+           <font color = "green">            ==></font>
+130                    mstatus_mpie_n = 1'b1;
+131                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+138                case (csr_op_i)
+                   <font color = "red">-1-</font>  
+139                    `CSR_OP_WRITE: csr_wdata_int = csr_wdata_i;
+           <font color = "green">            ==></font>
+140                    `CSR_OP_SET:   csr_wdata_int = csr_wdata_i | csr_rdata_o;
+           <font color = "green">            ==></font>
+141                    `CSR_OP_CLEAR: csr_wdata_int = (~csr_wdata_i) & csr_rdata_o;
+           <font color = "red">            ==></font>
+142                    `CSR_OP_NONE: 
+143                    begin
+144                        csr_wdata_int = csr_wdata_i;
+           <font color = "green">                ==></font>
+145                        csr_we_int    = 1'b0;
+146                    end
+147                    default: ;
+           <font color = "red">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>2'b01 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>2'b11 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b00 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+154                if (is_pccr || is_pcer || is_pcmr)
+                   <font color = "red">-1-</font>  
+155                    csr_rdata_o = perf_rdata;
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+161                if (!rst_n) 
+                   <font color = "green">-1-</font>  
+162                begin
+163                    mstatus_mie_q  <= 1'b0;
+           <font color = "green">            ==></font>
+164                    mstatus_mpie_q <= 1'b0;
+165                    mepc_q         <= 32'b0;
+166                    mcause_q       <= 6'b0;
+167                    mtvec_q        <= 24'b0;
+168                    mtvec_set_q    <= 1'b0;
+169                end 
+170                else 
+171                begin
+172                    mtvec_q        <= mtvec_n;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+211                if (csr_access_i) 
+                   <font color = "green">-1-</font>  
+212                begin
+213                    case (csr_addr_i)
+                       <font color = "red">-2-</font>  
+214                        12'h7A0: 
+215                        begin
+216                            is_pcer = 1'b1;
+           <font color = "red">                    ==></font>
+217                            perf_rdata[N_PERF_COUNTERS-1:0] = PCER_q;
+218                        end
+219                        12'h7A1: 
+220                        begin
+221                            is_pcmr = 1'b1;
+           <font color = "red">                    ==></font>
+222                            perf_rdata[1:0] = PCMR_q;
+223                        end
+224                        12'h79F: 
+225                        begin
+226                            is_pccr = 1'b1;
+           <font color = "red">                    ==></font>
+227                            pccr_all_sel = 1'b1;
+228                        end
+229                        default: ;
+           <font color = "green">                ==></font>
+230                    endcase
+231                    if (csr_addr_i[11:5] == 7'b0111100) 
+                       <font color = "red">-3-</font>  
+232                    begin
+233                        is_pccr    = 1'b1;
+           <font color = "red">                ==></font>
+234                        pccr_index = csr_addr_i[4:0];
+235                        // counters above N_PERF_REGS do not exist, read them as 0 instead of X
+236                        perf_rdata = 32'b0;
+237                        for (rdi = 0; rdi < N_PERF_REGS; rdi = rdi + 1)
+238                            if (csr_addr_i[4:0] == rdi[4:0])
+239                                perf_rdata = PCCR_q[rdi];
+240                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+241                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>12'h7a0 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>12'h7a1 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>12'h79f </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+270                if (is_pcmr) 
+                   <font color = "red">-1-</font>  
+271                begin
+272                    case (csr_op_i)
+                       <font color = "red">-2-</font>  
+273                        `CSR_OP_NONE:  ;
+           <font color = "red">                ==></font>
+274                        `CSR_OP_WRITE: PCMR_n = csr_wdata_i[1:0];
+           <font color = "red">                ==></font>
+275                        `CSR_OP_SET:   PCMR_n = csr_wdata_i[1:0] | PCMR_q;
+           <font color = "red">                ==></font>
+276                        `CSR_OP_CLEAR: PCMR_n = PCMR_q & ~csr_wdata_i[1:0];
+           <font color = "red">                ==></font>
+277                        default: ;
+           <font color = "red">                ==></font>
+278                    endcase
+279                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b00 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b01 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b10 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b11 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+280                if (is_pcer) 
+                   <font color = "red">-1-</font>  
+281                begin
+282                    case (csr_op_i)
+                       <font color = "red">-2-</font>  
+283                        `CSR_OP_NONE:  ;
+           <font color = "red">                ==></font>
+284                        `CSR_OP_WRITE: PCER_n = csr_wdata_i[N_PERF_COUNTERS-1:0];
+           <font color = "red">                ==></font>
+285                        `CSR_OP_SET:   PCER_n = csr_wdata_i[N_PERF_COUNTERS-1:0] | PCER_q;
+           <font color = "red">                ==></font>
+286                        `CSR_OP_CLEAR: PCER_n = PCER_q & ~csr_wdata_i[N_PERF_COUNTERS-1:0];
+           <font color = "red">                ==></font>
+287                        default: ;
+           <font color = "red">                ==></font>
+288                    endcase
+289                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b00 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b01 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b10 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>2'b11 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+295                if (!rst_n) 
+                   <font color = "green">-1-</font>  
+296                begin
+297                    PCER_q     <= {N_PERF_COUNTERS{1'b0}};
+           <font color = "green">            ==></font>
+298                    PCMR_q     <= 2'h3;
+299                    for(ri = 0; ri < N_PERF_REGS; ri = ri + 1) 
+300                    begin
+301                        PCCR_q[ri]     <= 32'b0;
+302                        PCCR_inc_q[ri] <= 1'b0;
+303                    end
+304                end 
+305                else 
+306                begin
+307                    PCER_q <= PCER_n;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_92">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_rv32i_cs_registers">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>
