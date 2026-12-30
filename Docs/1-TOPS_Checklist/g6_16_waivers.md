@@ -11,3 +11,5 @@ Baseline (185 tests, 7 suites): Instance 73.69% | Mod Def 74.31% | Line 88.80% |
 | `u_core.id_stage_i.controller_i` (`fetch_enable_i`, `ebrk_insn_i`) | Toggle, Cond | `fetch_enable_i` tied active in SoC; JTAG debug/ebreak not enabled |
 | `u_uncore.bootrom.bootrom.memory` (`rom1p1r`) | Line, Branch | Read-only memory; simulation-only init/write paths unreachable |
 | `u_uncore.uartgen...inputsync`, `u_rst` (`rst_sync`) | Toggle, Cond | 100% Line covered; unused synchronizer width/polarity config |
+## Deferred Follow-Up (G6.5)
+- `plic_apb` lines 128 & 132 (`PLIC_CLAIMCOMPLETE0/1` with `ID=0` and `>= 64`): Deferred because `cdsl19` does not have a native RISC-V GCC toolchain installed to recompile `verification/soc_level/Test_periph_irq/programs/irq.c`. Prebuilt hex files remain in sync with source.
