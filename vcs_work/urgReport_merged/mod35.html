@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: gpio_apb</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_gpio_apb'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_gpio_apb')">gpio_apb</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 84.68</td>
+<td class="s9 cl rt"><a href="mod35.html#Line" > 91.67</a></td>
+<td class="s10 cl rt"><a href="mod35.html#Cond" >100.00</a></td>
+<td class="s6 cl rt"><a href="mod35.html#Toggle" > 60.83</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod35.html#Branch" > 86.21</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/peripherals/src/uncore/gpio_apb.sv')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/peripherals/src/uncore/gpio_apb.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod35.html#inst_tag_68"  onclick="showContent('inst_tag_68')">tb_periph.dut.u_uncore.gpio.gpio</a></td>
+<td class="s8 cl rt"> 84.68</td>
+<td class="s9 cl rt"><a href="mod35.html#Line" > 91.67</a></td>
+<td class="s10 cl rt"><a href="mod35.html#Cond" >100.00</a></td>
+<td class="s6 cl rt"><a href="mod35.html#Toggle" > 60.83</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod35.html#Branch" > 86.21</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_gpio_apb'>
+<hr>
+<a name="inst_tag_68"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_68" >tb_periph.dut.u_uncore.gpio.gpio</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 84.68</td>
+<td class="s9 cl rt"><a href="mod35.html#Line" > 91.67</a></td>
+<td class="s10 cl rt"><a href="mod35.html#Cond" >100.00</a></td>
+<td class="s6 cl rt"><a href="mod35.html#Toggle" > 60.83</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod35.html#Branch" > 86.21</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 86.41</td>
+<td class="s9 cl rt"> 92.16</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s6 cl rt"> 67.26</td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"> 86.21</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s7 cl rt"> 78.36</td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"> 73.08</td>
+<td class="s8 cl rt"> 83.65</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod33.html#inst_tag_66" >u_uncore</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod9.html#inst_tag_21" id="tag_urg_inst_21">edgereg</a></td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod45.html#inst_tag_90" id="tag_urg_inst_90">inputsync</a></td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_gpio_apb'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod35.html" >gpio_apb</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>48</td><td>44</td><td>91.67</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>76</td><td>48</td><td>44</td><td>91.67</td></tr>
+</table>
+<pre class="code"><br clear=all>
+75                        always_ff @(posedge PCLK)
+76         1/1              if (~PRESETn) begin
+77         1/1                input_en   &lt;= '0;
+78         1/1                output_en  &lt;= '0;
+79         1/1                output_val &lt;= '0;
+80         1/1                rise_ie    &lt;= '0;
+81         1/1                rise_ip    &lt;= '0;
+82         1/1                fall_ie    &lt;= '0;
+83         1/1                fall_ip    &lt;= '0;
+84         1/1                high_ie    &lt;= '0;
+85         1/1                high_ip    &lt;= '0;
+86         1/1                low_ie     &lt;= '0;
+87         1/1                low_ip     &lt;= '0;
+88         1/1                iof_en     &lt;= '0;
+89         1/1                iof_sel    &lt;= '0;
+90         1/1                out_xor    &lt;= '0;
+91                          end else begin     // writes
+92                            // According to FE310 spec: Once the interrupt is pending, it will remain set until a 1 is written to the *_ip register at that bit.
+93                            /* verilator lint_off CASEINCOMPLETE */
+94         1/1                if (memwrite)
+95         1/1                  case (entry)
+96         1/1                    GPIO_INPUT_EN:   input_en   &lt;= Din;
+97         1/1                    GPIO_OUTPUT_EN:  output_en  &lt;= Din;
+98         1/1                    GPIO_OUTPUT_VAL: output_val &lt;= Din;
+99         1/1                    GPIO_RISE_IE:    rise_ie    &lt;= Din;
+100        <font color = "red">0/1     ==>            GPIO_FALL_IE:    fall_ie    &lt;= Din;</font>
+101        1/1                    GPIO_HIGH_IE:    high_ie    &lt;= Din;
+102        <font color = "red">0/1     ==>            GPIO_LOW_IE:     low_ie     &lt;= Din;</font>
+103        <font color = "red">0/1     ==>            GPIO_IOF_EN:     iof_en     &lt;= Din;</font>
+104        <font color = "red">0/1     ==>            GPIO_IOF_SEL:    iof_sel    &lt;= Din;</font>
+105        1/1                    GPIO_OUT_XOR:    out_xor    &lt;= Din;
+                        MISSING_DEFAULT
+                        MISSING_ELSE
+106                             endcase
+107                           /* verilator lint_on CASEINCOMPLETE */
+108                     
+109                           // interrupts are cleared by writing 1s to the corresponding bits of a *_ip register.  A condition in the
+110                           // same cycle still sets its bit, so a write never loses an edge or a one-cycle level on any pin.
+111        1/1                rise_ip &lt;= (rise_ip &amp; ~((memwrite &amp; (entry == GPIO_RISE_IP)) ? Din : '0)) | (input2d &amp; ~input3d);
+112        1/1                fall_ip &lt;= (fall_ip &amp; ~((memwrite &amp; (entry == GPIO_FALL_IP)) ? Din : '0)) | (~input2d &amp; input3d);
+113        1/1                high_ip &lt;= (high_ip &amp; ~((memwrite &amp; (entry == GPIO_HIGH_IP)) ? Din : '0)) | input3d;
+114        1/1                low_ip  &lt;= (low_ip  &amp; ~((memwrite &amp; (entry == GPIO_LOW_IP))  ? Din : '0)) | ~input3d;
+115                     
+116        1/1                case (entry) // flop to sample inputs
+117        1/1                  GPIO_INPUT_VAL:   Dout &lt;= input_val;
+118        1/1                  GPIO_INPUT_EN:    Dout &lt;= input_en;
+119        1/1                  GPIO_OUTPUT_EN:   Dout &lt;= output_en;
+120        1/1                  GPIO_OUTPUT_VAL:  Dout &lt;= output_val;
+121        1/1                  GPIO_RISE_IE:     Dout &lt;= rise_ie;
+122        1/1                  GPIO_RISE_IP:     Dout &lt;= rise_ip;
+123        1/1                  GPIO_FALL_IE:     Dout &lt;= fall_ie;
+124        1/1                  GPIO_FALL_IP:     Dout &lt;= fall_ip;
+125        1/1                  GPIO_HIGH_IE:     Dout &lt;= high_ie;
+126        1/1                  GPIO_HIGH_IP:     Dout &lt;= high_ip;
+127        1/1                  GPIO_LOW_IE:      Dout &lt;= low_ie;
+128        1/1                  GPIO_LOW_IP:      Dout &lt;= low_ip;
+129        1/1                  GPIO_IOF_EN:      Dout &lt;= iof_en;
+130        1/1                  GPIO_IOF_SEL:     Dout &lt;= iof_sel;
+131        1/1                  GPIO_OUT_XOR:     Dout &lt;= out_xor;
+132        1/1                  default:          Dout &lt;= '0;
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod35.html" >gpio_apb</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">Conditions</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">Logical</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       65
+ EXPRESSION (PWRITE &amp; PENABLE &amp; PSEL)
+             ---1--   ---2---   --3-
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod35.html" >gpio_apb</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Totals</td>
+<td class="rt">41</td>
+<td class="rt">22</td>
+<td class="rt">53.66 </td>
+</tr><tr class="s6">
+<td>Total Bits</td>
+<td class="rt">1976</td>
+<td class="rt">1202</td>
+<td class="rt">60.83 </td>
+</tr><tr class="s6">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">988</td>
+<td class="rt">654</td>
+<td class="rt">66.19 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">988</td>
+<td class="rt">548</td>
+<td class="rt">55.47 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s6">
+<td>Ports</td>
+<td class="rt">16</td>
+<td class="rt">11</td>
+<td class="rt">68.75 </td>
+</tr><tr class="s6">
+<td>Port Bits</td>
+<td class="rt">486</td>
+<td class="rt">339</td>
+<td class="rt">69.75 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">243</td>
+<td class="rt">178</td>
+<td class="rt">73.25 </td>
+</tr><tr class="s6">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">243</td>
+<td class="rt">161</td>
+<td class="rt">66.26 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Signals</td>
+<td class="rt">25</td>
+<td class="rt">11</td>
+<td class="rt">44.00 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">1490</td>
+<td class="rt">863</td>
+<td class="rt">57.92 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">745</td>
+<td class="rt">476</td>
+<td class="rt">63.89 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">745</td>
+<td class="rt">387</td>
+<td class="rt">51.95 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>PCLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRESETn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSTRB[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>iof0[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>iof1[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>GPIOIN[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>GPIOOUT[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>GPIOEN[7:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>GPIOEN[15:8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>GPIOEN[23:16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>GPIOEN[31:24]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>GPIOIntr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>input0d[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>input2d[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>input3d[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>input_val[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>input_en[15:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>input_en[31:16]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>output_en[7:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>output_en[15:8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>output_en[23:16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>output_en[31:24]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>output_val[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rise_ie[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rise_ie[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rise_ie[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rise_ie[15:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rise_ie[16]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rise_ie[30:17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rise_ie[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rise_ip[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fall_ie[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fall_ip[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>high_ie[5:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>high_ie[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>high_ie[31:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>high_ip[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>high_ip[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>high_ip[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>high_ip[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>low_ie[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>low_ip[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>low_ip[4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>low_ip[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>out_xor[15:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>out_xor[31:16]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>iof_en[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>iof_sel[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>iof_out[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>iof_active[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>gpio_out[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>entry[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>entry[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Din[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Dout[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>memwrite</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod35.html" >gpio_apb</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">29</td>
+<td class="rt">25</td>
+<td class="rt">86.21 </td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">76</td>
+<td class="rt">29</td>
+<td class="rt">25</td>
+<td class="rt">86.21 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+76             if (~PRESETn) begin
+               <font color = "green">-1-</font>  
+77               input_en   <= '0;
+           <font color = "green">      ==></font>
+78               output_en  <= '0;
+79               output_val <= '0;
+80               rise_ie    <= '0;
+81               rise_ip    <= '0;
+82               fall_ie    <= '0;
+83               fall_ip    <= '0;
+84               high_ie    <= '0;
+85               high_ip    <= '0;
+86               low_ie     <= '0;
+87               low_ip     <= '0;
+88               iof_en     <= '0;
+89               iof_sel    <= '0;
+90               out_xor    <= '0;
+91             end else begin     // writes
+92               // According to FE310 spec: Once the interrupt is pending, it will remain set until a 1 is written to the *_ip register at that bit.
+93               /* verilator lint_off CASEINCOMPLETE */
+94               if (memwrite)
+                 <font color = "green">-2-</font>  
+95                 case (entry)
+                   <font color = "red">-3-</font>  
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+96                   GPIO_INPUT_EN:   input_en   <= Din;
+           <font color = "green">          ==></font>
+97                   GPIO_OUTPUT_EN:  output_en  <= Din;
+           <font color = "green">          ==></font>
+98                   GPIO_OUTPUT_VAL: output_val <= Din;
+           <font color = "green">          ==></font>
+99                   GPIO_RISE_IE:    rise_ie    <= Din;
+           <font color = "green">          ==></font>
+100                  GPIO_FALL_IE:    fall_ie    <= Din;
+           <font color = "red">          ==></font>
+101                  GPIO_HIGH_IE:    high_ie    <= Din;
+           <font color = "green">          ==></font>
+102                  GPIO_LOW_IE:     low_ie     <= Din;
+           <font color = "red">          ==></font>
+103                  GPIO_IOF_EN:     iof_en     <= Din;
+           <font color = "red">          ==></font>
+104                  GPIO_IOF_SEL:    iof_sel    <= Din;
+           <font color = "red">          ==></font>
+105                  GPIO_OUT_XOR:    out_xor    <= Din;
+           <font color = "green">          ==></font>
+                     MISSING_DEFAULT
+           <font color = "green">          ==></font>
+106                endcase
+107              /* verilator lint_on CASEINCOMPLETE */
+108        
+109              // interrupts are cleared by writing 1s to the corresponding bits of a *_ip register.  A condition in the
+110              // same cycle still sets its bit, so a write never loses an edge or a one-cycle level on any pin.
+111              rise_ip <= (rise_ip & ~((memwrite & (entry == GPIO_RISE_IP)) ? Din : '0)) | (input2d & ~input3d);
+112              fall_ip <= (fall_ip & ~((memwrite & (entry == GPIO_FALL_IP)) ? Din : '0)) | (~input2d & input3d);
+113              high_ip <= (high_ip & ~((memwrite & (entry == GPIO_HIGH_IP)) ? Din : '0)) | input3d;
+114              low_ip  <= (low_ip  & ~((memwrite & (entry == GPIO_LOW_IP))  ? Din : '0)) | ~input3d;
+115        
+116              case (entry) // flop to sample inputs
+                 <font color = "green">-4-</font>  
+117                GPIO_INPUT_VAL:   Dout <= input_val;
+           <font color = "green">        ==></font>
+118                GPIO_INPUT_EN:    Dout <= input_en;
+           <font color = "green">        ==></font>
+119                GPIO_OUTPUT_EN:   Dout <= output_en;
+           <font color = "green">        ==></font>
+120                GPIO_OUTPUT_VAL:  Dout <= output_val;
+           <font color = "green">        ==></font>
+121                GPIO_RISE_IE:     Dout <= rise_ie;
+           <font color = "green">        ==></font>
+122                GPIO_RISE_IP:     Dout <= rise_ip;
+           <font color = "green">        ==></font>
+123                GPIO_FALL_IE:     Dout <= fall_ie;
+           <font color = "green">        ==></font>
+124                GPIO_FALL_IP:     Dout <= fall_ip;
+           <font color = "green">        ==></font>
+125                GPIO_HIGH_IE:     Dout <= high_ie;
+           <font color = "green">        ==></font>
+126                GPIO_HIGH_IP:     Dout <= high_ip;
+           <font color = "green">        ==></font>
+127                GPIO_LOW_IE:      Dout <= low_ie;
+           <font color = "green">        ==></font>
+128                GPIO_LOW_IP:      Dout <= low_ip;
+           <font color = "green">        ==></font>
+129                GPIO_IOF_EN:      Dout <= iof_en;
+           <font color = "green">        ==></font>
+130                GPIO_IOF_SEL:     Dout <= iof_sel;
+           <font color = "green">        ==></font>
+131                GPIO_OUT_XOR:     Dout <= out_xor;
+           <font color = "green">        ==></font>
+132                default:          Dout <= '0;
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_INPUT_EN </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_OUTPUT_EN </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_OUTPUT_VAL </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_RISE_IE </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_FALL_IE </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_HIGH_IE </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_LOW_IE </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_IOF_EN </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_IOF_SEL </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>GPIO_OUT_XOR </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>MISSING_DEFAULT</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_INPUT_VAL </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_INPUT_EN </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_OUTPUT_EN </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_OUTPUT_VAL </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_RISE_IE </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_RISE_IP </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_FALL_IE </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_FALL_IP </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_HIGH_IE </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_HIGH_IP </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_LOW_IE </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_LOW_IP </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_IOF_EN </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_IOF_SEL </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>GPIO_OUT_XOR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_68">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_gpio_apb">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

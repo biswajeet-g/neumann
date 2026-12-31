@@ -2,7 +2,7 @@ Tests
 
 Total Coverage Summary 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH 
- 51.20  73.69  39.33  52.04  29.94  60.98 
+ 51.08  72.51  39.28  52.36  29.94  61.30 
 
 
 Total tests in report: 7

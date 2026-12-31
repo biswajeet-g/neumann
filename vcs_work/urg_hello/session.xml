@@ -1,0 +1,32 @@
+<session version="1.1" release="W-2024.09-SP2-8" timestp="2026-12-30 04:39:46 GMT">
+  <info>
+    <attr name="datetime" value="Wed Dec 30 10:25:25 2026
+"/>
+    <attr name="command" value="urg -full64 -dir vcs_work/cov_hello.vdb -format text -report vcs_work/urg_hello -metric line+cond+fsm+tgl+branch"/>
+    <attr name="top_instance" value="tb_hello"/>
+  </info>
+  <hvp>
+    <datadef>
+      <metdef name="Line" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Cond" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Toggle" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="FSM" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Branch" type="ratio" aggregator="average" builtin="1" />
+    </datadef>
+  </hvp>
+  <old_coverage>
+  <scope type="top" name="top">
+    <metric name="Line" value="1348/2590" />
+    <metric name="Cond" value="1110/3605" />
+    <metric name="Toggle" value="9180/34348" />
+    <metric name="FSM" value="8/157" />
+    <metric name="Branch" value="610/1465" />
+  </scope>
+  <scope type="instance" name="top">
+  </scope>
+  <scope type="group" name="top">
+  </scope>
+  <scope type="assert" name="Statistics">
+  </scope>
+  </old_coverage>
+</session>

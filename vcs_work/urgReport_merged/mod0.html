@@ -1,0 +1,2279 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: rv32i_id_stage</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_rv32i_id_stage'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_rv32i_id_stage')">rv32i_id_stage</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 86.48</td>
+<td class="s9 cl rt"><a href="mod0.html#Line" > 92.05</a></td>
+<td class="s9 cl rt"><a href="mod0.html#Cond" > 91.18</a></td>
+<td class="s8 cl rt"><a href="mod0.html#Toggle" > 80.86</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod0.html#Branch" > 81.82</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_id_stage.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_id_stage.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod0.html#inst_tag_0"  onclick="showContent('inst_tag_0')">tb_periph.dut.u_core.id_stage_i</a></td>
+<td class="s8 cl rt"> 86.48</td>
+<td class="s9 cl rt"><a href="mod0.html#Line" > 92.05</a></td>
+<td class="s9 cl rt"><a href="mod0.html#Cond" > 91.18</a></td>
+<td class="s8 cl rt"><a href="mod0.html#Toggle" > 80.86</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod0.html#Branch" > 81.82</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_rv32i_id_stage'>
+<hr>
+<a name="inst_tag_0"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_0" >tb_periph.dut.u_core.id_stage_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 86.48</td>
+<td class="s9 cl rt"><a href="mod0.html#Line" > 92.05</a></td>
+<td class="s9 cl rt"><a href="mod0.html#Cond" > 91.18</a></td>
+<td class="s8 cl rt"><a href="mod0.html#Toggle" > 80.86</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod0.html#Branch" > 81.82</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 76.13</td>
+<td class="s8 cl rt"> 86.74</td>
+<td class="s8 cl rt"> 85.51</td>
+<td class="s8 cl rt"> 89.25</td>
+<td class="s3 cl rt"> 37.84</td>
+<td class="s8 cl rt"> 81.29</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 87.89</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 76.79</td>
+<td class="s8 cl rt"> 80.64</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 94.12</td>
+<td><a href="mod36.html#inst_tag_69" >u_core</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod2.html#inst_tag_2" id="tag_urg_inst_2">controller_i</a></td>
+<td class="s6 cl rt"> 62.14</td>
+<td class="s7 cl rt"> 78.33</td>
+<td class="s5 cl rt"> 56.94</td>
+<td class="s8 cl rt"> 81.03</td>
+<td class="s3 cl rt"> 30.30</td>
+<td class="s6 cl rt"> 64.06</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod3.html#inst_tag_3" id="tag_urg_inst_3">decoder_i</a></td>
+<td class="s8 cl rt"> 83.66</td>
+<td class="s8 cl rt"> 85.35</td>
+<td class="s8 cl rt"> 80.00</td>
+<td class="s9 cl rt"> 90.12</td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"> 79.17</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod27.html#inst_tag_58" id="tag_urg_inst_58">int_controller_i</a></td>
+<td class="s9 cl rt"> 91.67</td>
+<td class="s9 cl rt"> 92.86</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 78.00</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s8 cl rt"> 87.50</td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod30.html#inst_tag_62" id="tag_urg_inst_62">registers_i</a></td>
+<td class="s9 cl rt"> 97.15</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s9 cl rt"> 91.12</td>
+<td class="s9 cl rt"> 97.50</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_rv32i_id_stage'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod0.html" >rv32i_id_stage</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>88</td><td>81</td><td>92.05</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>174</td><td>5</td><td>5</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>183</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>191</td><td>4</td><td>3</td><td>75.00</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>199</td><td>13</td><td>8</td><td>61.54</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>216</td><td>4</td><td>3</td><td>75.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>225</td><td>11</td><td>11</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>374</td><td>5</td><td>5</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>387</td><td>42</td><td>42</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+173                     begin
+174        1/1            case(alu_op_a_mux_sel)
+175        1/1              `OP_A_REGA_OR_FWD:alu_operand_a=operand_a_fw_id;
+176        1/1              `OP_A_CURRPC:alu_operand_a=pc_id_i;
+177        1/1              `OP_A_IMM:alu_operand_a=imm_a;
+178        1/1              default:alu_operand_a=operand_a_fw_id;
+179                       endcase
+180                     end
+181                     always @(*) 
+182                     begin
+183        1/1            case(imm_a_mux_sel)
+184        1/1              `IMMA_Z:imm_a=imm_z_type;
+185        1/1              `IMMA_ZERO:imm_a=32'b0;
+186        1/1              default:imm_a=32'b0;
+187                       endcase
+188                     end
+189                     always @(*) 
+190                     begin
+191        1/1            case(operand_a_fw_mux_sel)
+192        1/1              `SEL_MISALIGNED:operand_a_fw_id=misaligned_addr_i;
+193        1/1              `SEL_REGFILE:operand_a_fw_id=regfile_data_ra_id;
+194        <font color = "red">0/1     ==>      default:operand_a_fw_id=regfile_data_ra_id;</font>
+195                       endcase
+196                     end
+197                     always @(*) 
+198                     begin
+199        1/1            case(imm_b_mux_sel)
+200        1/1              `IMMB_I:imm_b=imm_i_type;
+201        1/1              `IMMB_S:imm_b=imm_s_type;
+202        1/1              `IMMB_U:imm_b=imm_u_type;
+203        1/1              `IMMB_PCINCR:imm_b=(is_compressed_i&amp;(~data_misaligned_i))?32'h2:32'h4;
+204        <font color = "red">0/1     ==>      `IMMB_S2:imm_b=imm_s2_type;</font>
+205        <font color = "red">0/1     ==>      `IMMB_BI:imm_b=imm_bi_type;</font>
+206        <font color = "red">0/1     ==>      `IMMB_S3:imm_b=imm_s3_type;</font>
+207        <font color = "red">0/1     ==>      `IMMB_VS:imm_b=imm_vs_type;</font>
+208        <font color = "red">0/1     ==>      `IMMB_VU:imm_b=imm_vu_type;</font>
+209        1/1              `IMMB_UJ:imm_b=imm_uj_type;
+210        1/1              `IMMB_SB:imm_b=imm_sb_type;
+211        1/1              default:imm_b=imm_i_type;
+212                       endcase
+213                     end
+214                     always @(*) 
+215                     begin
+216        1/1            case(alu_op_b_mux_sel)
+217        1/1              `OP_B_REGB_OR_FWD:operand_b=regfile_data_rb_id;
+218        1/1              `OP_B_IMM:operand_b=imm_b;
+219        <font color = "red">0/1     ==>      default:operand_b=regfile_data_rb_id;</font>
+220                       endcase
+221                     end
+222                     assign alu_operand_b=operand_b;
+223                     always @(*) 
+224                     begin
+225        1/1            if(dbg_reg_wreq_i) 
+226                       begin
+227        1/1              regfile_wdata_mux=dbg_reg_wdata_i;
+228        1/1              regfile_waddr_mux=dbg_reg_waddr_i;
+229        1/1              regfile_we_mux=1'b1;
+230                       end 
+231                       else 
+232                       begin
+233        1/1              regfile_we_mux=regfile_we;
+234        1/1              regfile_waddr_mux=regfile_alu_waddr_id;
+235        1/1              if(select_data_rf==`RF_LSU)
+236        1/1                regfile_wdata_mux=regfile_wdata_lsu_i;
+237                         else 
+238                         begin
+239        1/1                if(csr_access)
+240        1/1                  regfile_wdata_mux=csr_rdata_i;
+241                           else
+242        1/1                  regfile_wdata_mux=regfile_wdata_ex_i;
+243                         end
+244                       end
+245                     end
+246                     rv32i_register_file
+247                     #(.DATA_WIDTH(DATA_WIDTH),.CLK_GATING(CLK_GATING))
+248                     registers_i
+249                     (
+250                       .clk(clk),
+251                       .rst_n(rst_n),
+252                       .test_en_i(test_en_i),
+253                       .raddr_a_i(regfile_addr_ra_id),
+254                       .rdata_a_o(regfile_data_ra_id),
+255                       .raddr_b_i((dbg_reg_rreq_i==1'b0)?regfile_addr_rb_id:dbg_reg_raddr_i),
+256                       .rdata_b_o(regfile_data_rb_id),
+257                       .waddr_a_i(regfile_waddr_mux),
+258                       .wdata_a_i(regfile_wdata_mux),
+259                       .we_a_i(regfile_we_mux)
+260                     );
+261                     assign dbg_reg_rdata_o=regfile_data_rb_id;
+262                     rv32i_decoder
+263                     decoder_i
+264                     (
+265                       .deassert_we_i(deassert_we),
+266                       .data_misaligned_i(data_misaligned_i),
+267                       .branch_mux_i(branch_mux_dec),
+268                       .jump_mux_i(jump_mux_dec),
+269                       .illegal_insn_o(illegal_insn_dec),
+270                       .ebrk_insn_o(ebrk_insn),
+271                       .mret_insn_o(mret_insn_dec),
+272                       .ecall_insn_o(ecall_insn_dec),
+273                       .pipe_flush_o(pipe_flush_dec),
+274                       .instr_rdata_i(instr),
+275                       .illegal_c_insn_i(illegal_c_insn_i),
+276                       .alu_operator_o(alu_operator),
+277                       .alu_op_a_mux_sel_o(alu_op_a_mux_sel),
+278                       .alu_op_b_mux_sel_o(alu_op_b_mux_sel),
+279                       .imm_a_mux_sel_o(imm_a_mux_sel),
+280                       .imm_b_mux_sel_o(imm_b_mux_sel),
+281                       .regfile_we_o(regfile_we_id),
+282                       .csr_access_o(csr_access),
+283                       .csr_op_o(csr_op),
+284                       .csr_status_o(csr_status),
+285                       .data_req_o(data_req_id),
+286                       .data_we_o(data_we_id),
+287                       .data_type_o(data_type_id),
+288                       .data_sign_extension_o(data_sign_ext_id),
+289                       .data_reg_offset_o(data_reg_offset_id),
+290                       .data_load_event_o(data_load_event_id),
+291                       .jump_in_id_o(jump_in_id),
+292                       .branch_in_id_o(branch_in_id)
+293                     );
+294                     rv32i_controller controller_i
+295                     (
+296                       .clk(clk),
+297                       .rst_n(rst_n),
+298                       .fetch_enable_i(fetch_enable_i),
+299                       .ctrl_busy_o(ctrl_busy_o),
+300                       .first_fetch_o(core_ctrl_firstfetch_o),
+301                       .is_decoding_o(is_decoding_o),
+302                       .deassert_we_o(deassert_we),
+303                       .illegal_insn_i(illegal_insn_dec|illegal_reg_rv32e),
+304                       .ecall_insn_i(ecall_insn_dec),
+305                       .mret_insn_i(mret_insn_dec),
+306                       .pipe_flush_i(pipe_flush_dec),
+307                       .ebrk_insn_i(ebrk_insn),
+308                       .csr_status_i(csr_status),
+309                       .instr_valid_i(instr_valid_i),
+310                       .instr_req_o(instr_req_o),
+311                       .pc_set_o(pc_set_o),
+312                       .pc_mux_o(pc_mux_o),
+313                       .exc_pc_mux_o(exc_pc_mux_o),
+314                       .exc_cause_o(exc_cause_o),
+315                       .data_misaligned_i(data_misaligned_i),
+316                       .lsu_load_err_i(lsu_load_err_i),
+317                       .lsu_store_err_i(lsu_store_err_i),
+318                       .branch_in_id_i(branch_in_id),
+319                       .branch_taken_ex_i(branch_taken_ex),
+320                       .branch_set_i(branch_set_q),
+321                       .jump_set_i(jump_set),
+322                       .instr_multicyle_i(instr_multicyle),
+323                       .irq_req_ctrl_i(irq_req_ctrl),
+324                       .irq_id_ctrl_i(irq_id_ctrl),
+325                       .m_IE_i(m_irq_enable_i),
+326                       .irq_ack_o(irq_ack_o),
+327                       .irq_id_o(irq_id_o),
+328                       .exc_ack_o(exc_ack),
+329                       .exc_kill_o(exc_kill),
+330                       .csr_save_cause_o(csr_save_cause_o),
+331                       .csr_cause_o(csr_cause_o),
+332                       .csr_save_if_o(csr_save_if_o),
+333                       .csr_save_id_o(csr_save_id_o),
+334                       .csr_restore_mret_id_o(csr_restore_mret_id_o),
+335                       .dbg_req_i(dbg_req_i),
+336                       .dbg_ack_o(dbg_ack_o),
+337                       .dbg_stall_i(dbg_stall_i),
+338                       .dbg_jump_req_i(dbg_jump_req_i),
+339                       .dbg_settings_i(dbg_settings_i),
+340                       .dbg_trap_o(dbg_trap_o),
+341                       .operand_a_fw_mux_sel_o(operand_a_fw_mux_sel),
+342                       .halt_if_o(halt_if_o),
+343                       .halt_id_o(halt_id),
+344                       .id_ready_i(id_ready_o),
+345                       .perf_jump_o(perf_jump_o),
+346                       .perf_tbranch_o(perf_tbranch_o)
+347                     );
+348                     rv32i_int_controller int_controller_i
+349                     (
+350                       .clk(clk),
+351                       .rst_n(rst_n),
+352                       .irq_req_ctrl_o(irq_req_ctrl),
+353                       .irq_id_ctrl_o(irq_id_ctrl),
+354                       .ctrl_ack_i(exc_ack),
+355                       .ctrl_kill_i(exc_kill),
+356                       .irq_i(irq_i),
+357                       .irq_id_i(irq_id_i),
+358                       .m_IE_i(m_irq_enable_i)
+359                     );
+360                     assign data_we_ex_o=data_we_id;
+361                     assign data_type_ex_o=data_type_id;
+362                     assign data_sign_ext_ex_o=data_sign_ext_id;
+363                     assign data_wdata_ex_o=regfile_data_rb_id;
+364                     assign data_req_ex_o=data_req_id;
+365                     assign data_reg_offset_ex_o=data_reg_offset_id;
+366                     assign data_load_event_ex_o=data_load_event_id;
+367                     assign alu_operator_ex_o=alu_operator;
+368                     assign alu_operand_a_ex_o=alu_operand_a;
+369                     assign alu_operand_b_ex_o=alu_operand_b;
+370                     assign csr_access_ex_o=csr_access;
+371                     assign csr_op_ex_o=csr_op;
+372                     always @(posedge clk or negedge rst_n) 
+373                     begin
+374        1/1            if(~rst_n) 
+375                       begin
+376        1/1              id_wb_fsm_cs&lt;=`S_IDLE;
+377        1/1              branch_set_q&lt;=1'b0;
+378                       end 
+379                       else 
+380                       begin
+381        1/1              id_wb_fsm_cs&lt;=id_wb_fsm_ns;
+382        1/1              branch_set_q&lt;=branch_set_n;
+383                       end
+384                     end
+385                     always @(*) 
+386                     begin
+387        1/1            id_wb_fsm_ns=id_wb_fsm_cs;
+388        1/1            regfile_we=regfile_we_id;
+389        1/1            load_stall=1'b0;
+390        1/1            jump_stall=1'b0;
+391        1/1            branch_stall=1'b0;
+392        1/1            select_data_rf=`RF_EX;
+393        1/1            instr_multicyle=1'b0;
+394        1/1            branch_set_n=1'b0;
+395        1/1            branch_mux_dec=1'b0;
+396        1/1            jump_set=1'b0;
+397        1/1            jump_mux_dec=1'b0;
+398        1/1            perf_branch_o=1'b0;
+399        1/1            case(id_wb_fsm_cs)
+400                         `S_IDLE:begin
+401        1/1                jump_mux_dec=1'b1;
+402        1/1                branch_mux_dec=1'b1;
+403        1/1                if(data_req_id) 
+404                           begin
+405        1/1                  regfile_we=1'b0;
+406        1/1                  id_wb_fsm_ns=`S_WAIT_MULTICYCLE;
+407        1/1                  load_stall=1'b1;
+408        1/1                  instr_multicyle=1'b1;
+409                           end 
+410        1/1                else if(branch_in_id) 
+411                           begin
+412        1/1                  id_wb_fsm_ns=branch_decision_i?`S_WAIT_MULTICYCLE:`S_IDLE;
+413        1/1                  branch_stall=branch_decision_i;
+414        1/1                  instr_multicyle=branch_decision_i;
+415        1/1                  branch_set_n=branch_decision_i;
+416        1/1                  perf_branch_o=1'b1;
+417                           end 
+418        1/1               else if(jump_in_id) 
+419                           begin
+420        1/1                  regfile_we=1'b0;
+421        1/1                  id_wb_fsm_ns=`S_WAIT_MULTICYCLE;
+422        1/1                  jump_stall=1'b1;
+423        1/1                  instr_multicyle=1'b1;
+424        1/1                  jump_set=1'b1;
+425                           end
+                        MISSING_ELSE
+426                         end
+427                         `S_WAIT_MULTICYCLE:
+428                         begin
+429        1/1                if(ex_ready_i) 
+430                           begin
+431                             // a load that ended with a bus error must not write its register
+432        1/1                  regfile_we=regfile_we_id&amp;(~lsu_load_err_i);
+433        1/1                  id_wb_fsm_ns=`S_IDLE;
+434        1/1                  load_stall=1'b0;
+435        1/1                  select_data_rf=data_req_id?`RF_LSU:`RF_EX;
+436                           end 
+437                           else 
+438                           begin
+439        1/1                  regfile_we=1'b0;
+440        1/1                  instr_multicyle=1'b1;
+441        1/1                  if(data_req_id)
+442        1/1                    load_stall=1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+443                           end
+444                         end
+445        1/1              default:id_wb_fsm_ns=`S_IDLE;
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod0.html" >rv32i_id_stage</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">Conditions</td><td>34</td><td>31</td><td>91.18</td></tr>
+<tr class="s9"><td class="lf">Logical</td><td>34</td><td>31</td><td>91.18</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       170
+ EXPRESSION (id_ready_o | halt_id)
+             -----1----   ---2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       171
+ EXPRESSION (branch_in_id &amp; branch_decision_i)
+             ------1-----   --------2--------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       203
+ EXPRESSION ((is_compressed_i &amp; ((~data_misaligned_i))) ? 32'h00000002 : 32'h00000004)
+             ---------------------1--------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       203
+ SUB-EXPRESSION (is_compressed_i &amp; ((~data_misaligned_i)))
+                 -------1-------   -----------2----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       235
+ EXPRESSION (select_data_rf == 1'b0)
+            ------------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       248
+ EXPRESSION ((dbg_reg_rreq_i == 1'b0) ? regfile_addr_rb_id : dbg_reg_raddr_i)
+             ------------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       248
+ SUB-EXPRESSION (dbg_reg_rreq_i == 1'b0)
+                ------------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       294
+ EXPRESSION (illegal_insn_dec | illegal_reg_rv32e)
+             --------1-------   --------2--------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       412
+ EXPRESSION (branch_decision_i ? 1'b1 : 1'b0)
+             --------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       432
+ EXPRESSION (regfile_we_id &amp; ((~lsu_load_err_i)))
+             ------1------   ---------2---------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       435
+ EXPRESSION (data_req_id ? 1'b0 : 1'b1)
+             -----1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       448
+ EXPRESSION (((~load_stall)) &amp; ((~branch_stall)) &amp; ((~jump_stall)))
+             -------1-------   --------2--------   -------3-------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       449
+ EXPRESSION (((~halt_id)) &amp; id_ready_o)
+             ------1-----   -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod0.html" >rv32i_id_stage</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Totals</td>
+<td class="rt">137</td>
+<td class="rt">104</td>
+<td class="rt">75.91 </td>
+</tr><tr class="s8">
+<td>Total Bits</td>
+<td class="rt">2414</td>
+<td class="rt">1952</td>
+<td class="rt">80.86 </td>
+</tr><tr class="s8">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">1207</td>
+<td class="rt">985</td>
+<td class="rt">81.61 </td>
+</tr><tr class="s8">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">1207</td>
+<td class="rt">967</td>
+<td class="rt">80.12 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Ports</td>
+<td class="rt">67</td>
+<td class="rt">50</td>
+<td class="rt">74.63 </td>
+</tr><tr class="s8">
+<td>Port Bits</td>
+<td class="rt">900</td>
+<td class="rt">756</td>
+<td class="rt">84.00 </td>
+</tr><tr class="s8">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">450</td>
+<td class="rt">385</td>
+<td class="rt">85.56 </td>
+</tr><tr class="s8">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">450</td>
+<td class="rt">371</td>
+<td class="rt">82.44 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Signals</td>
+<td class="rt">70</td>
+<td class="rt">54</td>
+<td class="rt">77.14 </td>
+</tr><tr class="s7">
+<td>Signal Bits</td>
+<td class="rt">1514</td>
+<td class="rt">1196</td>
+<td class="rt">79.00 </td>
+</tr><tr class="s7">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">757</td>
+<td class="rt">600</td>
+<td class="rt">79.26 </td>
+</tr><tr class="s7">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">757</td>
+<td class="rt">596</td>
+<td class="rt">78.73 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>test_en_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>fetch_enable_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ctrl_busy_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>core_ctrl_firstfetch_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>is_decoding_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>instr_valid_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_rdata_i[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_rdata_i[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>instr_req_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>branch_decision_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>clear_instr_valid_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_set_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>pc_mux_o[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>exc_pc_mux_o[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>illegal_c_insn_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>is_compressed_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>halt_if_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>id_ready_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>ex_ready_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>id_valid_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>alu_operator_ex_o[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>alu_operand_a_ex_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>alu_operand_b_ex_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_access_ex_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_op_ex_o[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_cause_o[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_cause_o[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_cause_o[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_save_if_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_save_id_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_restore_mret_id_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_save_cause_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_req_ex_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_we_ex_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_type_ex_o[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_sign_ext_ex_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_reg_offset_ex_o[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_load_event_ex_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_wdata_ex_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_misaligned_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[7:6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[12:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[15:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[16]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[30:17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>misaligned_addr_i[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>irq_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>irq_id_i[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>irq_id_i[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>m_irq_enable_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>irq_ack_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>irq_id_o[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>irq_id_o[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>irq_id_o[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>exc_cause_o[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>exc_cause_o[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>lsu_load_err_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>lsu_store_err_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_settings_i[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_settings_i[5:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_req_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_ack_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dbg_stall_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_trap_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dbg_reg_rreq_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_reg_raddr_i[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_reg_rdata_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dbg_reg_wreq_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_reg_waddr_i[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_reg_wdata_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dbg_jump_req_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>regfile_wdata_lsu_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>regfile_wdata_ex_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rdata_i[13:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rdata_i[30:14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rdata_i[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>perf_jump_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>perf_branch_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>perf_tbranch_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>instr[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>instr[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>deassert_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>illegal_insn_dec</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>illegal_reg_rv32e</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ebrk_insn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mret_insn_dec</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ecall_insn_dec</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>pipe_flush_dec</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_taken_ex</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_in_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_set_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_set_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_mux_dec</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>jump_set</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>jump_mux_dec</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>jump_in_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>instr_multicyle</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_stall</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>branch_stall</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>jump_stall</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>halt_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>select_data_rf</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_i_type[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_s_type[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_sb_type[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_sb_type[31:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_u_type[11:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_u_type[31:12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_uj_type[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_uj_type[31:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_z_type[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_z_type[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_s2_type[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_s2_type[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_bi_type[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_s3_type[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_s3_type[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_vs_type[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_vu_type[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_vu_type[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_a[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_a[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_b[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irq_req_ctrl</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irq_id_ctrl[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irq_id_ctrl[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irq_id_ctrl[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>exc_ack</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>exc_kill</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_addr_ra_id[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_addr_rb_id[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_alu_waddr_id[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_we_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_data_ra_id[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_data_rb_id[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_operator[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_op_a_mux_sel[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_op_a_mux_sel[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>alu_op_b_mux_sel[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>alu_op_b_mux_sel[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_op_b_mux_sel[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imm_a_mux_sel</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imm_b_mux_sel[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>data_we_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>data_type_id[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>data_sign_ext_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>data_reg_offset_id[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>data_req_id</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>data_load_event_id</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>csr_access</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_op[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_status</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_a_fw_mux_sel[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_a_fw_id[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_b[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_operand_a[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>alu_operand_b[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_wdata_mux[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_we_mux</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_waddr_mux[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>id_wb_fsm_cs</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>id_wb_fsm_ns</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod0.html" >rv32i_id_stage</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">44</td>
+<td class="rt">36</td>
+<td class="rt">81.82 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">248</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">174</td>
+<td class="rt">4</td>
+<td class="rt">4</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">183</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">191</td>
+<td class="rt">3</td>
+<td class="rt">2</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">199</td>
+<td class="rt">13</td>
+<td class="rt">8</td>
+<td class="rt">61.54 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">216</td>
+<td class="rt">3</td>
+<td class="rt">2</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">225</td>
+<td class="rt">4</td>
+<td class="rt">4</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">374</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s9">
+<td>CASE</td>
+<td class="rt">399</td>
+<td class="rt">10</td>
+<td class="rt">9</td>
+<td class="rt">90.00 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+248        registers_i
+                      
+249        (
+            
+250          .clk(clk),
+                       
+251          .rst_n(rst_n),
+                           
+252          .test_en_i(test_en_i),
+                                   
+253          .raddr_a_i(regfile_addr_ra_id),
+                                            
+254          .rdata_a_o(regfile_data_ra_id),
+                                            
+255          .raddr_b_i((dbg_reg_rreq_i==1'b0)?regfile_addr_rb_id:dbg_reg_raddr_i),
+                                              <font color = "green">-1-</font>  
+                                              <font color = "green">==></font>  
+                                              <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+174          case(alu_op_a_mux_sel)
+             <font color = "green">-1-</font>  
+175            `OP_A_REGA_OR_FWD:alu_operand_a=operand_a_fw_id;
+           <font color = "green">    ==></font>
+176            `OP_A_CURRPC:alu_operand_a=pc_id_i;
+           <font color = "green">    ==></font>
+177            `OP_A_IMM:alu_operand_a=imm_a;
+           <font color = "green">    ==></font>
+178            default:alu_operand_a=operand_a_fw_id;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b000 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+183          case(imm_a_mux_sel)
+             <font color = "green">-1-</font>  
+184            `IMMA_Z:imm_a=imm_z_type;
+           <font color = "green">    ==></font>
+185            `IMMA_ZERO:imm_a=32'b0;
+           <font color = "green">    ==></font>
+186            default:imm_a=32'b0;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1'b0 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b1 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+191          case(operand_a_fw_mux_sel)
+             <font color = "red">-1-</font>  
+192            `SEL_MISALIGNED:operand_a_fw_id=misaligned_addr_i;
+           <font color = "green">    ==></font>
+193            `SEL_REGFILE:operand_a_fw_id=regfile_data_ra_id;
+           <font color = "green">    ==></font>
+194            default:operand_a_fw_id=regfile_data_ra_id;
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>2'b11 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b00 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+199          case(imm_b_mux_sel)
+             <font color = "red">-1-</font>  
+200            `IMMB_I:imm_b=imm_i_type;
+           <font color = "green">    ==></font>
+201            `IMMB_S:imm_b=imm_s_type;
+           <font color = "green">    ==></font>
+202            `IMMB_U:imm_b=imm_u_type;
+           <font color = "green">    ==></font>
+203            `IMMB_PCINCR:imm_b=(is_compressed_i&(~data_misaligned_i))?32'h2:32'h4;
+                                                                        <font color = "green">-2-</font>  
+                                                                        <font color = "green">==></font>  
+                                                                        <font color = "green">==></font>  
+204            `IMMB_S2:imm_b=imm_s2_type;
+           <font color = "red">    ==></font>
+205            `IMMB_BI:imm_b=imm_bi_type;
+           <font color = "red">    ==></font>
+206            `IMMB_S3:imm_b=imm_s3_type;
+           <font color = "red">    ==></font>
+207            `IMMB_VS:imm_b=imm_vs_type;
+           <font color = "red">    ==></font>
+208            `IMMB_VU:imm_b=imm_vu_type;
+           <font color = "red">    ==></font>
+209            `IMMB_UJ:imm_b=imm_uj_type;
+           <font color = "green">    ==></font>
+210            `IMMB_SB:imm_b=imm_sb_type;
+           <font color = "green">    ==></font>
+211            default:imm_b=imm_i_type;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>4'b0000 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>4'b0001 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>4'b0010 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>4'b0011 </td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>4'b0011 </td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>4'b0100 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>4'b1011 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>4'b0101 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>4'b0110 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>4'b0111 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>4'b1100 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>4'b1101 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+216          case(alu_op_b_mux_sel)
+             <font color = "red">-1-</font>  
+217            `OP_B_REGB_OR_FWD:operand_b=regfile_data_rb_id;
+           <font color = "green">    ==></font>
+218            `OP_B_IMM:operand_b=imm_b;
+           <font color = "green">    ==></font>
+219            default:operand_b=regfile_data_rb_id;
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b000 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+225          if(dbg_reg_wreq_i) 
+             <font color = "green">-1-</font>  
+226          begin
+227            regfile_wdata_mux=dbg_reg_wdata_i;
+           <font color = "green">    ==></font>
+228            regfile_waddr_mux=dbg_reg_waddr_i;
+229            regfile_we_mux=1'b1;
+230          end 
+231          else 
+232          begin
+233            regfile_we_mux=regfile_we;
+234            regfile_waddr_mux=regfile_alu_waddr_id;
+235            if(select_data_rf==`RF_LSU)
+               <font color = "green">-2-</font>  
+236              regfile_wdata_mux=regfile_wdata_lsu_i;
+           <font color = "green">      ==></font>
+237            else 
+238            begin
+239              if(csr_access)
+                 <font color = "green">-3-</font>  
+240                regfile_wdata_mux=csr_rdata_i;
+           <font color = "green">        ==></font>
+241              else
+242                regfile_wdata_mux=regfile_wdata_ex_i;
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+374          if(~rst_n) 
+             <font color = "green">-1-</font>  
+375          begin
+376            id_wb_fsm_cs<=`S_IDLE;
+           <font color = "green">    ==></font>
+377            branch_set_q<=1'b0;
+378          end 
+379          else 
+380          begin
+381            id_wb_fsm_cs<=id_wb_fsm_ns;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+399          case(id_wb_fsm_cs)
+             <font color = "green">-1-</font>  
+400            `S_IDLE:begin
+401              jump_mux_dec=1'b1;
+402              branch_mux_dec=1'b1;
+403              if(data_req_id) 
+                 <font color = "green">-2-</font>  
+404              begin
+405                regfile_we=1'b0;
+           <font color = "green">        ==></font>
+406                id_wb_fsm_ns=`S_WAIT_MULTICYCLE;
+407                load_stall=1'b1;
+408                instr_multicyle=1'b1;
+409              end 
+410              else if(branch_in_id) 
+                      <font color = "green">-3-</font>  
+411              begin
+412                id_wb_fsm_ns=branch_decision_i?`S_WAIT_MULTICYCLE:`S_IDLE;
+                                                 <font color = "green">-4-</font>  
+                                                 <font color = "green">==></font>  
+                                                 <font color = "green">==></font>  
+413                branch_stall=branch_decision_i;
+414                instr_multicyle=branch_decision_i;
+415                branch_set_n=branch_decision_i;
+416                perf_branch_o=1'b1;
+417              end 
+418             else if(jump_in_id) 
+                     <font color = "green">-5-</font>  
+419              begin
+420                regfile_we=1'b0;
+           <font color = "green">        ==></font>
+421                id_wb_fsm_ns=`S_WAIT_MULTICYCLE;
+422                jump_stall=1'b1;
+423                instr_multicyle=1'b1;
+424                jump_set=1'b1;
+425              end
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+426            end
+427            `S_WAIT_MULTICYCLE:
+428            begin
+429              if(ex_ready_i) 
+                 <font color = "green">-6-</font>  
+430              begin
+431                // a load that ended with a bus error must not write its register
+432                regfile_we=regfile_we_id&(~lsu_load_err_i);
+433                id_wb_fsm_ns=`S_IDLE;
+434                load_stall=1'b0;
+435                select_data_rf=data_req_id?`RF_LSU:`RF_EX;
+                                             <font color = "green">-7-</font>  
+                                             <font color = "green">==></font>  
+                                             <font color = "green">==></font>  
+436              end 
+437              else 
+438              begin
+439                regfile_we=1'b0;
+440                instr_multicyle=1'b1;
+441                if(data_req_id)
+                   <font color = "red">-8-</font>  
+442                  load_stall=1'b1;
+           <font color = "green">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+443              end
+444            end
+445            default:id_wb_fsm_ns=`S_IDLE;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1'b0 </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b0 </td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b0 </td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b0 </td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b0 </td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1'b1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1'b1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_0">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_rv32i_id_stage">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

@@ -1,0 +1,2424 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: rv32i_debug_unit</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_rv32i_debug_unit'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_rv32i_debug_unit')">rv32i_debug_unit</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 70.12</td>
+<td class="s8 cl rt"><a href="mod21.html#Line" > 83.33</a></td>
+<td class="s5 cl rt"><a href="mod21.html#Cond" > 55.00</a></td>
+<td class="s7 cl rt"><a href="mod21.html#Toggle" > 73.95</a></td>
+<td class="s7 cl rt"><a href="mod21.html#FSM" > 75.00</a></td>
+<td class="s6 cl rt"><a href="mod21.html#Branch" > 63.33</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_debug_unit.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_debug_unit.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod21.html#inst_tag_50"  onclick="showContent('inst_tag_50')">tb_periph.dut.u_core.debug_unit</a></td>
+<td class="s7 cl rt"> 70.12</td>
+<td class="s8 cl rt"><a href="mod21.html#Line" > 83.33</a></td>
+<td class="s5 cl rt"><a href="mod21.html#Cond" > 55.00</a></td>
+<td class="s7 cl rt"><a href="mod21.html#Toggle" > 73.95</a></td>
+<td class="s7 cl rt"><a href="mod21.html#FSM" > 75.00</a></td>
+<td class="s6 cl rt"><a href="mod21.html#Branch" > 63.33</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_rv32i_debug_unit'>
+<hr>
+<a name="inst_tag_50"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_50" >tb_periph.dut.u_core.debug_unit</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 70.12</td>
+<td class="s8 cl rt"><a href="mod21.html#Line" > 83.33</a></td>
+<td class="s5 cl rt"><a href="mod21.html#Cond" > 55.00</a></td>
+<td class="s7 cl rt"><a href="mod21.html#Toggle" > 73.95</a></td>
+<td class="s7 cl rt"><a href="mod21.html#FSM" > 75.00</a></td>
+<td class="s6 cl rt"><a href="mod21.html#Branch" > 63.33</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 70.12</td>
+<td class="s8 cl rt"> 83.33</td>
+<td class="s5 cl rt"> 55.00</td>
+<td class="s7 cl rt"> 73.95</td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="s6 cl rt"> 63.33</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 87.89</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 76.79</td>
+<td class="s8 cl rt"> 80.64</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 94.12</td>
+<td><a href="mod36.html#inst_tag_69" >u_core</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_rv32i_debug_unit'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod21.html" >rv32i_debug_unit</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>144</td><td>120</td><td>83.33</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>77</td><td>61</td><td>49</td><td>80.33</td></tr>
+<tr class="s4"><td class="lf">ALWAYS</td><td>166</td><td>18</td><td>8</td><td>44.44</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>197</td><td>7</td><td>7</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>209</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>215</td><td>29</td><td>27</td><td>93.10</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>254</td><td>7</td><td>7</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>269</td><td>19</td><td>19</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+76                        always @(*) begin
+77         1/1              rdata_sel_n   = RD_NONE;
+78         1/1              state_n       = FIRST;
+79         1/1              debug_gnt_o   = 1'b0;
+80         1/1              regfile_rreq_n= 1'b0;
+81         1/1              regfile_wreq  = 1'b0;
+82         1/1              csr_req_n     = 1'b0;
+83         1/1              csr_we_o      = 1'b0;
+84         1/1              jump_req_n    = 1'b0;
+85         1/1              dbg_resume    = 1'b0;
+86         1/1              dbg_halt      = 1'b0;
+87         1/1              settings_n    = settings_q;
+88         1/1              ssth_clear    = 1'b0;
+89                      
+90         1/1              if (debug_req_i) begin
+91         1/1                if (debug_we_i) begin
+92                              // ---- write ----
+93         1/1                  if (debug_addr_i[14]) begin
+94         1/1                    if (state_q == FIRST) begin
+95         1/1                      debug_gnt_o = 1'b0;
+96         1/1                      state_n     = SECOND;
+97         2/2                      if (debug_halted_o) csr_req_n = 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+98                                end else begin
+99         1/1                      debug_gnt_o = 1'b1;
+100        1/1                      state_n     = FIRST;
+101        1/1                      csr_we_o    = 1'b1;
+102                               end
+103                             end else begin
+104        1/1                    case (debug_addr_i[13:8])
+105                                 6'b00_0000: begin
+106        1/1                        debug_gnt_o = 1'b1;
+107        1/1                        case (debug_addr_i[6:2])
+108                                     5'b0_0000: begin // DBG_CTRL
+109        1/1                            if (debug_wdata_i[16]) begin
+110        2/2                              if (~debug_halted_o) dbg_halt = 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+111                                       end else begin
+112        2/2                              if (debug_halted_o)  dbg_resume = 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+113                                       end
+114        1/1                            settings_n[`DBG_SETS_SSTE] = debug_wdata_i[0];
+115                                     end
+116        <font color = "red">0/1     ==>                  5'b0_0001: ssth_clear = debug_wdata_i[0]; // DBG_HIT</font>
+117                                     5'b0_0010: begin // DBG_IE
+118        <font color = "red">0/1     ==>                    settings_n[`DBG_SETS_ECALL] = debug_wdata_i[11];</font>
+119        <font color = "red">0/1     ==>                    settings_n[`DBG_SETS_ELSU]  = debug_wdata_i[7] | debug_wdata_i[5];</font>
+120        <font color = "red">0/1     ==>                    settings_n[`DBG_SETS_EBRK]  = debug_wdata_i[3];</font>
+121        <font color = "red">0/1     ==>                    settings_n[`DBG_SETS_EILL]  = debug_wdata_i[2];</font>
+122                                     end
+123        <font color = "red">0/1     ==>                  default: ;</font>
+124                                   endcase
+125                                 end
+126                                 6'b10_0000: begin
+127        <font color = "red">0/1     ==>                debug_gnt_o = 1'b1;</font>
+128        <font color = "red">0/1     ==>                if (debug_halted_o)</font>
+129        <font color = "red">0/2     ==>                  if (debug_addr_i[6:2]==5'b0_0000) jump_req_n = 1'b1; // DNPC</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+130                                 end
+131                                 6'b00_0100: begin // GPR write
+132        1/1                        debug_gnt_o = 1'b1;
+133        2/2                        if (debug_halted_o) regfile_wreq = 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+134                                 end
+135        <font color = "red">0/1     ==>              default: debug_gnt_o = 1'b1;</font>
+136                               endcase
+137                             end
+138                           end else begin
+139                             // ---- read ----
+140        1/1                  if (debug_addr_i[14]) begin
+141        1/1                    debug_gnt_o = 1'b1;
+142        1/1                    if (debug_halted_o) begin
+143        1/1                      csr_req_n   = 1'b1;
+144        1/1                      rdata_sel_n = RD_CSR;
+145                               end
+                   <font color = "red">==>  MISSING_ELSE</font>
+146                             end else begin
+147        1/1                    case (debug_addr_i[13:8])
+148        2/2                      6'b00_0000: begin debug_gnt_o=1'b1; rdata_sel_n=RD_DBGA; end
+149        2/2                      6'b10_0000: begin debug_gnt_o=1'b1; rdata_sel_n=RD_DBGS; end
+150                                 6'b00_0100: begin // GPR read
+151        1/1                        debug_gnt_o = 1'b1;
+152        1/1                        if (debug_halted_o) begin
+153        1/1                          regfile_rreq_n = 1'b1;
+154        1/1                          rdata_sel_n    = RD_GPR;
+155                                   end
+                   <font color = "red">==>  MISSING_ELSE</font>
+156                                 end
+157        <font color = "red">0/1     ==>              default: debug_gnt_o = 1'b1;</font>
+158                               endcase
+159                             end
+160                           end
+161                         end
+                        MISSING_ELSE
+162                       end
+163                     
+164                       // ---- debug register read ----
+165                       always @(*) begin
+166        1/1              dbg_rdata = 32'b0;
+167        1/1              case (rdata_sel_q)
+168                           RD_DBGA: begin
+169        1/1                  case (addr_q[6:2])
+170        1/1                    5'h00: dbg_rdata = {15'b0, debug_halted_o, 15'b0, settings_q[`DBG_SETS_SSTE]};
+171        <font color = "red">0/1     ==>            5'h01: dbg_rdata = {15'b0, sleeping_i, 15'b0, dbg_ssth_q};</font>
+172                               5'h02: begin
+173        <font color = "red">0/1     ==>              dbg_rdata = 32'b0;</font>
+174        <font color = "red">0/1     ==>              dbg_rdata[11] = settings_q[`DBG_SETS_ECALL];</font>
+175        <font color = "red">0/1     ==>              dbg_rdata[7]  = settings_q[`DBG_SETS_ELSU];</font>
+176        <font color = "red">0/1     ==>              dbg_rdata[5]  = settings_q[`DBG_SETS_ELSU];</font>
+177        <font color = "red">0/1     ==>              dbg_rdata[3]  = settings_q[`DBG_SETS_EBRK];</font>
+178        <font color = "red">0/1     ==>              dbg_rdata[2]  = settings_q[`DBG_SETS_EILL];</font>
+179                               end
+180        <font color = "red">0/1     ==>            5'h03: dbg_rdata = {dbg_cause_q[5], 26'b0, dbg_cause_q[4:0]};</font>
+181        <font color = "red">0/1     ==>            default: dbg_rdata = 32'b0;</font>
+182                             endcase
+183                           end
+184                           RD_DBGS: begin
+185        1/1                  case (addr_q[2])
+186        1/1                    1'b0: dbg_rdata = npc_int;
+187        1/1                    1'b1: dbg_rdata = ppc_int;
+188        <font color = "red">0/1     ==>              default: ;</font>
+189                             endcase
+190                           end
+191        1/1                default: dbg_rdata = 32'b0;
+192                         endcase
+193                       end
+194                     
+195                       // ---- read data mux ----
+196                       always @(*) begin
+197        1/1              debug_rdata_o = 32'b0;
+198        1/1              case (rdata_sel_q)
+199        1/1                RD_CSR:  debug_rdata_o = csr_rdata_i;
+200        1/1                RD_GPR:  debug_rdata_o = regfile_rdata_i;
+201        1/1                RD_DBGA: debug_rdata_o = dbg_rdata;
+202        1/1                RD_DBGS: debug_rdata_o = dbg_rdata;
+203        1/1                default: debug_rdata_o = 32'b0;
+204                         endcase
+205                       end
+206                     
+207                       // ---- rvalid ----
+208                       always @(posedge clk or negedge rst_n) begin
+209        2/2              if (~rst_n) debug_rvalid_o &lt;= 1'b0;
+210        1/1              else        debug_rvalid_o &lt;= debug_gnt_o;
+211                       end
+212                     
+213                       // ---- stall control FSM ----
+214                       always @(*) begin
+215        1/1              stall_ns       = stall_cs;
+216        1/1              dbg_req_o      = 1'b0;
+217        1/1              stall_o        = 1'b0;
+218        1/1              debug_halted_o = 1'b0;
+219        1/1              dbg_cause_n    = dbg_cause_q;
+220        1/1              dbg_ssth_n     = dbg_ssth_q;
+221        1/1              case (stall_cs)
+222                           RUNNING: begin
+223        1/1                  dbg_ssth_n = 1'b0;
+224        1/1                  if (dbg_halt | debug_halt_i | trap_i) begin
+225        1/1                    dbg_req_o = 1'b1;
+226        1/1                    stall_ns  = HALT_REQ;
+227        1/1                    if (trap_i) begin
+228        2/2                      if (settings_q[`DBG_SETS_SSTE]) dbg_ssth_n = 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+229        1/1                      dbg_cause_n = exc_cause_i;
+230                               end else begin
+231        1/1                      dbg_cause_n = `DBG_CAUSE_HALT;
+232                               end
+233                             end
+                        MISSING_ELSE
+234                           end
+235                           HALT_REQ: begin
+236        1/1                  dbg_req_o = 1'b1;
+237        2/2                  if (dbg_ack_i) stall_ns = HALT;
+                        MISSING_ELSE
+238        <font color = "red">1/2     ==>          if (dbg_resume | debug_resume_i) stall_ns = RUNNING;</font>
+                        MISSING_ELSE
+239                           end
+240                           HALT: begin
+241        1/1                  stall_o        = 1'b1;
+242        1/1                  debug_halted_o = 1'b1;
+243        1/1                  if (dbg_resume | debug_resume_i) begin
+244        1/1                    stall_ns = RUNNING;
+245        1/1                    stall_o  = 1'b0;
+246                             end
+                        MISSING_ELSE
+247                           end
+248        1/1                default: stall_ns = RUNNING;
+249                         endcase
+250        <font color = "red">1/2     ==>      if (ssth_clear) dbg_ssth_n = 1'b0;</font>
+                        MISSING_ELSE
+251                       end
+252                     
+253                       always @(posedge clk or negedge rst_n) begin
+254        1/1              if (~rst_n) begin
+255        1/1                stall_cs    &lt;= RUNNING;
+256        1/1                dbg_cause_q &lt;= `DBG_CAUSE_HALT;
+257        1/1                dbg_ssth_q  &lt;= 1'b0;
+258                         end else begin
+259        1/1                stall_cs    &lt;= stall_ns;
+260        1/1                dbg_cause_q &lt;= dbg_cause_n;
+261        1/1                dbg_ssth_q  &lt;= dbg_ssth_n;
+262                         end
+263                       end
+264                     
+265                       assign ppc_int = pc_id_i;
+266                       assign npc_int = pc_if_i;
+267                     
+268                       always @(posedge clk or negedge rst_n) begin
+269        1/1              if (~rst_n) begin
+270        4/4                addr_q&lt;=15'b0; wdata_q&lt;=32'b0; state_q&lt;=FIRST; rdata_sel_q&lt;=RD_NONE;
+271        4/4                regfile_rreq_q&lt;=1'b0; csr_req_q&lt;=1'b0; jump_req_q&lt;=1'b0; settings_q&lt;={`DBG_SETS_W{1'b0}};
+272                         end else begin
+273        1/1                settings_q &lt;= settings_n;
+274        1/1                if (debug_req_i) begin
+275        1/1                  addr_q  &lt;= debug_addr_i;
+276        1/1                  wdata_q &lt;= debug_wdata_i;
+277        1/1                  state_q &lt;= state_n;
+278                           end
+                        MISSING_ELSE
+279        1/1                if (debug_req_i | debug_rvalid_o) begin
+280        1/1                  regfile_rreq_q &lt;= regfile_rreq_n;
+281        1/1                  csr_req_q      &lt;= csr_req_n;
+282        1/1                  jump_req_q     &lt;= jump_req_n;
+283        1/1                  rdata_sel_q    &lt;= rdata_sel_n;
+284                           end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod21.html" >rv32i_debug_unit</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s5"><td class="lf">Conditions</td><td>20</td><td>11</td><td>55.00</td></tr>
+<tr class="s5"><td class="lf">Logical</td><td>20</td><td>11</td><td>55.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       94
+ EXPRESSION (state_q == FIRST)
+            ---------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       119
+ EXPRESSION (debug_wdata_i[7] | debug_wdata_i[5])
+             --------1-------   --------2-------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       129
+ EXPRESSION (debug_addr_i[6:2] == 5'b0)
+            -------------1-------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       224
+ EXPRESSION (dbg_halt | debug_halt_i | trap_i)
+             ----1---   ------2-----   ---3--
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       238
+ EXPRESSION (dbg_resume | debug_resume_i)
+             -----1----   -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       243
+ EXPRESSION (dbg_resume | debug_resume_i)
+             -----1----   -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       279
+ EXPRESSION (debug_req_i | debug_rvalid_o)
+             -----1-----   -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod21.html" >rv32i_debug_unit</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Totals</td>
+<td class="rt">61</td>
+<td class="rt">38</td>
+<td class="rt">62.30 </td>
+</tr><tr class="s7">
+<td>Total Bits</td>
+<td class="rt">1094</td>
+<td class="rt">809</td>
+<td class="rt">73.95 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">547</td>
+<td class="rt">402</td>
+<td class="rt">73.49 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">547</td>
+<td class="rt">407</td>
+<td class="rt">74.41 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s6">
+<td>Ports</td>
+<td class="rt">34</td>
+<td class="rt">22</td>
+<td class="rt">64.71 </td>
+</tr><tr class="s8">
+<td>Port Bits</td>
+<td class="rt">712</td>
+<td class="rt">581</td>
+<td class="rt">81.60 </td>
+</tr><tr class="s8">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">356</td>
+<td class="rt">292</td>
+<td class="rt">82.02 </td>
+</tr><tr class="s8">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">356</td>
+<td class="rt">289</td>
+<td class="rt">81.18 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Signals</td>
+<td class="rt">27</td>
+<td class="rt">16</td>
+<td class="rt">59.26 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">382</td>
+<td class="rt">228</td>
+<td class="rt">59.69 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">191</td>
+<td class="rt">110</td>
+<td class="rt">57.59 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">191</td>
+<td class="rt">118</td>
+<td class="rt">61.78 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_req_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_gnt_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>debug_rvalid_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>debug_addr_i[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_addr_i[6:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_addr_i[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_addr_i[8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_addr_i[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_addr_i[14:10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_we_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_wdata_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_rdata_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>debug_halted_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>debug_halt_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>debug_resume_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>settings_o[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>settings_o[5:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>trap_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exc_cause_i[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exc_cause_i[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>stall_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dbg_req_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>dbg_ack_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>regfile_rreq_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>regfile_raddr_o[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>regfile_rdata_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>regfile_wreq_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>regfile_waddr_o[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>regfile_wdata_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_req_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_addr_o[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_addr_o[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_addr_o[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_addr_o[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_addr_o[11:8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_we_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_wdata_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_rdata_i[13:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rdata_i[30:14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rdata_i[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_if_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc_id_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>sleeping_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>jump_req_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>jump_addr_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>rdata_sel_q[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rdata_sel_n[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>state_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>state_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>settings_q[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>settings_q[5:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>settings_n[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>settings_n[5:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[6:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_q[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_q[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[14:10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_q[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_rreq_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_rreq_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>jump_req_q</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>jump_req_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>csr_req_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_req_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regfile_wreq</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>stall_cs[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>stall_ns[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_rdata[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_rdata[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_rdata[7:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_rdata[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_rdata[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_rdata[15:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_rdata[16]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_rdata[30:17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_rdata[31]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_resume</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_halt</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_cause_q[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_cause_q[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_cause_n[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_cause_n[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dbg_ssth_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dbg_ssth_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ssth_clear</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ppc_int[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ppc_int[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ppc_int[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ppc_int[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ppc_int[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ppc_int[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ppc_int[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ppc_int[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ppc_int[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>ppc_int[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>npc_int[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>npc_int[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>npc_int[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>npc_int[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>npc_int[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>npc_int[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>npc_int[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>npc_int[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>npc_int[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>npc_int[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="FSM"></a>
+FSM Coverage for Module : <a href="mod21.html" >rv32i_debug_unit</a><br clear=all>
+<table align=left class="noborder">
+<caption><b>Summary for FSM :: stall_cs</b></caption>
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th><th nowrap width=200></th></tr><tr class="wht">
+<td>States</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+<td>(Not included in score)</td>
+</tr><tr class="s7">
+<td>Transitions</td>
+<td class="rt">4</td>
+<td class="rt">3</td>
+<td class="rt">75.00 </td>
+<td></td>
+</tr><tr class="wht">
+<td>Sequences</td>
+<td class="rt">0</td>
+<td class="rt">0</td>
+<td></td>
+<td></td>
+</tr></table><br clear=all>
+<b>State, Transition and Sequence Details for FSM :: stall_cs</b><hr>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">states</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>HALT</td>
+<td class="rt">237</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>HALT_REQ</td>
+<td class="rt">226</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>RUNNING</td>
+<td class="rt">255</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">transitions</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>HALT->RUNNING</td>
+<td class="rt">255</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>HALT_REQ->HALT</td>
+<td class="rt">237</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>HALT_REQ->RUNNING</td>
+<td class="rt">255</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>RUNNING->HALT_REQ</td>
+<td class="rt">226</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod21.html" >rv32i_debug_unit</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Branches</td>
+<td></td>
+<td class="rt">60</td>
+<td class="rt">38</td>
+<td class="rt">63.33 </td>
+</tr><tr class="s4">
+<td>IF</td>
+<td class="rt">90</td>
+<td class="rt">24</td>
+<td class="rt">10</td>
+<td class="rt">41.67 </td>
+</tr><tr class="s4">
+<td>CASE</td>
+<td class="rt">167</td>
+<td class="rt">9</td>
+<td class="rt">4</td>
+<td class="rt">44.44 </td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">198</td>
+<td class="rt">5</td>
+<td class="rt">5</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">209</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s8">
+<td>CASE</td>
+<td class="rt">221</td>
+<td class="rt">11</td>
+<td class="rt">9</td>
+<td class="rt">81.82 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">250</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">254</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">269</td>
+<td class="rt">5</td>
+<td class="rt">5</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+90             if (debug_req_i) begin
+               <font color = "green">-1-</font>  
+91               if (debug_we_i) begin
+                 <font color = "green">-2-</font>  
+92                 // ---- write ----
+93                 if (debug_addr_i[14]) begin
+                   <font color = "green">-3-</font>  
+94                   if (state_q == FIRST) begin
+                     <font color = "green">-4-</font>  
+95                     debug_gnt_o = 1'b0;
+96                     state_n     = SECOND;
+97                     if (debug_halted_o) csr_req_n = 1'b1;
+                       <font color = "red">-5-</font>  
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "red">            ==></font>
+98                   end else begin
+99                     debug_gnt_o = 1'b1;
+           <font color = "green">            ==></font>
+100                    state_n     = FIRST;
+101                    csr_we_o    = 1'b1;
+102                  end
+103                end else begin
+104                  case (debug_addr_i[13:8])
+                     <font color = "red">-6-</font>  
+105                    6'b00_0000: begin
+106                      debug_gnt_o = 1'b1;
+107                      case (debug_addr_i[6:2])
+                         <font color = "red">-7-</font>  
+108                        5'b0_0000: begin // DBG_CTRL
+109                          if (debug_wdata_i[16]) begin
+                             <font color = "green">-8-</font>  
+110                            if (~debug_halted_o) dbg_halt = 1'b1;
+                               <font color = "red">-9-</font>  
+           <font color = "green">                    ==></font>
+                               MISSING_ELSE
+           <font color = "red">                    ==></font>
+111                          end else begin
+112                            if (debug_halted_o)  dbg_resume = 1'b1;
+                               <font color = "red">-10-</font>  
+           <font color = "green">                    ==></font>
+                               MISSING_ELSE
+           <font color = "red">                    ==></font>
+113                          end
+114                          settings_n[`DBG_SETS_SSTE] = debug_wdata_i[0];
+115                        end
+116                        5'b0_0001: ssth_clear = debug_wdata_i[0]; // DBG_HIT
+           <font color = "red">                ==></font>
+117                        5'b0_0010: begin // DBG_IE
+118                          settings_n[`DBG_SETS_ECALL] = debug_wdata_i[11];
+           <font color = "red">                  ==></font>
+119                          settings_n[`DBG_SETS_ELSU]  = debug_wdata_i[7] | debug_wdata_i[5];
+120                          settings_n[`DBG_SETS_EBRK]  = debug_wdata_i[3];
+121                          settings_n[`DBG_SETS_EILL]  = debug_wdata_i[2];
+122                        end
+123                        default: ;
+           <font color = "red">                ==></font>
+124                      endcase
+125                    end
+126                    6'b10_0000: begin
+127                      debug_gnt_o = 1'b1;
+128                      if (debug_halted_o)
+                         <font color = "red">-11-</font>  
+129                        if (debug_addr_i[6:2]==5'b0_0000) jump_req_n = 1'b1; // DNPC
+                           <font color = "red">-12-</font>  
+           <font color = "red">                ==></font>
+                           MISSING_ELSE
+           <font color = "red">                ==></font>
+                           MISSING_ELSE
+           <font color = "red">                ==></font>
+130                    end
+131                    6'b00_0100: begin // GPR write
+132                      debug_gnt_o = 1'b1;
+133                      if (debug_halted_o) regfile_wreq = 1'b1;
+                         <font color = "red">-13-</font>  
+           <font color = "green">              ==></font>
+                         MISSING_ELSE
+           <font color = "red">              ==></font>
+134                    end
+135                    default: debug_gnt_o = 1'b1;
+           <font color = "red">            ==></font>
+136                  endcase
+137                end
+138              end else begin
+139                // ---- read ----
+140                if (debug_addr_i[14]) begin
+                   <font color = "green">-14-</font>  
+141                  debug_gnt_o = 1'b1;
+142                  if (debug_halted_o) begin
+                     <font color = "red">-15-</font>  
+143                    csr_req_n   = 1'b1;
+           <font color = "green">            ==></font>
+144                    rdata_sel_n = RD_CSR;
+145                  end
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+146                end else begin
+147                  case (debug_addr_i[13:8])
+                     <font color = "red">-16-</font>  
+148                    6'b00_0000: begin debug_gnt_o=1'b1; rdata_sel_n=RD_DBGA; end
+           <font color = "green">            ==></font>
+149                    6'b10_0000: begin debug_gnt_o=1'b1; rdata_sel_n=RD_DBGS; end
+           <font color = "green">            ==></font>
+150                    6'b00_0100: begin // GPR read
+151                      debug_gnt_o = 1'b1;
+152                      if (debug_halted_o) begin
+                         <font color = "red">-17-</font>  
+153                        regfile_rreq_n = 1'b1;
+           <font color = "green">                ==></font>
+154                        rdata_sel_n    = RD_GPR;
+155                      end
+                         MISSING_ELSE
+           <font color = "red">              ==></font>
+156                    end
+157                    default: debug_gnt_o = 1'b1;
+           <font color = "red">            ==></font>
+158                  endcase
+159                end
+160              end
+161            end
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>-11-</th><th nowrap width=80>-12-</th><th nowrap width=80>-13-</th><th nowrap width=80>-14-</th><th nowrap width=80>-15-</th><th nowrap width=80>-16-</th><th nowrap width=80>-17-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>5'b00000 </td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>5'b00000 </td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>5'b00000 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>5'b00000 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>5'b00001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>5'b00010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b100000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b100000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b100000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000000 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b100000 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000100 </td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>6'b000100 </td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+167            case (rdata_sel_q)
+               <font color = "green">-1-</font>  
+168              RD_DBGA: begin
+169                case (addr_q[6:2])
+                   <font color = "red">-2-</font>  
+170                  5'h00: dbg_rdata = {15'b0, debug_halted_o, 15'b0, settings_q[`DBG_SETS_SSTE]};
+           <font color = "green">          ==></font>
+171                  5'h01: dbg_rdata = {15'b0, sleeping_i, 15'b0, dbg_ssth_q};
+           <font color = "red">          ==></font>
+172                  5'h02: begin
+173                    dbg_rdata = 32'b0;
+           <font color = "red">            ==></font>
+174                    dbg_rdata[11] = settings_q[`DBG_SETS_ECALL];
+175                    dbg_rdata[7]  = settings_q[`DBG_SETS_ELSU];
+176                    dbg_rdata[5]  = settings_q[`DBG_SETS_ELSU];
+177                    dbg_rdata[3]  = settings_q[`DBG_SETS_EBRK];
+178                    dbg_rdata[2]  = settings_q[`DBG_SETS_EILL];
+179                  end
+180                  5'h03: dbg_rdata = {dbg_cause_q[5], 26'b0, dbg_cause_q[4:0]};
+           <font color = "red">          ==></font>
+181                  default: dbg_rdata = 32'b0;
+           <font color = "red">          ==></font>
+182                endcase
+183              end
+184              RD_DBGS: begin
+185                case (addr_q[2])
+                   <font color = "red">-3-</font>  
+186                  1'b0: dbg_rdata = npc_int;
+           <font color = "green">          ==></font>
+187                  1'b1: dbg_rdata = ppc_int;
+           <font color = "green">          ==></font>
+188                    default: ;
+           <font color = "red">            ==></font>
+189                endcase
+190              end
+191              default: dbg_rdata = 32'b0;
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>RD_DBGA </td>
+<td align=center>5'h00 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>RD_DBGA </td>
+<td align=center>5'h01 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>RD_DBGA </td>
+<td align=center>5'h02 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>RD_DBGA </td>
+<td align=center>5'h03 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>RD_DBGA </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RD_DBGS </td>
+<td align=center nowrap>-</td>
+<td align=center>1'b0 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RD_DBGS </td>
+<td align=center nowrap>-</td>
+<td align=center>1'b1 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>RD_DBGS </td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+198            case (rdata_sel_q)
+               <font color = "green">-1-</font>  
+199              RD_CSR:  debug_rdata_o = csr_rdata_i;
+           <font color = "green">      ==></font>
+200              RD_GPR:  debug_rdata_o = regfile_rdata_i;
+           <font color = "green">      ==></font>
+201              RD_DBGA: debug_rdata_o = dbg_rdata;
+           <font color = "green">      ==></font>
+202              RD_DBGS: debug_rdata_o = dbg_rdata;
+           <font color = "green">      ==></font>
+203              default: debug_rdata_o = 32'b0;
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>RD_CSR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RD_GPR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RD_DBGA </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RD_DBGS </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+209            if (~rst_n) debug_rvalid_o <= 1'b0;
+               <font color = "green">-1-</font>  
+           <font color = "green">    ==></font>
+210            else        debug_rvalid_o <= debug_gnt_o;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+221            case (stall_cs)
+               <font color = "green">-1-</font>  
+222              RUNNING: begin
+223                dbg_ssth_n = 1'b0;
+224                if (dbg_halt | debug_halt_i | trap_i) begin
+                   <font color = "green">-2-</font>  
+225                  dbg_req_o = 1'b1;
+226                  stall_ns  = HALT_REQ;
+227                  if (trap_i) begin
+                     <font color = "green">-3-</font>  
+228                    if (settings_q[`DBG_SETS_SSTE]) dbg_ssth_n = 1'b1;
+                       <font color = "red">-4-</font>  
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "red">            ==></font>
+229                    dbg_cause_n = exc_cause_i;
+230                  end else begin
+231                    dbg_cause_n = `DBG_CAUSE_HALT;
+           <font color = "green">            ==></font>
+232                  end
+233                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+234              end
+235              HALT_REQ: begin
+236                dbg_req_o = 1'b1;
+237                if (dbg_ack_i) stall_ns = HALT;
+                   <font color = "green">-5-</font>  
+           <font color = "green">        ==></font>
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+238                if (dbg_resume | debug_resume_i) stall_ns = RUNNING;
+                   <font color = "red">-6-</font>  
+           <font color = "red">        ==></font>
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+239              end
+240              HALT: begin
+241                stall_o        = 1'b1;
+242                debug_halted_o = 1'b1;
+243                if (dbg_resume | debug_resume_i) begin
+                   <font color = "green">-7-</font>  
+244                  stall_ns = RUNNING;
+           <font color = "green">          ==></font>
+245                  stall_o  = 1'b0;
+246                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+247              end
+248              default: stall_ns = RUNNING;
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>RUNNING </td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>RUNNING </td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RUNNING </td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>RUNNING </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>HALT_REQ </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>HALT_REQ </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>HALT_REQ </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>HALT_REQ </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>HALT </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>HALT </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+250            if (ssth_clear) dbg_ssth_n = 1'b0;
+               <font color = "red">-1-</font>  
+           <font color = "red">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+254            if (~rst_n) begin
+               <font color = "green">-1-</font>  
+255              stall_cs    <= RUNNING;
+           <font color = "green">      ==></font>
+256              dbg_cause_q <= `DBG_CAUSE_HALT;
+257              dbg_ssth_q  <= 1'b0;
+258            end else begin
+259              stall_cs    <= stall_ns;
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+269            if (~rst_n) begin
+               <font color = "green">-1-</font>  
+270              addr_q<=15'b0; wdata_q<=32'b0; state_q<=FIRST; rdata_sel_q<=RD_NONE;
+           <font color = "green">      ==></font>
+271              regfile_rreq_q<=1'b0; csr_req_q<=1'b0; jump_req_q<=1'b0; settings_q<={`DBG_SETS_W{1'b0}};
+272            end else begin
+273              settings_q <= settings_n;
+274              if (debug_req_i) begin
+                 <font color = "green">-2-</font>  
+275                addr_q  <= debug_addr_i;
+           <font color = "green">        ==></font>
+276                wdata_q <= debug_wdata_i;
+277                state_q <= state_n;
+278              end
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+279              if (debug_req_i | debug_rvalid_o) begin
+                 <font color = "green">-3-</font>  
+280                regfile_rreq_q <= regfile_rreq_n;
+           <font color = "green">        ==></font>
+281                csr_req_q      <= csr_req_n;
+282                jump_req_q     <= jump_req_n;
+283                rdata_sel_q    <= rdata_sel_n;
+284              end
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_50">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_rv32i_debug_unit">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+Dashboard
+
+Date: Wed Dec 30 10:50:13 2026
+
+User: cdsllab
+
+Version: W-2024.09-SP2-8
+Command line: urg -full64 -dir vcs_work/cov_periph.vdb vcs_work/cov_bus.vdb vcs_work/cov_boot.vdb vcs_work/cov_arch.vdb vcs_work/cov_random.vdb vcs_work/cov_sdc.vdb vcs_work/cov_hello.vdb -map neumann_soc -hier vcs_work/waive_hier.cfg -format both -report vcs_work/urgReport_waived -metric line+cond+fsm+tgl+branch
+Number of tests: 185
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 73.69  88.80  64.75  77.45  54.78  82.66 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME      
+ 73.69  88.80  64.75  77.45  54.78  82.66 tb_periph 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 74.31  89.31  62.36  79.11  58.65  82.13 
+

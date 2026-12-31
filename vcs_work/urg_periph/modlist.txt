@@ -1,0 +1,107 @@
+Design Module List
+
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 60.70  74.68  58.93  68.23  32.33  69.33 
+
+
+Total modules in report: 49
+-------------------------------------------------------------------------------
+SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                         
+  6.55              18.95     0.00     9.97     0.00     3.85   uart_debug_unit                                                              
+ 12.01              38.46     0.00     3.41     0.00    18.18   uart_tx                                                                      
+ 15.20              43.24     0.00     4.17     0.00    28.57   uart_rx                                                                      
+ 17.45              36.11    10.00    19.47     0.00    21.67   rv32i_debug_unit                                                             
+ 48.69              67.78    43.06    66.09    21.21    45.31   rv32i_controller                                                             
+ 52.95              82.05    31.68    42.75   --        55.32   plic_apb                                                                     
+ 53.27             --        80.00    26.55   --       --       adrdec                                                                       
+ 62.58              50.00   --        97.73   --        40.00   rom1p1r                                                                      
+ 63.55             --       --        63.55   --       --       neumann_soc                                                                  
+ 64.92              73.17    77.78    41.40   --        67.31   rv32i_cs_registers                                                           
+ 67.38              75.66    67.80    91.21    33.33    68.89   rv32i_load_store_unit                                                        
+ 68.75             100.00    50.00    50.00   --        75.00   rst_sync                                                                     
+ 69.03              63.89    51.28    99.75   --        61.19   rv32i_alu                                                                    
+ 69.58              80.00    70.37    54.64   --        73.33   ebu3                                                                         
+ 69.64             100.00    55.36    58.52   --        64.71   rv32i_core                                                                   
+ 71.09             --       --        71.09   --       --       adrdecs                                                                      
+ 71.19              77.59    94.12    61.16    50.00    73.08   rv32i_prefetch_buffer                                                        
+ 72.03              62.50    66.67    98.94   --        60.00   ram1p1rwbe                                                                   
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                       
+   63.06              62.50    66.67   --       --        60.00   ram1p1rwbe                                                                 
+   98.92             --       --        98.92   --       --       ram1p1rwbe ( parameter USE_SRAM=0,DEPTH=2048,WIDTH=32,PRELOAD_ENABLED=0 )  
+   98.95             --       --        98.95   --       --       ram1p1rwbe ( parameter USE_SRAM=0,DEPTH=4096,WIDTH=32,PRELOAD_ENABLED=0 )  
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                         
+ 72.77             --        63.46    82.08   --       --       uncore                                                                       
+ 78.54              77.78    76.67    88.89   --        70.83   rv32i_decoder                                                                
+ 80.73              87.50    85.29    75.14   --        75.00   rv32i_id_stage                                                               
+ 80.88              92.00    92.31    55.22   --        84.00   rv32i_if_stage                                                               
+ 80.95             100.00   --        61.90   --       --       synchronizer                                                                 
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                       
+  100.00             100.00   --       --       --       --       synchronizer                                                               
+  100.00             --       --       100.00   --       --       synchronizer ( parameter WIDTH=32 )                                        
+   23.81             --       --        23.81   --       --       synchronizer ( parameter WIDTH=5 )                                         
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                         
+ 82.09              83.61    68.57   100.00   --        76.19   rv32i_compressed_decoder                                                     
+ 82.10              90.72    88.84    89.60    60.00    81.36   spi_controller                                                               
+ 83.11             --       --        83.11   --       --       rom_ahb                                                                      
+ 83.37              93.77    85.45    76.07    72.73    88.82   uartPC16550D                                                                 
+ 83.73             100.00   --        51.19   --       100.00   flopenl                                                                      
+ 84.68              91.67   100.00    60.83   --        86.21   gpio_apb                                                                     
+ 85.42             100.00   --        56.25   --       100.00   flopr                                                                        
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                       
+  100.00             100.00   --       --       --       100.00   flopr                                                                      
+   87.50             --       --        87.50   --       --       flopr ( parameter WIDTH=1 )                                                
+   25.00             --       --        25.00   --       --       flopr ( parameter WIDTH=14 )                                               
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                         
+ 86.49             --        89.47    83.51   --       --       ram_ahb                                                                      
+ 86.95             100.00    81.25    66.55   --       100.00   obi2ahb_i                                                                    
+ 89.67             100.00    81.82    76.85   --       100.00   ahbapbbridge                                                                 
+ 90.83             100.00    83.33    80.00   --       100.00   cluster_clock_gating                                                         
+ 91.26             --       100.00    73.79   --       100.00   mux2                                                                         
+ 91.67              92.86   100.00    78.00   100.00    87.50   rv32i_int_controller                                                         
+ 91.78             100.00    96.47    90.44    75.00    97.01   spi_apb                                                                      
+ 92.54             100.00   100.00    76.39   --        93.75   rv32i_fetch_fifo                                                             
+ 92.63              93.55   100.00    76.96   --       100.00   rv32i_register_file                                                          
+ 92.72             100.00    75.00    95.90   --       100.00   obi2ahb_d                                                                    
+ 94.36             100.00   --        83.08   --       100.00   flopenr                                                                      
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                       
+  100.00             100.00   --       --       --       100.00   flopenr                                                                    
+   90.00             --       --        90.00   --       --       flopenr ( parameter WIDTH=1 )                                              
+   73.94             --       --        73.94   --       --       flopenr ( parameter WIDTH=34 )                                             
+   85.29             --       --        85.29   --       --       flopenr ( parameter WIDTH=7 )                                              
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                         
+ 96.20             100.00    85.71    99.07   --       100.00   spi_fifo                                                                     
+ 96.30             --       100.00    88.89   --       100.00   irq_enc                                                                      
+ 96.71             --       100.00    93.42   --       --       uart_apb                                                                     
+ 96.75             100.00   --        90.26   --       100.00   flopen                                                                       
+                   
+  ---------------- 
+  SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                       
+  100.00             100.00   --       --       --       100.00   flopen                                                                     
+   95.83             --       --        95.83   --       --       flopen ( parameter WIDTH=11 )                                              
+   96.15             --       --        96.15   --       --       flopen ( parameter WIDTH=12 )                                              
+   78.79             --       --        78.79   --       --       flopen ( parameter WIDTH=32 )                                              
+                   
+----------------   
+SCORE              LINE     COND     TOGGLE   FSM      BRANCH   NAME                                                                         
+ 98.55             100.00    95.65    98.53   --       100.00   clint_apb                                                                    
+100.00             100.00   --       100.00   --       100.00   rv32i_ex_block                                                               
+100.00             100.00   --       100.00   --       --       flop                                                                         
+--                 --       --       --       --       --       tb_periph                                                                    
+

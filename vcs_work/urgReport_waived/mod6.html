@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: rv32i_fetch_fifo</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_rv32i_fetch_fifo'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_rv32i_fetch_fifo')">rv32i_fetch_fifo</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s9 cl rt"> 93.50</td>
+<td class="s10 cl rt"><a href="mod6.html#Line" >100.00</a></td>
+<td class="s10 cl rt"><a href="mod6.html#Cond" >100.00</a></td>
+<td class="s8 cl rt"><a href="mod6.html#Toggle" > 80.26</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod6.html#Branch" > 93.75</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_fetch_fifo.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_fetch_fifo.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod6.html#inst_tag_6"  onclick="showContent('inst_tag_6')">tb_periph.dut.u_core.rv32i_if_stage_inst.prefetch_i.fifo_i</a></td>
+<td class="s9 cl rt"> 93.50</td>
+<td class="s10 cl rt"><a href="mod6.html#Line" >100.00</a></td>
+<td class="s10 cl rt"><a href="mod6.html#Cond" >100.00</a></td>
+<td class="s8 cl rt"><a href="mod6.html#Toggle" > 80.26</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod6.html#Branch" > 93.75</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_rv32i_fetch_fifo'>
+<hr>
+<a name="inst_tag_6"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_6" >tb_periph.dut.u_core.rv32i_if_stage_inst.prefetch_i.fifo_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s9 cl rt"> 93.50</td>
+<td class="s10 cl rt"><a href="mod6.html#Line" >100.00</a></td>
+<td class="s10 cl rt"><a href="mod6.html#Cond" >100.00</a></td>
+<td class="s8 cl rt"><a href="mod6.html#Toggle" > 80.26</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod6.html#Branch" > 93.75</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s9 cl rt"> 93.50</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s8 cl rt"> 80.26</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 93.75</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 85.53</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s9 cl rt"> 94.12</td>
+<td class="s6 cl rt"> 67.36</td>
+<td class="s7 cl rt"> 70.00</td>
+<td class="s9 cl rt"> 96.15</td>
+<td><a href="mod34.html#inst_tag_67" >prefetch_i</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_rv32i_fetch_fifo'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod6.html" >rv32i_fetch_fifo</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">TOTAL</td><td></td><td>70</td><td>70</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>44</td><td>7</td><td>7</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>62</td><td>22</td><td>22</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>96</td><td>29</td><td>29</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>142</td><td>12</td><td>12</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+43                          begin
+44         1/1                  if (out_addr_o[1]) 
+45                              begin
+46         1/1                      out_rdata_o = rdata_unaligned;
+47         1/1                      if (unaligned_is_compressed)
+48         1/1                          out_valid_o = valid;
+49                                  else
+50         1/1                          out_valid_o = valid_unaligned;
+51                              end 
+52                              else 
+53                              begin
+54         1/1                      out_rdata_o = rdata;
+55         1/1                      out_valid_o = valid;
+56                              end
+57                          end
+58                          assign out_addr_o = valid_Q[0] ? addr_Q[0] : in_addr_i;
+59                          assign in_ready_o = ~valid_Q[DEPTH-2];
+60                          always @(*) 
+61                          begin 
+62         1/1                  addr_int[0]  = addr_Q[0];
+63         1/1                  addr_int[1]  = addr_Q[1];
+64         1/1                  addr_int[2]  = addr_Q[2];
+65         1/1                  rdata_int[0] = rdata_Q[0];
+66         1/1                  rdata_int[1] = rdata_Q[1];
+67         1/1                  rdata_int[2] = rdata_Q[2];
+68         1/1                  valid_int[0] = valid_Q[0];
+69         1/1                  valid_int[1] = valid_Q[1];
+70         1/1                  valid_int[2] = valid_Q[2];
+71         1/1                  if (in_valid_i) 
+72                              begin
+73         1/1                      if (~valid_Q[0])
+74                                  begin
+75         1/1                          addr_int[0]  = in_addr_i;
+76         1/1                          rdata_int[0] = in_rdata_i;
+77         1/1                          valid_int[0] = 1'b1;
+78                                  end 
+79         1/1                      else if (~valid_Q[1]) 
+80                                  begin
+81         1/1                          addr_int[1]  = in_addr_i;
+82         1/1                          rdata_int[1] = in_rdata_i;
+83         1/1                          valid_int[1] = 1'b1;
+84                                  end 
+85         1/1                      else if (~valid_Q[2]) 
+86                                  begin
+87         1/1                          addr_int[2]  = in_addr_i;
+88         1/1                          rdata_int[2] = in_rdata_i;
+89         1/1                          valid_int[2] = 1'b1;
+90                                  end
+                   <font color = "red">==>  MISSING_ELSE</font>
+91                              end
+                        MISSING_ELSE
+92                          end
+93                          assign addr_next = addr_int[0][31:2] + 30'd1;
+94                          always @(*) 
+95                          begin 
+96         1/1                  addr_n[0]  = addr_int[0];
+97         1/1                  addr_n[1]  = addr_int[1];
+98         1/1                  addr_n[2]  = addr_int[2];
+99         1/1                  rdata_n[0] = rdata_int[0];
+100        1/1                  rdata_n[1] = rdata_int[1];
+101        1/1                  rdata_n[2] = rdata_int[2];
+102        1/1                  valid_n[0] = valid_int[0];
+103        1/1                  valid_n[1] = valid_int[1];
+104        1/1                  valid_n[2] = valid_int[2];
+105                     
+106        1/1                  if (out_ready_i &amp;&amp; out_valid_o) begin
+107        1/1                      if (addr_int[0][1]) begin
+108        1/1                          if (unaligned_is_compressed) begin
+109        1/1                              addr_n[0] = {addr_next, 2'b00};
+110                                     end else begin
+111        1/1                              addr_n[0] = {addr_next, 2'b10};
+112                                     end
+113        1/1                          rdata_n[0] = rdata_int[1];
+114        1/1                          rdata_n[1] = rdata_int[2];
+115        1/1                          rdata_n[2] = 32'b0;
+116        1/1                          valid_n[0] = valid_int[1];
+117        1/1                          valid_n[1] = valid_int[2];
+118        1/1                          valid_n[2] = 1'b0;
+119                                 end 
+120                                 else 
+121                                 begin
+122        1/1                          if(aligned_is_compressed) 
+123                                     begin
+124        1/1                              addr_n[0] = {addr_int[0][31:2], 2'b10};
+125                                     end 
+126                                     else 
+127                                     begin
+128        1/1                              addr_n[0]  = {addr_next, 2'b00};
+129        1/1                              rdata_n[0] = rdata_int[1];
+130        1/1                              rdata_n[1] = rdata_int[2];
+131        1/1                              rdata_n[2] = 32'b0;
+132        1/1                              valid_n[0] = valid_int[1];
+133        1/1                              valid_n[1] = valid_int[2];
+134        1/1                              valid_n[2] = 1'b0;
+135                                     end
+136                                 end
+137                             end
+                        MISSING_ELSE
+138                         end
+139                         integer i;
+140                         always @(posedge clk or negedge rst_n)
+141                          begin
+142        1/1                  if (!rst_n) 
+143                             begin
+144        1/1                      for (i = 0; i &lt; DEPTH; i = i + 1) 
+145                                 begin
+146        1/1                          addr_Q[i]  &lt;= 32'b0;
+147        1/1                          rdata_Q[i] &lt;= 32'b0;
+148        1/1                          valid_Q[i] &lt;= 1'b0;
+149                                 end
+150                             end 
+151                             else 
+152                             begin
+153        1/1                      if (clear_i)
+154                                 begin
+155        1/1                          for (i = 0; i &lt; DEPTH; i = i + 1) 
+156                                     begin
+157        1/1                              valid_Q[i] &lt;= 1'b0;
+158                                     end
+159                                 end 
+160                                 else 
+161                                 begin
+162        1/1                          for (i = 0; i &lt; DEPTH; i = i + 1) 
+163                                     begin
+164        1/1                              addr_Q[i]  &lt;= addr_n[i];
+165        1/1                              rdata_Q[i] &lt;= rdata_n[i];
+166        1/1                              valid_Q[i] &lt;= valid_n[i];
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod6.html" >rv32i_fetch_fifo</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">Conditions</td><td>16</td><td>16</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">Logical</td><td>16</td><td>16</td><td>100.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       37
+ EXPRESSION (valid_Q[0] | in_valid_i)
+             -----1----   -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       39
+ EXPRESSION (valid_Q[1] | (valid_Q[0] &amp; in_valid_i))
+             -----1----   ------------2------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       39
+ SUB-EXPRESSION (valid_Q[0] &amp; in_valid_i)
+                 -----1----   -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       40
+ EXPRESSION (rdata[17:16] != 2'b11)
+            -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       41
+ EXPRESSION (rdata[1:0] != 2'b11)
+            ----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       106
+ EXPRESSION (out_ready_i &amp;&amp; out_valid_o)
+             -----1-----    -----2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod6.html" >rv32i_fetch_fifo</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Totals</td>
+<td class="rt">18</td>
+<td class="rt">14</td>
+<td class="rt">77.78 </td>
+</tr><tr class="s8">
+<td>Total Bits</td>
+<td class="rt">466</td>
+<td class="rt">374</td>
+<td class="rt">80.26 </td>
+</tr><tr class="s8">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">233</td>
+<td class="rt">189</td>
+<td class="rt">81.12 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">233</td>
+<td class="rt">185</td>
+<td class="rt">79.40 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Ports</td>
+<td class="rt">11</td>
+<td class="rt">8</td>
+<td class="rt">72.73 </td>
+</tr><tr class="s7">
+<td>Port Bits</td>
+<td class="rt">270</td>
+<td class="rt">207</td>
+<td class="rt">76.67 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">135</td>
+<td class="rt">105</td>
+<td class="rt">77.78 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">135</td>
+<td class="rt">102</td>
+<td class="rt">75.56 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s8">
+<td>Signals</td>
+<td class="rt">7</td>
+<td class="rt">6</td>
+<td class="rt">85.71 </td>
+</tr><tr class="s8">
+<td>Signal Bits</td>
+<td class="rt">196</td>
+<td class="rt">167</td>
+<td class="rt">85.20 </td>
+</tr><tr class="s8">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">98</td>
+<td class="rt">84</td>
+<td class="rt">85.71 </td>
+</tr><tr class="s8">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">98</td>
+<td class="rt">83</td>
+<td class="rt">84.69 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>clear_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_addr_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_rdata_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_valid_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>in_ready_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_valid_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_ready_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>out_rdata_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[13:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>out_addr_o[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>addr_next[13:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_next[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_next[15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_next[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_next[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_next[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_next[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_next[30:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_next[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rdata_unaligned[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>valid_unaligned</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>aligned_is_compressed</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>unaligned_is_compressed</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod6.html" >rv32i_fetch_fifo</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s9">
+<td>Branches</td>
+<td></td>
+<td class="rt">16</td>
+<td class="rt">15</td>
+<td class="rt">93.75 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">44</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">71</td>
+<td class="rt">5</td>
+<td class="rt">4</td>
+<td class="rt">80.00 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">106</td>
+<td class="rt">5</td>
+<td class="rt">5</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">142</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+44                 if (out_addr_o[1]) 
+                   <font color = "green">-1-</font>  
+45                 begin
+46                     out_rdata_o = rdata_unaligned;
+47                     if (unaligned_is_compressed)
+                       <font color = "green">-2-</font>  
+48                         out_valid_o = valid;
+           <font color = "green">                ==></font>
+49                     else
+50                         out_valid_o = valid_unaligned;
+           <font color = "green">                ==></font>
+51                 end 
+52                 else 
+53                 begin
+54                     out_rdata_o = rdata;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+71                 if (in_valid_i) 
+                   <font color = "green">-1-</font>  
+72                 begin
+73                     if (~valid_Q[0])
+                       <font color = "green">-2-</font>  
+74                     begin
+75                         addr_int[0]  = in_addr_i;
+           <font color = "green">                ==></font>
+76                         rdata_int[0] = in_rdata_i;
+77                         valid_int[0] = 1'b1;
+78                     end 
+79                     else if (~valid_Q[1]) 
+                            <font color = "green">-3-</font>  
+80                     begin
+81                         addr_int[1]  = in_addr_i;
+           <font color = "green">                ==></font>
+82                         rdata_int[1] = in_rdata_i;
+83                         valid_int[1] = 1'b1;
+84                     end 
+85                     else if (~valid_Q[2]) 
+                            <font color = "red">-4-</font>  
+86                     begin
+87                         addr_int[2]  = in_addr_i;
+           <font color = "green">                ==></font>
+88                         rdata_int[2] = in_rdata_i;
+89                         valid_int[2] = 1'b1;
+90                     end
+                       MISSING_ELSE
+           <font color = "red">            ==></font>
+91                 end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+106                if (out_ready_i && out_valid_o) begin
+                   <font color = "green">-1-</font>  
+107                    if (addr_int[0][1]) begin
+                       <font color = "green">-2-</font>  
+108                        if (unaligned_is_compressed) begin
+                           <font color = "green">-3-</font>  
+109                            addr_n[0] = {addr_next, 2'b00};
+           <font color = "green">                    ==></font>
+110                        end else begin
+111                            addr_n[0] = {addr_next, 2'b10};
+           <font color = "green">                    ==></font>
+112                        end
+113                        rdata_n[0] = rdata_int[1];
+114                        rdata_n[1] = rdata_int[2];
+115                        rdata_n[2] = 32'b0;
+116                        valid_n[0] = valid_int[1];
+117                        valid_n[1] = valid_int[2];
+118                        valid_n[2] = 1'b0;
+119                    end 
+120                    else 
+121                    begin
+122                        if(aligned_is_compressed) 
+                           <font color = "green">-4-</font>  
+123                        begin
+124                            addr_n[0] = {addr_int[0][31:2], 2'b10};
+           <font color = "green">                    ==></font>
+125                        end 
+126                        else 
+127                        begin
+128                            addr_n[0]  = {addr_next, 2'b00};
+           <font color = "green">                    ==></font>
+129                            rdata_n[0] = rdata_int[1];
+130                            rdata_n[1] = rdata_int[2];
+131                            rdata_n[2] = 32'b0;
+132                            valid_n[0] = valid_int[1];
+133                            valid_n[1] = valid_int[2];
+134                            valid_n[2] = 1'b0;
+135                        end
+136                    end
+137                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+142                if (!rst_n) 
+                   <font color = "green">-1-</font>  
+143                begin
+144                    for (i = 0; i < DEPTH; i = i + 1) 
+           <font color = "green">            ==></font>
+145                    begin
+146                        addr_Q[i]  <= 32'b0;
+147                        rdata_Q[i] <= 32'b0;
+148                        valid_Q[i] <= 1'b0;
+149                    end
+150                end 
+151                else 
+152                begin
+153                    if (clear_i)
+                       <font color = "green">-2-</font>  
+154                    begin
+155                        for (i = 0; i < DEPTH; i = i + 1) 
+           <font color = "green">                ==></font>
+156                        begin
+157                            valid_Q[i] <= 1'b0;
+158                        end
+159                    end 
+160                    else 
+161                    begin
+162                        for (i = 0; i < DEPTH; i = i + 1) 
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_6">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_rv32i_fetch_fifo">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

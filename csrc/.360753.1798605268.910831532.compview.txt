@@ -1,0 +1,6 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1798605269.124313927, "rt":1.28, "ut":0.09, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798605268.910122788}
+{"VCS_COMP_END_TIME": 1798605270.442659262}
+{"vcs1": {"peak_mem": 469916}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -cm line+cond+fsm+tgl+branch -cm_hier vcs_work/cov_hier.cfg -cm_dir vcs_work/cov_periph.vdb -file neumann_soc.f verification/soc_level/Test_periph_irq/tb/tb_periph.sv verification/soc_level/Test_periph_irq/tb/dpi_getenv.c -top tb_periph -o vcs_work/simv_periph_cov -l vcs_work/logs/periph_cov_compile.log"}

@@ -11,7 +11,7 @@
 0 parameter-defs.vh
 0 /cad/synopsys/vcs/W-2024.09-SP2-8/etc/systemverilog/parameter-defs.vh
 0 config/parameter-defs.vh
-98
+100
 +incdir+config
 +incdir+rtl/core
 +incdir+rtl/peripherals/config/shared
@@ -36,11 +36,12 @@
 -Mxcflags= -pipe -fPIC -I/cad/synopsys/vcs/W-2024.09-SP2-8/include
 -Mxllcflags=
 -P
--Xfile_begin_f=/tmp/cdsllab/vcs_20261229041300_206549/_vcs_optFile_tmp_-170645663.f
+-Xfile_begin_f=/tmp/cdsllab/vcs_20261230042953_356736/_vcs_optFile_tmp_-170645663.f
 -Xfile_end
 -Xufe=2steps
 -cm
 -cm_dir
+-cm_hier
 -debug_access+all
 -fsdb
 -full64
@@ -55,6 +56,7 @@
 /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/bin/vcs1
 vcs_work/logs/bus_cov_compile.log
 line+cond+fsm+tgl+branch
+vcs_work/cov_hier.cfg
 vcs_work/cov_bus.vdb
 tb_bus
 vcs_work/simv_bus_cov
@@ -191,8 +193,8 @@ GUESTFISH_RESTORE=\e[0m
 GUESTFISH_PS1=\[\e[1;32m\]><fs>\[\e[0;31m\] 
 GUESTFISH_OUTPUT=\e[0m
 GUESTFISH_INIT=\e[1;34m
-GNOME_TERMINAL_SERVICE=:1.127
-GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/7ef89033_739b_49ce_836a_2906a80db2c4
+GNOME_TERMINAL_SERVICE=:1.139
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/fcb5d4c0_0106_4193_a5b2_ba05de5f80b1
 GDM_LANG=en_IN.UTF-8
 GDMSESSION=gnome
 GDK_BACKEND=x11
@@ -211,7 +213,7 @@ BASH_FUNC___lmod_internal_module_cmd%%=() {  eval "$( __LMOD_PROTECTED_LD_LIBRAR
 BASH_ENV=/usr/share/lmod/lmod/init/bash
 0
 0
-59
+60
 1796990536 rtl/peripherals/config/shared/parameter-defs.vh
 1796990536 rtl/peripherals/config/shared/config-shared.vh
 1796990536 config/config.vh
@@ -268,8 +270,9 @@ BASH_ENV=/usr/share/lmod/lmod/init/bash
 1796990536 rtl/peripherals/src/generic/mux.sv
 1796990536 rtl/peripherals/src/cvw.sv
 1770350975 /cad/synopsys/vcs/W-2024.09-SP2-8/include/cm_vcsd.tab
-1798517580 /tmp/cdsllab/vcs_20261229041300_206549/_vcs_optFile_tmp_-170645663.f
+1798604993 /tmp/cdsllab/vcs_20261230042953_356736/_vcs_optFile_tmp_-170645663.f
 1769599081 /cad/synopsys/verdi/W-2024.09-SP2-8/share/PLI/VCS/LINUX64/verdi.tab
+1798604904 vcs_work/cov_hier.cfg
 1770350987 /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/vcsdp_lite.tab
 5
 1796990536 verification/soc_level/Test_bus/tb/dpi_getenv.c
@@ -277,5 +280,5 @@ BASH_ENV=/usr/share/lmod/lmod/init/bash
 1770351771 /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/liberrorinf.so
 1770351765 /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libsnpsmalloc.so
 1770351754 /cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib/libvfs.so
-1798517584 vcs_work/simv_bus_cov.daidir
+1798604997 vcs_work/simv_bus_cov.daidir
 -1 partitionlib

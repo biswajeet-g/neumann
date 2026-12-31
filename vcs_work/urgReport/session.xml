@@ -1,6 +1,6 @@
-<session version="1.1" release="W-2024.09-SP2-8" timestp="2026-12-29 04:14:19 GMT">
+<session version="1.1" release="W-2024.09-SP2-8" timestp="2026-12-30 04:31:46 GMT">
   <info>
-    <attr name="datetime" value="Tue Dec 29 09:44:21 2026
+    <attr name="datetime" value="Wed Dec 30 10:01:48 2026
 "/>
     <attr name="command" value="urg -full64 -dir vcs_work/cov_bus.vdb vcs_work/cov_boot.vdb -flex_merge union -format both -report vcs_work/urgReport -metric line+cond+fsm+tgl+branch"/>
     <attr name="top_instance" value="tb_bus"/>
@@ -16,11 +16,11 @@
   </hvp>
   <old_coverage>
   <scope type="top" name="top">
-    <metric name="Line" value="2098/2847" />
-    <metric name="Cond" value="1427/3628" />
-    <metric name="Toggle" value="17995/34576" />
+    <metric name="Line" value="1878/2590" />
+    <metric name="Cond" value="1416/3605" />
+    <metric name="Toggle" value="17986/34348" />
     <metric name="FSM" value="47/157" />
-    <metric name="Branch" value="922/1512" />
+    <metric name="Branch" value="898/1465" />
   </scope>
   <scope type="instance" name="top">
   </scope>

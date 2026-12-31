@@ -1,0 +1,19 @@
+Tests
+
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 60.81  75.95  60.55  65.08  30.57  71.88 
+
+
+Total tests in report: 8
+-------------------------------------------------------------------------------
+Data from the following tests was used to generate this report
+vcs_work/cov_periph/periph_cg1           
+vcs_work/cov_periph/periph_exc_cg1       
+vcs_work/cov_periph/periph_gpio32_cg1    
+vcs_work/cov_periph/periph_irq_cg1       
+vcs_work/cov_periph/periph_mem_cg1       
+vcs_work/cov_periph/periph_periph_cg1    
+vcs_work/cov_periph/periph_regs_cg1      
+vcs_work/cov_periph/periph_rtos_soak_cg1 
+
