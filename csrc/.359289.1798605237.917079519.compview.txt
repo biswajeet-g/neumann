@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798605238.138610489, "rt":2.26, "ut":0.85, "st":0.10}}
+{"vcselab":{"timestamp_begin":1798605240.444479547, "rt":1.22, "ut":0.14, "st":0.03}}
+{"link":{"timestamp_begin":1798605241.693469969, "rt":0.11, "ut":0.06, "st":0.05}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798605237.916224515}
+{"VCS_COMP_END_TIME": 1798605241.870728311}
+{"vcs1": {"peak_mem": 469924}}
+{"vcselab": {"peak_mem": 183136}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -cm line+cond+fsm+tgl+branch -cm_hier vcs_work/cov_hier.cfg -cm_dir vcs_work/cov_arch.vdb -file neumann_soc.f verification/soc_level/Test_arch/tb/tb_arch.sv verification/soc_level/Test_arch/tb/dpi_getenv.c -top tb_arch -o vcs_work/simv_arch_cov -l vcs_work/logs/arch_cov_compile.log"}

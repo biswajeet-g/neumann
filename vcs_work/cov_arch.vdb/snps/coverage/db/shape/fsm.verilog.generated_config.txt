@@ -1,0 +1,257 @@
+// Synopsys, Inc.
+// User: cdsllab
+// Date: Wed Dec 30 10:03:59 2026
+
+// ==================================================================================================
+// This config file prototype is produced from the last run using the complete list of extracted fsms.
+// Please note that by providing your own description of the module you are enforcing what will be
+// extracted for that module.
+// Copy this file to your source directory and edit it as described below,
+// then pass the file to VCS using the -cm_fsmcfg command line option.
+// FSMs will be extracted normally for any module not mentioned in this file
+// ==================================================================================================
+// 1. For every module that you want to specify yourself, use:
+//      MODULE==name
+//    -----------------------------------------------------
+//    The following options are defining the behavior on the module level.
+//    -----------------------------------------------------
+//    1.1  You can control what fsms should be used within this module:
+//            FSMS=AUTO
+//            this means that you want VCS to automatically extract all
+//            detectable FSMs from this module.
+//            -----------------------------------------------------
+//            FSMS=EXCLUDE
+//            this means that you want all fsms except the ones from the list that follows
+//            if the list is empty, all fsms will be extracted for this module
+//            -----------------------------------------------------
+//            FSMS=RESTRICT
+//            this means that you want only the fsms from the list that follows
+//            if the list is empty, no fsms will be extracted for this module
+//            -----------------------------------------------------
+//         If none of these options are specified, the program will assume FSMS=RESTRICT
+//         -----------------------------------------------------
+//     1.2 You can specify that the state with the minimal value should be used as a
+//         start state for all sequences in every fsm in the module.
+//            FSMS=START_STATE_DFLT
+//         For any particular fsm you can overwrite this behavior inside its description.
+//    -----------------------------------------------------
+// 2. Each fsm description in the list of fsms should be specified as follows:
+//      2.1 provide the current state variable declaration:
+//          CURRENT= name of the current state variable
+//      -----------------------------------------------------
+//      2.2 if next state variable is different from the current state provide:
+//          NEXT= next state variable
+//          if you don't use NEXT=, the program will assume that CURRENT and NEXT are the same
+//      -----------------------------------------------------
+//      2.3 if you want to provide the restrictive the list of states, provide:
+//          STATES= s0,s1 etc. where s0 is either a name or a value of the state
+//          if you don't use STATES=, the program will assume that you want to use all states
+//      -----------------------------------------------------
+//      2.4 if you want to ignore some states, specify them in the following list:
+//          STATES_X= s0,s1, etc.
+//      -----------------------------------------------------
+//      2.5 if you want to mark, that some states should never be reached, specify them as a list:
+//          STATES_NEVER= s0,s1, etc.
+//      -----------------------------------------------------
+//      2.6 similar to the STATES, if you want to provide the restrictive the list of transitions, specify:
+//          TRANSITIONS= s0->s1,s1->s2, etc.
+//      -----------------------------------------------------
+//      2.7 similar to the STATES_X, if you want to ignore some transitions, specify them in the following list:
+//          TRANSITIONS_X= s0->s1,s1->s2, etc.
+//      -----------------------------------------------------
+//      2.8 similar to the STATES_NEVER,if you want to mark, that some transitions should never occur,
+//          specify them as a list:
+//          TRANSITIONS_NEVER= s0->s1,s1->s2,     etc.
+//      -----------------------------------------------------
+//      2.9 if you want to specify the start state use:
+//          START_STATE= s0
+//      -----------------------------------------------------
+//      Please note:
+//          - that a state in every list can be specified either by name or by value.
+//          - in specifying the transitions you can use * in order to refer to 'any' state.
+// ==================================================================================================
+// Uncomment and modify the following 2 line to override default FSM sequence limits for all FSMs in the design.
+//SEQ_NUMBER_MAX=10000
+//SEQ_LENGTH_MAX=32
+
+MODULE=rv32i_controller
+CURRENT=ctrl_fsm_cs
+NEXT=ctrl_fsm_ns
+STATES=BOOT_SET,DBG_SIGNAL,DBG_SIGNAL_SLEEP,DBG_WAIT,DBG_WAIT_SLEEP,DECODE,FIRST_FETCH,FLUSH,IRQ_TAKEN,RESET,SLEEP,WAIT_SLEEP
+TRANSITIONS=BOOT_SET->FIRST_FETCH,
+BOOT_SET->RESET,
+DBG_SIGNAL->DBG_WAIT,
+DBG_SIGNAL->RESET,
+DBG_SIGNAL_SLEEP->DBG_WAIT_SLEEP,
+DBG_SIGNAL_SLEEP->RESET,
+DBG_WAIT->DECODE,
+DBG_WAIT->RESET,
+DBG_WAIT_SLEEP->DBG_WAIT,
+DBG_WAIT_SLEEP->RESET,
+DBG_WAIT_SLEEP->SLEEP,
+DECODE->DBG_SIGNAL,
+DECODE->FLUSH,
+DECODE->IRQ_TAKEN,
+DECODE->RESET,
+FIRST_FETCH->DECODE,
+FIRST_FETCH->IRQ_TAKEN,
+FIRST_FETCH->RESET,
+FLUSH->DBG_SIGNAL,
+FLUSH->DBG_SIGNAL_SLEEP,
+FLUSH->DECODE,
+FLUSH->RESET,
+FLUSH->WAIT_SLEEP,
+IRQ_TAKEN->DECODE,
+IRQ_TAKEN->RESET,
+RESET->BOOT_SET,
+RESET->DBG_SIGNAL,
+SLEEP->DBG_SIGNAL,
+SLEEP->DBG_SIGNAL_SLEEP,
+SLEEP->FIRST_FETCH,
+SLEEP->RESET,
+WAIT_SLEEP->RESET,
+WAIT_SLEEP->SLEEP
+MODULE=uart_tx
+CURRENT=st
+NEXT=st
+STATES=S_DATA,S_IDLE,S_START,S_STOP
+TRANSITIONS=S_DATA->S_IDLE,
+S_DATA->S_STOP,
+S_IDLE->S_START,
+S_START->S_DATA,
+S_START->S_IDLE,
+S_STOP->S_IDLE
+MODULE=uart_rx
+CURRENT=st
+NEXT=st
+STATES=S_DATA,S_IDLE,S_START,S_STOP
+TRANSITIONS=S_DATA->S_IDLE,
+S_DATA->S_STOP,
+S_IDLE->S_START,
+S_START->S_DATA,
+S_START->S_IDLE,
+S_STOP->S_IDLE
+MODULE=uart_debug_unit
+CURRENT=st
+NEXT=st
+STATES=S_BUILD,S_BUS_REQ,S_BUS_RV,S_EXEC,S_MEM_REQ,S_MEM_RV,S_RXCMD,S_RXPAY,S_TXSEND,S_TXWAIT
+TRANSITIONS=S_BUILD->S_RXCMD,
+S_BUILD->S_TXSEND,
+S_BUS_REQ->S_BUILD,
+S_BUS_REQ->S_BUS_RV,
+S_BUS_REQ->S_RXCMD,
+S_BUS_RV->S_BUILD,
+S_BUS_RV->S_BUS_REQ,
+S_BUS_RV->S_RXCMD,
+S_EXEC->S_BUS_REQ,
+S_EXEC->S_MEM_REQ,
+S_EXEC->S_RXCMD,
+S_MEM_REQ->S_MEM_RV,
+S_MEM_REQ->S_RXCMD,
+S_MEM_RV->S_BUILD,
+S_MEM_RV->S_RXCMD,
+S_RXCMD->S_EXEC,
+S_RXCMD->S_RXPAY,
+S_RXPAY->S_EXEC,
+S_RXPAY->S_RXCMD,
+S_TXSEND->S_RXCMD,
+S_TXSEND->S_TXWAIT,
+S_TXWAIT->S_RXCMD,
+S_TXWAIT->S_TXSEND
+MODULE=rv32i_debug_unit
+CURRENT=stall_cs
+NEXT=stall_ns
+STATES=HALT,HALT_REQ,RUNNING
+TRANSITIONS=HALT->RUNNING,
+HALT_REQ->HALT,
+HALT_REQ->RUNNING,
+RUNNING->HALT_REQ
+MODULE=spi_apb
+CURRENT=CurrState
+NEXT=NextState
+STATES=READY,START,WAIT
+TRANSITIONS=READY->START,
+START->READY,
+START->WAIT,
+WAIT->READY
+MODULE=rv32i_load_store_unit
+CURRENT=CS
+NEXT=NS
+STATES=IDLE,WAIT_GNT,WAIT_GNT_MIS,WAIT_RVALID,WAIT_RVALID_MIS
+TRANSITIONS=IDLE->WAIT_GNT,
+IDLE->WAIT_GNT_MIS,
+IDLE->WAIT_RVALID,
+IDLE->WAIT_RVALID_MIS,
+WAIT_GNT->IDLE,
+WAIT_GNT->WAIT_RVALID,
+WAIT_GNT_MIS->IDLE,
+WAIT_GNT_MIS->WAIT_RVALID_MIS,
+WAIT_RVALID->IDLE,
+WAIT_RVALID_MIS->IDLE,
+WAIT_RVALID_MIS->WAIT_GNT,
+WAIT_RVALID_MIS->WAIT_RVALID
+MODULE=rv32i_int_controller
+CURRENT=exc_ctrl_cs
+NEXT=exc_ctrl_cs
+STATES=IDLE,IRQ_DONE,IRQ_PENDING
+TRANSITIONS=IDLE->IRQ_PENDING,
+IRQ_DONE->IDLE,
+IRQ_PENDING->IDLE,
+IRQ_PENDING->IRQ_DONE
+MODULE=spi_controller
+CURRENT=CurrState
+NEXT=NextState
+STATES=CSSCK,HOLD,INACTIVE,INTERCS,INTERXFR,SCKCS,TRANSMIT
+TRANSITIONS=CSSCK->INACTIVE,
+CSSCK->TRANSMIT,
+HOLD->INACTIVE,
+HOLD->TRANSMIT,
+INACTIVE->CSSCK,
+INACTIVE->TRANSMIT,
+INTERCS->CSSCK,
+INTERCS->INACTIVE,
+INTERCS->TRANSMIT,
+INTERXFR->HOLD,
+INTERXFR->INACTIVE,
+INTERXFR->INTERCS,
+INTERXFR->TRANSMIT,
+SCKCS->INACTIVE,
+SCKCS->INTERCS,
+TRANSMIT->HOLD,
+TRANSMIT->INACTIVE,
+TRANSMIT->INTERCS,
+TRANSMIT->INTERXFR,
+TRANSMIT->SCKCS
+MODULE=rv32i_prefetch_buffer
+CURRENT=CS
+NEXT=NS
+STATES=IDLE,WAIT_ABORTED,WAIT_GNT,WAIT_RVALID
+TRANSITIONS=IDLE->WAIT_GNT,
+IDLE->WAIT_RVALID,
+WAIT_ABORTED->IDLE,
+WAIT_ABORTED->WAIT_GNT,
+WAIT_ABORTED->WAIT_RVALID,
+WAIT_GNT->IDLE,
+WAIT_GNT->WAIT_RVALID,
+WAIT_RVALID->IDLE,
+WAIT_RVALID->WAIT_ABORTED,
+WAIT_RVALID->WAIT_GNT
+MODULE=uartPC16550D
+CURRENT=rxstate
+NEXT=rxstate
+STATES=UART_ACTIVE,UART_BREAK,UART_DONE,UART_IDLE
+TRANSITIONS=UART_ACTIVE->UART_DONE,
+UART_ACTIVE->UART_IDLE,
+UART_BREAK->UART_IDLE,
+UART_DONE->UART_ACTIVE,
+UART_DONE->UART_BREAK,
+UART_DONE->UART_IDLE,
+UART_IDLE->UART_ACTIVE
+MODULE=uartPC16550D
+CURRENT=txstate
+NEXT=txstate
+STATES=UART_ACTIVE,UART_DONE,UART_IDLE
+TRANSITIONS=UART_ACTIVE->UART_DONE,
+UART_ACTIVE->UART_IDLE,
+UART_DONE->UART_IDLE,
+UART_IDLE->UART_ACTIVE

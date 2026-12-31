@@ -3,7 +3,7 @@ Design Hierarchy
 
 ----------------
 SCORE  LINE   COND   TOGGLE FSM    BRANCH        
- 51.20  73.69  39.33  52.04  29.94  60.98 tb_bus 
+ 51.08  72.51  39.28  52.36  29.94  61.30 tb_bus 
   
   ----------------
   SCORE  LINE   COND   TOGGLE FSM    BRANCH     

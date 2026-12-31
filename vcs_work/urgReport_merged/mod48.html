@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: plic_apb</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_plic_apb'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_plic_apb')">plic_apb</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s5 cl rt"> 53.03</td>
+<td class="s8 cl rt"><a href="mod48.html#Line" > 82.05</a></td>
+<td class="s3 cl rt"><a href="mod48.html#Cond" > 31.68</a></td>
+<td class="s4 cl rt"><a href="mod48.html#Toggle" > 43.07</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod48.html#Branch" > 55.32</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/peripherals/src/uncore/plic_apb.sv')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/peripherals/src/uncore/plic_apb.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod48.html#inst_tag_94"  onclick="showContent('inst_tag_94')">tb_periph.dut.u_uncore.plic.plic</a></td>
+<td class="s5 cl rt"> 53.03</td>
+<td class="s8 cl rt"><a href="mod48.html#Line" > 82.05</a></td>
+<td class="s3 cl rt"><a href="mod48.html#Cond" > 31.68</a></td>
+<td class="s4 cl rt"><a href="mod48.html#Toggle" > 43.07</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod48.html#Branch" > 55.32</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_plic_apb'>
+<hr>
+<a name="inst_tag_94"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_94" >tb_periph.dut.u_uncore.plic.plic</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s5 cl rt"> 53.03</td>
+<td class="s8 cl rt"><a href="mod48.html#Line" > 82.05</a></td>
+<td class="s3 cl rt"><a href="mod48.html#Cond" > 31.68</a></td>
+<td class="s4 cl rt"><a href="mod48.html#Toggle" > 43.07</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod48.html#Branch" > 55.32</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s5 cl rt"> 53.45</td>
+<td class="s8 cl rt"> 82.72</td>
+<td class="s3 cl rt"> 31.68</td>
+<td class="s4 cl rt"> 42.25</td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"> 57.14</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s7 cl rt"> 78.36</td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"> 73.08</td>
+<td class="s8 cl rt"> 83.65</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod33.html#inst_tag_66" >u_uncore</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod12.html#inst_tag_30" id="tag_urg_inst_30">intPendingFlop</a></td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="s2 cl rt"> 25.00</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_plic_apb'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod48.html" >plic_apb</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>78</td><td>64</td><td>82.05</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>112</td><td>44</td><td>31</td><td>70.45</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>167</td><td>12</td><td>12</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>235</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>235</td><td>4</td><td>3</td><td>75.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>243</td><td>7</td><td>7</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>243</td><td>7</td><td>7</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+111                         // resetting
+112        1/1              if (~PRESETn) begin
+113        1/1                intPriority   &lt;= '0;
+114        1/1                intEn         &lt;= '0;
+115        1/1                intThreshold  &lt;= '0;
+116        1/1                intInProgress &lt;= '0;
+117                         // writing
+118                         end else begin
+119        1/1                if (memwrite)
+120        1/1                  casez (entry)
+121        2/2                    24'h0000??:          if (PriorityExists) intPriority[entry[7:2]] &lt;= Din[2:0];
+                        MISSING_ELSE
+122        1/1                    PLIC_INTEN00:        intEn[0][PLIC_NUM_SRC_MIN_32:1] &lt;= Din[PLIC_NUM_SRC_MIN_32:1];
+123        1/1                    PLIC_INTEN10:        intEn[1][PLIC_NUM_SRC_MIN_32:1] &lt;= Din[PLIC_NUM_SRC_MIN_32:1];
+124        <font color = "red">0/2     ==>            PLIC_INTEN01:        if (P.PLIC_NUM_SRC &gt;= 32) intEn[0][PLIC_SRC_TOP:PLIC_SRC_BOT]         &lt;= Din[PLIC_SRC_DINTOP:0];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+125        <font color = "red">0/2     ==>            PLIC_INTEN11:        if (P.PLIC_NUM_SRC &gt;= 32) intEn[1][PLIC_SRC_TOP:PLIC_SRC_BOT]         &lt;= Din[PLIC_SRC_DINTOP:0];</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+126        1/1                    PLIC_THRESHOLD0:     intThreshold[0]         &lt;= Din[2:0];
+127                               PLIC_CLAIMCOMPLETE0: // a completion ID that is not a source enabled for this context is ignored
+128        1/1                      if (Din[31:6] == '0 &amp; Din[5:0] != 6'd0)
+129        1/1                        intInProgress &lt;= intInProgress &amp; ~(intEn[0] &amp; (One &lt;&lt; (Din[5:0]-1))); // lower &quot;InProgress&quot; to signify completion
+                   <font color = "red">==>  MISSING_ELSE</font>
+130        1/1                    PLIC_THRESHOLD1:     intThreshold[1]         &lt;= Din[2:0];
+131                               PLIC_CLAIMCOMPLETE1: // a completion ID that is not a source enabled for this context is ignored
+132        1/1                      if (Din[31:6] == '0 &amp; Din[5:0] != 6'd0)
+133        1/1                        intInProgress &lt;= intInProgress &amp; ~(intEn[1] &amp; (One &lt;&lt; (Din[5:0]-1))); // lower &quot;InProgress&quot; to signify completion
+                   <font color = "red">==>  MISSING_ELSE</font>
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+                        MISSING_ELSE
+134                             endcase
+135                     
+136                           // Read synchronously because a read can have side effect of changing intInProgress
+137        1/1                if (memread) begin
+138        1/1                  casez (entry)
+139        <font color = "red">0/1     ==>            PLIC_INTPRIORITY0: Dout &lt;= 32'b0;  // there is no intPriority[0]</font>
+140        1/1                    24'h0000??:        Dout &lt;= PriorityExists ? {29'b0, intPriority[entry[7:2]]} : 32'b0; // nonexistent sources read 0
+141        1/1                    PLIC_INTPENDING0:  Dout &lt;= {{(31-PLIC_NUM_SRC_MIN_32){1'b0}}, intPending[PLIC_NUM_SRC_MIN_32:1], 1'b0};
+142        1/1                    PLIC_INTEN00:      Dout &lt;= {{(31-PLIC_NUM_SRC_MIN_32){1'b0}}, intEn[0][PLIC_NUM_SRC_MIN_32:1], 1'b0};
+143        <font color = "red">0/2     ==>            PLIC_INTPENDING1:  if (P.PLIC_NUM_SRC &gt;= 32) Dout &lt;= {{(PLIC_SRC_EXT){1'b0}}, intPending[PLIC_SRC_TOP:PLIC_SRC_BOT]};</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+144        <font color = "red">0/2     ==>            PLIC_INTEN01:      if (P.PLIC_NUM_SRC &gt;= 32) Dout &lt;= {{(PLIC_SRC_EXT){1'b0}}, intEn[0][PLIC_SRC_TOP:PLIC_SRC_BOT]};</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+145        1/1                    PLIC_INTEN10:      Dout &lt;= {{(31-PLIC_NUM_SRC_MIN_32){1'b0}}, intEn[1][PLIC_NUM_SRC_MIN_32:1], 1'b0};
+146        <font color = "red">0/2     ==>            PLIC_INTEN11:      if (P.PLIC_NUM_SRC &gt;= 32) Dout &lt;= {{(PLIC_SRC_EXT){1'b0}}, intEn[1][PLIC_SRC_TOP:PLIC_SRC_BOT]};</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+147        1/1                    PLIC_THRESHOLD0:   Dout &lt;= {29'b0, intThreshold[0]};
+148                               PLIC_CLAIMCOMPLETE0: begin
+149        1/1                      Dout &lt;= {26'b0, intClaim[0]};
+150        1/1                      if (intClaim[0] != 6'd0) // not an invalid request
+151        1/1                        intInProgress &lt;= intInProgress | (One &lt;&lt; (intClaim[0]-1)); // claimed requests are currently in progress of being serviced until they are completed
+                        MISSING_ELSE
+152                               end
+153        1/1                    PLIC_THRESHOLD1:   Dout &lt;= {29'b0, intThreshold[1]};
+154                               PLIC_CLAIMCOMPLETE1: begin
+155        1/1                      Dout &lt;= {26'b0, intClaim[1]};
+156        1/1                      if (intClaim[1] != 6'd0) // not an invalid request
+157        <font color = "red">0/1     ==>                intInProgress &lt;= intInProgress | (One &lt;&lt; (intClaim[1]-1));  // claimed requests are currently in progress of being serviced until they are completed</font>
+                        MISSING_ELSE
+158                               end
+159        <font color = "red">0/1     ==>            default:           Dout &lt;= 32'h0; // invalid access</font>
+160                             endcase
+161        1/1                end else               Dout &lt;= 32'h0;
+162                         end
+163                       end
+164                     
+165                       // connect sources to requests
+166                       always_comb begin
+167        1/1              requests = {P.PLIC_NUM_SRC{1'b0}};
+168        2/2              if (P.PLIC_GPIO_ID != 0) requests[P.PLIC_GPIO_ID] = GPIOIntr;
+                   <font color = "red">==>  MISSING_ELSE</font>
+169        2/2              if (P.PLIC_UART_ID != 0) requests[P.PLIC_UART_ID] = UARTIntr;
+                   <font color = "red">==>  MISSING_ELSE</font>
+170        2/2              if (P.PLIC_SPI_ID != 0)  requests[P.PLIC_SPI_ID]  = SPIIntr;
+                   <font color = "red">==>  MISSING_ELSE</font>
+171        2/2              if (P.PLIC_SDC_ID != 0)  requests[P.PLIC_SDC_ID]  = SDCIntr;
+                   <font color = "red">==>  MISSING_ELSE</font>
+172                         // the four PWM comparators occupy a contiguous block starting at PLIC_PWM_ID
+173        1/1              if (P.PLIC_PWM_ID != 0)
+174        2/2                for (int i = 0; i &lt; 4; i++) requests[P.PLIC_PWM_ID+i] = PWMIntr[i];
+175                       end
+                   <font color = "red">==>  MISSING_ELSE</font>
+176                     
+177                       // pending interrupt request
+178                       assign nextIntPending = (intPending | requests) &amp; ~intInProgress;
+179                       flopr #(P.PLIC_NUM_SRC) intPendingFlop(PCLK, ~PRESETn, nextIntPending, intPending);
+180                     
+181                       // context-dependent signals
+182                       genvar ctx;
+183                       for (ctx = 0; ctx &lt; C; ctx++) begin
+184                         // request matrix
+185                         //   priority level (rows) X source ID (columns)
+186                         //
+187                         //   irqMatrix[ctx][pri][src] is high if source &lt;src&gt;
+188                         //   has priority level &lt;pri&gt; and has an &quot;active&quot; interrupt request
+189                         //   (&quot;active&quot; meaning it is enabled in context &lt;ctx&gt; and is pending)
+190                         genvar src, pri;
+191                         for (pri = 1; pri &lt;= 7; pri++) begin
+192                           for (src = 1; src &lt;= P.PLIC_NUM_SRC; src++) begin
+193                             assign irqMatrix[ctx][pri][src] = (intPriority[src] == pri) &amp; intPending[src] &amp; intEn[ctx][src];
+194                           end
+195                         end
+196                     
+197                         // which priority levels have one or more active requests?
+198                         assign priorities_with_irqs[ctx][7:1] = {
+199                           |irqMatrix[ctx][7],
+200                           |irqMatrix[ctx][6],
+201                           |irqMatrix[ctx][5],
+202                           |irqMatrix[ctx][4],
+203                           |irqMatrix[ctx][3],
+204                           |irqMatrix[ctx][2],
+205                           |irqMatrix[ctx][1]
+206                         };
+207                     
+208                         // get the highest priority level that has active requests
+209                         assign max_priority_with_irqs[ctx][7:1] = {
+210                           priorities_with_irqs[ctx][7],
+211                           priorities_with_irqs[ctx][6] &amp; ~|priorities_with_irqs[ctx][7],
+212                           priorities_with_irqs[ctx][5] &amp; ~|priorities_with_irqs[ctx][7:6],
+213                           priorities_with_irqs[ctx][4] &amp; ~|priorities_with_irqs[ctx][7:5],
+214                           priorities_with_irqs[ctx][3] &amp; ~|priorities_with_irqs[ctx][7:4],
+215                           priorities_with_irqs[ctx][2] &amp; ~|priorities_with_irqs[ctx][7:3],
+216                           priorities_with_irqs[ctx][1] &amp; ~|priorities_with_irqs[ctx][7:2]
+217                         };
+218                     
+219                         // of the sources at the highest priority level that has active requests,
+220                         // which sources have active requests?
+221                         assign irqs_at_max_priority[ctx][P.PLIC_NUM_SRC:1] =
+222                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][7]}} &amp; irqMatrix[ctx][7]) |
+223                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][6]}} &amp; irqMatrix[ctx][6]) |
+224                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][5]}} &amp; irqMatrix[ctx][5]) |
+225                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][4]}} &amp; irqMatrix[ctx][4]) |
+226                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][3]}} &amp; irqMatrix[ctx][3]) |
+227                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][2]}} &amp; irqMatrix[ctx][2]) |
+228                           ({P.PLIC_NUM_SRC{max_priority_with_irqs[ctx][1]}} &amp; irqMatrix[ctx][1]);
+229                     
+230                         // of the sources at the highest priority level that has active requests,
+231                         // choose the source with the lowest source ID to be the most urgent
+232                         // and set intClaim to the source ID of the most urgent active request
+233                         integer k;
+234                         always_comb begin
+235        1/1                intClaim[ctx] = 6'b0;
+236        1/1                for (k = P.PLIC_NUM_SRC; k &gt; 0; k--) begin
+237        2/2                  if (irqs_at_max_priority[ctx][k]) intClaim[ctx] = k[5:0];
+                        MISSING_ELSE
+***repeat 1
+235        1/1                intClaim[ctx] = 6'b0;
+236        1/1                for (k = P.PLIC_NUM_SRC; k &gt; 0; k--) begin
+237        <font color = "red">1/2     ==>          if (irqs_at_max_priority[ctx][k]) intClaim[ctx] = k[5:0];</font>
+                        MISSING_ELSE
+238                           end
+239                         end
+240                     
+241                         // create threshold mask
+242                         always_comb begin
+243        1/1                threshMask[ctx][7] = (intThreshold[ctx] != 7);
+244        1/1                threshMask[ctx][6] = (intThreshold[ctx] != 6) &amp; threshMask[ctx][7];
+245        1/1                threshMask[ctx][5] = (intThreshold[ctx] != 5) &amp; threshMask[ctx][6];
+246        1/1                threshMask[ctx][4] = (intThreshold[ctx] != 4) &amp; threshMask[ctx][5];
+247        1/1                threshMask[ctx][3] = (intThreshold[ctx] != 3) &amp; threshMask[ctx][4];
+248        1/1                threshMask[ctx][2] = (intThreshold[ctx] != 2) &amp; threshMask[ctx][3];
+249        1/1                threshMask[ctx][1] = (intThreshold[ctx] != 1) &amp; threshMask[ctx][2];
+***repeat 2
+243        1/1                threshMask[ctx][7] = (intThreshold[ctx] != 7);
+244        1/1                threshMask[ctx][6] = (intThreshold[ctx] != 6) &amp; threshMask[ctx][7];
+245        1/1                threshMask[ctx][5] = (intThreshold[ctx] != 5) &amp; threshMask[ctx][6];
+246        1/1                threshMask[ctx][4] = (intThreshold[ctx] != 4) &amp; threshMask[ctx][5];
+247        1/1                threshMask[ctx][3] = (intThreshold[ctx] != 3) &amp; threshMask[ctx][4];
+248        1/1                threshMask[ctx][2] = (intThreshold[ctx] != 2) &amp; threshMask[ctx][3];
+249        1/1                threshMask[ctx][1] = (intThreshold[ctx] != 1) &amp; threshMask[ctx][2];
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod48.html" >plic_apb</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s3"><td class="lf">Conditions</td><td>1313</td><td>416</td><td>31.68</td></tr>
+<tr class="s3"><td class="lf">Logical</td><td>1313</td><td>416</td><td>31.68</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br>This module contains a very large number of conditions, so the report has been split into multiple pages, by source line number. Click on the line number range in the table below to see the condition coverage for that section of the module.<br>
+<table class="noborder">
+<col width="122">
+<col width="82">
+<tr><th>Line numbers</th><th>Percent</th></tr>
+<tr class="s2"><td class="ct"><a id="c1" href="mod48_c1.html">91-193</a></td><td>28.31</td></tr>
+<tr class="s6"><td class="ct"><a id="c2" href="mod48_c2.html">193-249</a></td><td>67.86</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod48.html" >plic_apb</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Totals</td>
+<td class="rt">38</td>
+<td class="rt">19</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s4">
+<td>Total Bits</td>
+<td class="rt">1256</td>
+<td class="rt">541</td>
+<td class="rt">43.07 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">628</td>
+<td class="rt">271</td>
+<td class="rt">43.15 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">628</td>
+<td class="rt">270</td>
+<td class="rt">42.99 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Ports</td>
+<td class="rt">17</td>
+<td class="rt">10</td>
+<td class="rt">58.82 </td>
+</tr><tr class="s7">
+<td>Port Bits</td>
+<td class="rt">224</td>
+<td class="rt">167</td>
+<td class="rt">74.55 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">112</td>
+<td class="rt">84</td>
+<td class="rt">75.00 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">112</td>
+<td class="rt">83</td>
+<td class="rt">74.11 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Signals</td>
+<td class="rt">21</td>
+<td class="rt">9</td>
+<td class="rt">42.86 </td>
+</tr><tr class="s3">
+<td>Signal Bits</td>
+<td class="rt">1032</td>
+<td class="rt">374</td>
+<td class="rt">36.24 </td>
+</tr><tr class="s3">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">516</td>
+<td class="rt">187</td>
+<td class="rt">36.24 </td>
+</tr><tr class="s3">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">516</td>
+<td class="rt">187</td>
+<td class="rt">36.24 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>PCLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRESETn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[19:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[21]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[27:25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSTRB[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[31:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>UARTIntr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>GPIOIntr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>SPIIntr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>SDCIntr</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWMIntr[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>MExtInt</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>SExtInt</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>memwrite</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>memread</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>decoded</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>entry[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>entry[19:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>entry[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>entry[21]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>entry[23:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>Din[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Dout[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Dout[31:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>PriorityExists</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>requests[2:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>requests[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>requests[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>requests[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>requests[9:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>requests[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>requests[14:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intPriority[14:1][2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intInProgress[2:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intInProgress[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intInProgress[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intInProgress[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intInProgress[9:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intInProgress[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intInProgress[14:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intPending[2:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intPending[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intPending[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intPending[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intPending[9:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intPending[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intPending[14:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>nextIntPending[2:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>nextIntPending[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>nextIntPending[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>nextIntPending[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>nextIntPending[9:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>nextIntPending[10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>nextIntPending[14:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>intThreshold[1:0][2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intEn[1:0][14:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>intClaim[0][3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of intClaim[1:0][5:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>irqMatrix[0][1][3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irqMatrix[0][1][6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irqMatrix[0][1][10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irqMatrix[0][2][3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of irqMatrix[1:0][7:1][14:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>priorities_with_irqs[0][2:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of priorities_with_irqs[1:0][7:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>max_priority_with_irqs[0][2:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of max_priority_with_irqs[1:0][7:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>irqs_at_max_priority[0][3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irqs_at_max_priority[0][6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irqs_at_max_priority[0][10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of irqs_at_max_priority[1:0][14:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>threshMask[1:0][7:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>One[13:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod48.html" >plic_apb</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Branches</td>
+<td></td>
+<td class="rt">47</td>
+<td class="rt">26</td>
+<td class="rt">55.32 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">112</td>
+<td class="rt">37</td>
+<td class="rt">21</td>
+<td class="rt">56.76 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">168</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">169</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">170</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">171</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">173</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+112            if (~PRESETn) begin
+               <font color = "green">-1-</font>  
+113              intPriority   <= '0;
+           <font color = "green">      ==></font>
+114              intEn         <= '0;
+115              intThreshold  <= '0;
+116              intInProgress <= '0;
+117            // writing
+118            end else begin
+119              if (memwrite)
+                 <font color = "green">-2-</font>  
+120                casez (entry)
+                   <font color = "red">-3-</font>  
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+121                  24'h0000??:          if (PriorityExists) intPriority[entry[7:2]] <= Din[2:0];
+                                          <font color = "green">-4-</font>  
+           <font color = "green">          ==></font>
+                     MISSING_ELSE
+           <font color = "green">          ==></font>
+122                  PLIC_INTEN00:        intEn[0][PLIC_NUM_SRC_MIN_32:1] <= Din[PLIC_NUM_SRC_MIN_32:1];
+           <font color = "green">          ==></font>
+123                  PLIC_INTEN10:        intEn[1][PLIC_NUM_SRC_MIN_32:1] <= Din[PLIC_NUM_SRC_MIN_32:1];
+           <font color = "green">          ==></font>
+124                  PLIC_INTEN01:        if (P.PLIC_NUM_SRC >= 32) intEn[0][PLIC_SRC_TOP:PLIC_SRC_BOT]         <= Din[PLIC_SRC_DINTOP:0];
+                                          <font color = "red">-5-</font>  
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+125                  PLIC_INTEN11:        if (P.PLIC_NUM_SRC >= 32) intEn[1][PLIC_SRC_TOP:PLIC_SRC_BOT]         <= Din[PLIC_SRC_DINTOP:0];
+                                          <font color = "red">-6-</font>  
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+126                  PLIC_THRESHOLD0:     intThreshold[0]         <= Din[2:0];
+           <font color = "green">          ==></font>
+127                  PLIC_CLAIMCOMPLETE0: // a completion ID that is not a source enabled for this context is ignored
+128                    if (Din[31:6] == '0 & Din[5:0] != 6'd0)
+                       <font color = "red">-7-</font>  
+129                      intInProgress <= intInProgress & ~(intEn[0] & (One << (Din[5:0]-1))); // lower "InProgress" to signify completion
+           <font color = "green">              ==></font>
+                         MISSING_ELSE
+           <font color = "red">              ==></font>
+130                  PLIC_THRESHOLD1:     intThreshold[1]         <= Din[2:0];
+           <font color = "green">          ==></font>
+131                  PLIC_CLAIMCOMPLETE1: // a completion ID that is not a source enabled for this context is ignored
+132                    if (Din[31:6] == '0 & Din[5:0] != 6'd0)
+                       <font color = "red">-8-</font>  
+133                      intInProgress <= intInProgress & ~(intEn[1] & (One << (Din[5:0]-1))); // lower "InProgress" to signify completion
+           <font color = "green">              ==></font>
+                         MISSING_ELSE
+           <font color = "red">              ==></font>
+                         MISSING_DEFAULT
+           <font color = "red">              ==></font>
+134                endcase
+135        
+136              // Read synchronously because a read can have side effect of changing intInProgress
+137              if (memread) begin
+                 <font color = "green">-9-</font>  
+138                casez (entry)
+                   <font color = "red">-10-</font>  
+139                  PLIC_INTPRIORITY0: Dout <= 32'b0;  // there is no intPriority[0]
+           <font color = "red">          ==></font>
+140                  24'h0000??:        Dout <= PriorityExists ? {29'b0, intPriority[entry[7:2]]} : 32'b0; // nonexistent sources read 0
+                             <font color = "green">-11-</font>                                  
+                             <font color = "green">==></font>                                  
+                             <font color = "green">==></font>                                  
+141                  PLIC_INTPENDING0:  Dout <= {{(31-PLIC_NUM_SRC_MIN_32){1'b0}}, intPending[PLIC_NUM_SRC_MIN_32:1], 1'b0};
+           <font color = "green">          ==></font>
+142                  PLIC_INTEN00:      Dout <= {{(31-PLIC_NUM_SRC_MIN_32){1'b0}}, intEn[0][PLIC_NUM_SRC_MIN_32:1], 1'b0};
+           <font color = "green">          ==></font>
+143                  PLIC_INTPENDING1:  if (P.PLIC_NUM_SRC >= 32) Dout <= {{(PLIC_SRC_EXT){1'b0}}, intPending[PLIC_SRC_TOP:PLIC_SRC_BOT]};
+                                        <font color = "red">-12-</font>  
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+144                  PLIC_INTEN01:      if (P.PLIC_NUM_SRC >= 32) Dout <= {{(PLIC_SRC_EXT){1'b0}}, intEn[0][PLIC_SRC_TOP:PLIC_SRC_BOT]};
+                                        <font color = "red">-13-</font>  
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+145                  PLIC_INTEN10:      Dout <= {{(31-PLIC_NUM_SRC_MIN_32){1'b0}}, intEn[1][PLIC_NUM_SRC_MIN_32:1], 1'b0};
+           <font color = "green">          ==></font>
+146                  PLIC_INTEN11:      if (P.PLIC_NUM_SRC >= 32) Dout <= {{(PLIC_SRC_EXT){1'b0}}, intEn[1][PLIC_SRC_TOP:PLIC_SRC_BOT]};
+                                        <font color = "red">-14-</font>  
+           <font color = "red">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+147                  PLIC_THRESHOLD0:   Dout <= {29'b0, intThreshold[0]};
+           <font color = "green">          ==></font>
+148                  PLIC_CLAIMCOMPLETE0: begin
+149                    Dout <= {26'b0, intClaim[0]};
+150                    if (intClaim[0] != 6'd0) // not an invalid request
+                       <font color = "green">-15-</font>  
+151                      intInProgress <= intInProgress | (One << (intClaim[0]-1)); // claimed requests are currently in progress of being serviced until they are completed
+           <font color = "green">              ==></font>
+                         MISSING_ELSE
+           <font color = "green">              ==></font>
+152                  end
+153                  PLIC_THRESHOLD1:   Dout <= {29'b0, intThreshold[1]};
+           <font color = "green">          ==></font>
+154                  PLIC_CLAIMCOMPLETE1: begin
+155                    Dout <= {26'b0, intClaim[1]};
+156                    if (intClaim[1] != 6'd0) // not an invalid request
+                       <font color = "red">-16-</font>  
+157                      intInProgress <= intInProgress | (One << (intClaim[1]-1));  // claimed requests are currently in progress of being serviced until they are completed
+           <font color = "red">              ==></font>
+                         MISSING_ELSE
+           <font color = "green">              ==></font>
+158                  end
+159                  default:           Dout <= 32'h0; // invalid access
+           <font color = "red">          ==></font>
+160                endcase
+161              end else               Dout <= 32'h0;
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>-11-</th><th nowrap width=80>-12-</th><th nowrap width=80>-13-</th><th nowrap width=80>-14-</th><th nowrap width=80>-15-</th><th nowrap width=80>-16-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>24'h0000zz </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>24'h0000zz </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN00 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN10 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN01 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN01 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN11 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN11 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_THRESHOLD0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_THRESHOLD1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>MISSING_DEFAULT</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTPRIORITY0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>24'h0000zz </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>24'h0000zz </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTPENDING0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN00 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTPENDING1 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTPENDING1 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN01 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN01 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN10 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN11 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_INTEN11 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_THRESHOLD0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE0 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_THRESHOLD1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>PLIC_CLAIMCOMPLETE1 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+168            if (P.PLIC_GPIO_ID != 0) requests[P.PLIC_GPIO_ID] = GPIOIntr;
+               <font color = "red">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+169            if (P.PLIC_UART_ID != 0) requests[P.PLIC_UART_ID] = UARTIntr;
+               <font color = "red">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+170            if (P.PLIC_SPI_ID != 0)  requests[P.PLIC_SPI_ID]  = SPIIntr;
+               <font color = "red">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+171            if (P.PLIC_SDC_ID != 0)  requests[P.PLIC_SDC_ID]  = SDCIntr;
+               <font color = "red">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+173            if (P.PLIC_PWM_ID != 0)
+               <font color = "red">-1-</font>  
+174              for (int i = 0; i < 4; i++) requests[P.PLIC_PWM_ID+i] = PWMIntr[i];
+           <font color = "green">      ==></font>
+175          end
+             MISSING_ELSE
+           <font color = "red">  ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_94">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_plic_apb">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

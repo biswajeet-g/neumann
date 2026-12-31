@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798605321.152448120, "rt":2.25, "ut":1.08, "st":0.09}}
+{"vcselab":{"timestamp_begin":1798605323.440008575, "rt":1.47, "ut":0.13, "st":0.03}}
+{"link":{"timestamp_begin":1798605324.936300047, "rt":0.11, "ut":0.08, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798605320.918214946}
+{"VCS_COMP_END_TIME": 1798605325.116812944}
+{"vcs1": {"peak_mem": 471848}}
+{"vcselab": {"peak_mem": 183132}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -cm line+cond+fsm+tgl+branch -cm_hier vcs_work/cov_hier.cfg -cm_dir vcs_work/cov_periph.vdb -file neumann_soc.f verification/soc_level/Test_periph_irq/tb/spi_mem.sv verification/soc_level/Test_periph_irq/tb/tb_periph.sv verification/soc_level/Test_periph_irq/tb/dpi_getenv.c -top tb_periph -o vcs_work/simv_periph_cov -l vcs_work/logs/periph_cov_compile.log"}

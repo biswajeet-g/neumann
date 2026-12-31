@@ -1,0 +1,28 @@
+Dashboard
+
+Date: Wed Dec 30 10:25:31 2026
+
+User: cdsllab
+
+Version: W-2024.09-SP2-8
+Command line: urg -full64 -dir vcs_work/cov_arch.vdb -format text -report vcs_work/urg_arch -metric line+cond+fsm+tgl+branch 
+
+Number of tests: 67
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 42.92  63.55  38.61  49.00   8.92  54.54 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME    
+ 42.92  63.55  38.61  49.00   8.92  54.54 tb_arch 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 42.45  62.07  36.00  52.36  10.53  51.29 
+

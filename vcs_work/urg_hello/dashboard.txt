@@ -1,0 +1,28 @@
+Dashboard
+
+Date: Wed Dec 30 10:25:25 2026
+
+User: cdsllab
+
+Version: W-2024.09-SP2-8
+Command line: urg -full64 -dir vcs_work/cov_hello.vdb -format text -report vcs_work/urg_hello -metric line+cond+fsm+tgl+branch 
+
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 31.26  52.05  30.79  26.73   5.10  41.64 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME     
+ 31.26  52.05  30.79  26.73   5.10  41.64 tb_hello 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 29.98  49.13  29.92  28.65   6.02  36.17 
+

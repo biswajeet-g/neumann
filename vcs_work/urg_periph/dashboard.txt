@@ -1,0 +1,28 @@
+Dashboard
+
+Date: Wed Dec 30 10:25:29 2026
+
+User: cdsllab
+
+Version: W-2024.09-SP2-8
+Command line: urg -full64 -dir vcs_work/cov_periph.vdb -format text -report vcs_work/urg_periph -metric line+cond+fsm+tgl+branch 
+
+Number of tests: 8
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 60.81  75.95  60.55  65.08  30.57  71.88 
+
+
+-------------------------------------------------------------------------------
+Hierarchical coverage data for top-level instances 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH NAME      
+ 60.81  75.95  60.55  65.08  30.57  71.88 tb_periph 
+
+
+-------------------------------------------------------------------------------
+Total Module Definition Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH 
+ 60.70  74.68  58.93  68.23  32.33  69.33 
+

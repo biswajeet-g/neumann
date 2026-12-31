@@ -4,20 +4,20 @@ ifeq ($(LDVERSION), 0)
 endif
 
 ARCHIVE_OBJS=
-ARCHIVE_OBJS += _207705_archive_1.so
-_207705_archive_1.so : archive.27/_207705_archive_1.a
+ARCHIVE_OBJS += _374804_archive_1.so
+_374804_archive_1.so : archive.35/_374804_archive_1.a
 	@$(AR) -s $<
-	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_boot_cov.daidir//_207705_archive_1.so --whole-archive $< --no-whole-archive
+	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_arch_big_cov.daidir//_374804_archive_1.so --whole-archive $< --no-whole-archive
 	@rm -f $@
-	@ln -sf .//../vcs_work/simv_boot_cov.daidir//_207705_archive_1.so $@
+	@ln -sf .//../vcs_work/simv_arch_big_cov.daidir//_374804_archive_1.so $@
 
 
 ARCHIVE_OBJS += _prev_archive_1.so
-_prev_archive_1.so : archive.27/_prev_archive_1.a
+_prev_archive_1.so : archive.35/_prev_archive_1.a
 	@$(AR) -s $<
-	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_boot_cov.daidir//_prev_archive_1.so --whole-archive $< --no-whole-archive
+	@$(PIC_LD) -shared  -Bsymbolic $(LD_NORELAX_FLAG)  -o .//../vcs_work/simv_arch_big_cov.daidir//_prev_archive_1.so --whole-archive $< --no-whole-archive
 	@rm -f $@
-	@ln -sf .//../vcs_work/simv_boot_cov.daidir//_prev_archive_1.so $@
+	@ln -sf .//../vcs_work/simv_arch_big_cov.daidir//_prev_archive_1.so $@
 
 
 

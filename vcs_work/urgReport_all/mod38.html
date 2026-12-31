@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: rv32i_alu</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_rv32i_alu'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_rv32i_alu')">rv32i_alu</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 66.26</td>
+<td class="s6 cl rt"><a href="mod38.html#Line" > 62.50</a></td>
+<td class="s4 cl rt"><a href="mod38.html#Cond" > 43.59</a></td>
+<td class="s9 cl rt"><a href="mod38.html#Toggle" > 99.25</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod38.html#Branch" > 59.70</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_alu.v')">/home/cdsllab/23BECF84_Wintern/neumann/rtl/core/rv32i_alu.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod38.html#inst_tag_71"  onclick="showContent('inst_tag_71')">tb_bus.dut.u_core.ex_block.alu_i</a></td>
+<td class="s6 cl rt"> 66.26</td>
+<td class="s6 cl rt"><a href="mod38.html#Line" > 62.50</a></td>
+<td class="s4 cl rt"><a href="mod38.html#Cond" > 43.59</a></td>
+<td class="s9 cl rt"><a href="mod38.html#Toggle" > 99.25</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod38.html#Branch" > 59.70</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_rv32i_alu'>
+<hr>
+<a name="inst_tag_71"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_71" >tb_bus.dut.u_core.ex_block.alu_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 66.26</td>
+<td class="s6 cl rt"><a href="mod38.html#Line" > 62.50</a></td>
+<td class="s4 cl rt"><a href="mod38.html#Cond" > 43.59</a></td>
+<td class="s9 cl rt"><a href="mod38.html#Toggle" > 99.25</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod38.html#Branch" > 59.70</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 66.26</td>
+<td class="s6 cl rt"> 62.50</td>
+<td class="s4 cl rt"> 43.59</td>
+<td class="s9 cl rt"> 99.25</td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"> 59.70</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td><a href="mod1.html#inst_tag_1" >ex_block</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_rv32i_alu'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod38.html" >rv32i_alu</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s6"><td class="lf">TOTAL</td><td></td><td>72</td><td>45</td><td>62.50</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>32</td><td>18</td><td>11</td><td>61.11</td></tr>
+<tr class="s5"><td class="lf">ALWAYS</td><td>96</td><td>9</td><td>5</td><td>55.56</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>111</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s5"><td class="lf">ALWAYS</td><td>118</td><td>17</td><td>10</td><td>58.82</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>144</td><td>25</td><td>16</td><td>64.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+31                          always @(*) begin
+32         1/1                  adder_op_b_negate = 1'b0;
+33         1/1                  case (operator_i)
+34         1/1                      `ALU_SUB:   adder_op_b_negate = 1'b1; // A - B
+35         1/1                      `ALU_EQ:    adder_op_b_negate = 1'b1; // A - B == 0
+36         1/1                      `ALU_NE:    adder_op_b_negate = 1'b1; // A - B != 0
+37         <font color = "red">0/1     ==>              `ALU_GTU:   adder_op_b_negate = 1'b1; // A &gt; B unsigned</font>
+38         1/1                      `ALU_GEU:   adder_op_b_negate = 1'b1; // A &gt;= B unsigned
+39         1/1                      `ALU_LTU:   adder_op_b_negate = 1'b1; // A &lt; B unsigned
+40         <font color = "red">0/1     ==>              `ALU_LEU:   adder_op_b_negate = 1'b1; // A &lt;= B unsigned</font>
+41         <font color = "red">0/1     ==>              `ALU_GTS:   adder_op_b_negate = 1'b1; // A &gt; B signed</font>
+42         1/1                      `ALU_GES:   adder_op_b_negate = 1'b1; // A &gt;= B signed
+43         1/1                      `ALU_LTS:   adder_op_b_negate = 1'b1; // A &lt; B signed
+44         <font color = "red">0/1     ==>              `ALU_LES:   adder_op_b_negate = 1'b1; // A &lt;= B signed</font>
+45         <font color = "red">0/1     ==>              `ALU_SLTS:  adder_op_b_negate = 1'b1; // set (A &lt; B) signed</font>
+46         1/1                      `ALU_SLTU:  adder_op_b_negate = 1'b1; // set (A &lt; B) unsigned
+47         <font color = "red">0/1     ==>              `ALU_SLETS: adder_op_b_negate = 1'b1; // set (A &lt;= B) signed</font>
+48         <font color = "red">0/1     ==>              `ALU_SLETU: adder_op_b_negate = 1'b1; // set (A &lt;= B) unsigned</font>
+49         1/1                      default:    adder_op_b_negate = 1'b0;
+50                              endcase
+51                          end
+52                      
+53                          // two's complement subtraction: A - B = A + ~B + 1
+54                          assign operand_b_neg  = operand_b_i ^ {32{adder_op_b_negate}};
+55                          assign adder_result   = operand_a_i + operand_b_neg + {31'b0, adder_op_b_negate};
+56                          assign adder_result_o = adder_result;
+57                      
+58                          //=========================================
+59                          // Shifter
+60                          //=========================================
+61                          wire        shift_left;
+62                          wire        shift_arithmetic;
+63                          wire [31:0] shift_op_a;
+64                          wire [31:0] shift_right_result;
+65                          wire [31:0] shift_left_result;
+66                          wire [31:0] shift_result;
+67                      
+68                          assign shift_left       = (operator_i == `ALU_SLL);
+69                          assign shift_arithmetic = (operator_i == `ALU_SRA);
+70                          assign shift_op_a       = shift_left ? operand_a_rev : operand_a_i;
+71                          // one right shifter for SRL/SRA (and SLL on the bit-reversed operand):
+72                          // shift in the sign bit only for SRA
+73                          wire        shift_fill = shift_arithmetic &amp; shift_op_a[31];
+74                          wire [31:0] shift_fill_mask = ~(32'hFFFF_FFFF &gt;&gt; operand_b_i[4:0]);
+75                          assign shift_right_result = (shift_op_a &gt;&gt; operand_b_i[4:0]) | ({32{shift_fill}} &amp; shift_fill_mask);
+76                      
+77                          genvar j;
+78                          generate
+79                              for (j = 0; j &lt; 32; j = j + 1)
+80                              begin : g_shift_left_rev
+81                                  assign shift_left_result[j] = shift_right_result[31-j];
+82                              end
+83                          endgenerate
+84                      
+85                          assign shift_result = shift_left ? shift_left_result : shift_right_result;
+86                      
+87                          //=========================================
+88                          // Comparator
+89                          //=========================================
+90                          reg  cmp_signed;
+91                          wire is_equal;
+92                          reg  is_greater_equal;
+93                          reg  cmp_result;
+94                      
+95                          always @(*) begin
+96         1/1                  cmp_signed = 1'b0;
+97         1/1                  case (operator_i)
+98         <font color = "red">0/1     ==>              `ALU_GTS:   cmp_signed = 1'b1;</font>
+99         1/1                      `ALU_GES:   cmp_signed = 1'b1;
+100        1/1                      `ALU_LTS:   cmp_signed = 1'b1;
+101        <font color = "red">0/1     ==>              `ALU_LES:   cmp_signed = 1'b1;</font>
+102        <font color = "red">0/1     ==>              `ALU_SLTS:  cmp_signed = 1'b1;</font>
+103        <font color = "red">0/1     ==>              `ALU_SLETS: cmp_signed = 1'b1;</font>
+104        1/1                      default:    cmp_signed = 1'b0;
+105                             endcase
+106                         end
+107                     
+108                         assign is_equal        = (adder_result == 32'b0);
+109                     
+110                         always @(*) begin
+111        1/1                  if ((operand_a_i[31] ^ operand_b_i[31]) == 1'b0)
+112        1/1                      is_greater_equal = (adder_result[31] == 1'b0);
+113                             else
+114        1/1                      is_greater_equal = operand_a_i[31] ^ cmp_signed;
+115                         end
+116                     
+117                         always @(*) begin
+118        1/1                  cmp_result = is_equal;
+119        1/1                  case (operator_i)
+120        1/1                      `ALU_EQ:    cmp_result = is_equal;
+121        1/1                      `ALU_NE:    cmp_result = ~is_equal;
+122        <font color = "red">0/1     ==>              `ALU_GTS:   cmp_result = is_greater_equal &amp; ~is_equal;</font>
+123        <font color = "red">0/1     ==>              `ALU_GTU:   cmp_result = is_greater_equal &amp; ~is_equal;</font>
+124        1/1                      `ALU_GES:   cmp_result = is_greater_equal;
+125        1/1                      `ALU_GEU:   cmp_result = is_greater_equal;
+126        1/1                      `ALU_LTS:   cmp_result = ~is_greater_equal;
+127        <font color = "red">0/1     ==>              `ALU_SLTS:  cmp_result = ~is_greater_equal;</font>
+128        1/1                      `ALU_LTU:   cmp_result = ~is_greater_equal;
+129        1/1                      `ALU_SLTU:  cmp_result = ~is_greater_equal;
+130        <font color = "red">0/1     ==>              `ALU_LES:   cmp_result = ~is_greater_equal | is_equal;</font>
+131        <font color = "red">0/1     ==>              `ALU_LEU:   cmp_result = ~is_greater_equal | is_equal;</font>
+132        <font color = "red">0/1     ==>              `ALU_SLETS: cmp_result = ~is_greater_equal | is_equal;</font>
+133        <font color = "red">0/1     ==>              `ALU_SLETU: cmp_result = ~is_greater_equal | is_equal;</font>
+134        1/1                      default:    cmp_result = is_equal;
+135                             endcase
+136                         end
+137                     
+138                         assign comparison_result_o = cmp_result;
+139                     
+140                         //=========================================
+141                         // Result mux
+142                         //=========================================
+143                         always @(*) begin
+144        1/1                  result_o = 32'b0;
+145        1/1                  case (operator_i)
+146        1/1                      `ALU_AND:   result_o = operand_a_i &amp; operand_b_i;
+147        1/1                      `ALU_OR:    result_o = operand_a_i | operand_b_i;
+148        1/1                      `ALU_XOR:   result_o = operand_a_i ^ operand_b_i;
+149        1/1                      `ALU_ADD:   result_o = adder_result;
+150        1/1                      `ALU_SUB:   result_o = adder_result;
+151        1/1                      `ALU_SLL:   result_o = shift_result;
+152        1/1                      `ALU_SRL:   result_o = shift_result;
+153        <font color = "red">0/1     ==>              `ALU_SRA:   result_o = shift_result;</font>
+154        <font color = "red">0/1     ==>              `ALU_SLTS:  result_o = {31'b0, cmp_result};</font>
+155        1/1                      `ALU_SLTU:  result_o = {31'b0, cmp_result};
+156        <font color = "red">0/1     ==>              `ALU_SLETS: result_o = {31'b0, cmp_result};</font>
+157        <font color = "red">0/1     ==>              `ALU_SLETU: result_o = {31'b0, cmp_result};</font>
+158        1/1                      `ALU_EQ:    result_o = {31'b0, cmp_result};
+159        1/1                      `ALU_NE:    result_o = {31'b0, cmp_result};
+160        <font color = "red">0/1     ==>              `ALU_GTU:   result_o = {31'b0, cmp_result};</font>
+161        1/1                      `ALU_GEU:   result_o = {31'b0, cmp_result};
+162        1/1                      `ALU_LTU:   result_o = {31'b0, cmp_result};
+163        <font color = "red">0/1     ==>              `ALU_LEU:   result_o = {31'b0, cmp_result};</font>
+164        <font color = "red">0/1     ==>              `ALU_GTS:   result_o = {31'b0, cmp_result};</font>
+165        1/1                      `ALU_GES:   result_o = {31'b0, cmp_result};
+166        1/1                      `ALU_LTS:   result_o = {31'b0, cmp_result};
+167        <font color = "red">0/1     ==>              `ALU_LES:   result_o = {31'b0, cmp_result};</font>
+168        <font color = "red">0/1     ==>              default:    result_o = 32'b0;</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod38.html" >rv32i_alu</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s4"><td class="lf">Conditions</td><td>39</td><td>17</td><td>43.59</td></tr>
+<tr class="s4"><td class="lf">Logical</td><td>39</td><td>17</td><td>43.59</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       68
+ EXPRESSION (operator_i == 6'b100111)
+            ------------1------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       69
+ EXPRESSION (operator_i == 6'b100100)
+            ------------1------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       70
+ EXPRESSION (shift_left ? operand_a_rev : operand_a_i)
+             -----1----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       73
+ EXPRESSION (shift_arithmetic &amp; shift_op_a[31])
+             --------1-------   -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       85
+ EXPRESSION (shift_left ? shift_left_result : shift_right_result)
+             -----1----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       108
+ EXPRESSION (adder_result == 32'b0)
+            -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       111
+ EXPRESSION ((operand_a_i[31] ^ operand_b_i[31]) == 1'b0)
+            ----------------------1----------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       112
+ EXPRESSION (adder_result[31] == 1'b0)
+            -------------1------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       114
+ EXPRESSION (operand_a_i[31] ^ cmp_signed)
+             -------1-------   -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       122
+ EXPRESSION (is_greater_equal &amp; ((~is_equal)))
+             --------1-------   ------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       123
+ EXPRESSION (is_greater_equal &amp; ((~is_equal)))
+             --------1-------   ------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       130
+ EXPRESSION (((~is_greater_equal)) | is_equal)
+             ----------1----------   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       131
+ EXPRESSION (((~is_greater_equal)) | is_equal)
+             ----------1----------   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       132
+ EXPRESSION (((~is_greater_equal)) | is_equal)
+             ----------1----------   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       133
+ EXPRESSION (((~is_greater_equal)) | is_equal)
+             ----------1----------   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod38.html" >rv32i_alu</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Totals</td>
+<td class="rt">22</td>
+<td class="rt">19</td>
+<td class="rt">86.36 </td>
+</tr><tr class="s9">
+<td>Total Bits</td>
+<td class="rt">798</td>
+<td class="rt">792</td>
+<td class="rt">99.25 </td>
+</tr><tr class="s9">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">399</td>
+<td class="rt">396</td>
+<td class="rt">99.25 </td>
+</tr><tr class="s9">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">399</td>
+<td class="rt">396</td>
+<td class="rt">99.25 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s10">
+<td>Ports</td>
+<td class="rt">6</td>
+<td class="rt">6</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>Port Bits</td>
+<td class="rt">270</td>
+<td class="rt">270</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">135</td>
+<td class="rt">135</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">135</td>
+<td class="rt">135</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s8">
+<td>Signals</td>
+<td class="rt">16</td>
+<td class="rt">13</td>
+<td class="rt">81.25 </td>
+</tr><tr class="s9">
+<td>Signal Bits</td>
+<td class="rt">528</td>
+<td class="rt">522</td>
+<td class="rt">98.86 </td>
+</tr><tr class="s9">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">264</td>
+<td class="rt">261</td>
+<td class="rt">98.86 </td>
+</tr><tr class="s9">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">264</td>
+<td class="rt">261</td>
+<td class="rt">98.86 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>operator_i[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>operand_a_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>operand_b_i[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>adder_result_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>result_o[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>comparison_result_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>operand_a_rev[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>adder_op_b_negate</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>operand_b_neg[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>adder_result[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shift_left</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shift_arithmetic</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>shift_op_a[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shift_right_result[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shift_left_result[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shift_result[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>shift_fill</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>shift_fill_mask[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>shift_fill_mask[31:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>cmp_signed</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>is_equal</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>is_greater_equal</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>cmp_result</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod38.html" >rv32i_alu</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Branches</td>
+<td></td>
+<td class="rt">67</td>
+<td class="rt">40</td>
+<td class="rt">59.70 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">70</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">85</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s5">
+<td>CASE</td>
+<td class="rt">33</td>
+<td class="rt">16</td>
+<td class="rt">9</td>
+<td class="rt">56.25 </td>
+</tr><tr class="s4">
+<td>CASE</td>
+<td class="rt">97</td>
+<td class="rt">7</td>
+<td class="rt">3</td>
+<td class="rt">42.86 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">111</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s5">
+<td>CASE</td>
+<td class="rt">119</td>
+<td class="rt">15</td>
+<td class="rt">8</td>
+<td class="rt">53.33 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">145</td>
+<td class="rt">23</td>
+<td class="rt">14</td>
+<td class="rt">60.87 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+70             assign shift_op_a       = shift_left ? operand_a_rev : operand_a_i;
+                                                    <font color = "green">-1-</font>  
+                                                    <font color = "green">==></font>  
+                                                    <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+85             assign shift_result = shift_left ? shift_left_result : shift_right_result;
+                                                <font color = "green">-1-</font>  
+                                                <font color = "green">==></font>  
+                                                <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+33                 case (operator_i)
+                   <font color = "red">-1-</font>  
+34                     `ALU_SUB:   adder_op_b_negate = 1'b1; // A - B
+           <font color = "green">            ==></font>
+35                     `ALU_EQ:    adder_op_b_negate = 1'b1; // A - B == 0
+           <font color = "green">            ==></font>
+36                     `ALU_NE:    adder_op_b_negate = 1'b1; // A - B != 0
+           <font color = "green">            ==></font>
+37                     `ALU_GTU:   adder_op_b_negate = 1'b1; // A > B unsigned
+           <font color = "red">            ==></font>
+38                     `ALU_GEU:   adder_op_b_negate = 1'b1; // A >= B unsigned
+           <font color = "green">            ==></font>
+39                     `ALU_LTU:   adder_op_b_negate = 1'b1; // A < B unsigned
+           <font color = "green">            ==></font>
+40                     `ALU_LEU:   adder_op_b_negate = 1'b1; // A <= B unsigned
+           <font color = "red">            ==></font>
+41                     `ALU_GTS:   adder_op_b_negate = 1'b1; // A > B signed
+           <font color = "red">            ==></font>
+42                     `ALU_GES:   adder_op_b_negate = 1'b1; // A >= B signed
+           <font color = "green">            ==></font>
+43                     `ALU_LTS:   adder_op_b_negate = 1'b1; // A < B signed
+           <font color = "green">            ==></font>
+44                     `ALU_LES:   adder_op_b_negate = 1'b1; // A <= B signed
+           <font color = "red">            ==></font>
+45                     `ALU_SLTS:  adder_op_b_negate = 1'b1; // set (A < B) signed
+           <font color = "red">            ==></font>
+46                     `ALU_SLTU:  adder_op_b_negate = 1'b1; // set (A < B) unsigned
+           <font color = "green">            ==></font>
+47                     `ALU_SLETS: adder_op_b_negate = 1'b1; // set (A <= B) signed
+           <font color = "red">            ==></font>
+48                     `ALU_SLETU: adder_op_b_negate = 1'b1; // set (A <= B) unsigned
+           <font color = "red">            ==></font>
+49                     default:    adder_op_b_negate = 1'b0;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>6'b011001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001100 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001101 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b001001 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000001 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000101 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b001000 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000000 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000010 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000011 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000110 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000111 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+97                 case (operator_i)
+                   <font color = "red">-1-</font>  
+98                     `ALU_GTS:   cmp_signed = 1'b1;
+           <font color = "red">            ==></font>
+99                     `ALU_GES:   cmp_signed = 1'b1;
+           <font color = "green">            ==></font>
+100                    `ALU_LTS:   cmp_signed = 1'b1;
+           <font color = "green">            ==></font>
+101                    `ALU_LES:   cmp_signed = 1'b1;
+           <font color = "red">            ==></font>
+102                    `ALU_SLTS:  cmp_signed = 1'b1;
+           <font color = "red">            ==></font>
+103                    `ALU_SLETS: cmp_signed = 1'b1;
+           <font color = "red">            ==></font>
+104                    default:    cmp_signed = 1'b0;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>6'b001000 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000000 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000010 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000110 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+111                if ((operand_a_i[31] ^ operand_b_i[31]) == 1'b0)
+                   <font color = "green">-1-</font>  
+112                    is_greater_equal = (adder_result[31] == 1'b0);
+           <font color = "green">            ==></font>
+113                else
+114                    is_greater_equal = operand_a_i[31] ^ cmp_signed;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+119                case (operator_i)
+                   <font color = "red">-1-</font>  
+120                    `ALU_EQ:    cmp_result = is_equal;
+           <font color = "green">            ==></font>
+121                    `ALU_NE:    cmp_result = ~is_equal;
+           <font color = "green">            ==></font>
+122                    `ALU_GTS:   cmp_result = is_greater_equal & ~is_equal;
+           <font color = "red">            ==></font>
+123                    `ALU_GTU:   cmp_result = is_greater_equal & ~is_equal;
+           <font color = "red">            ==></font>
+124                    `ALU_GES:   cmp_result = is_greater_equal;
+           <font color = "green">            ==></font>
+125                    `ALU_GEU:   cmp_result = is_greater_equal;
+           <font color = "green">            ==></font>
+126                    `ALU_LTS:   cmp_result = ~is_greater_equal;
+           <font color = "green">            ==></font>
+127                    `ALU_SLTS:  cmp_result = ~is_greater_equal;
+           <font color = "red">            ==></font>
+128                    `ALU_LTU:   cmp_result = ~is_greater_equal;
+           <font color = "green">            ==></font>
+129                    `ALU_SLTU:  cmp_result = ~is_greater_equal;
+           <font color = "green">            ==></font>
+130                    `ALU_LES:   cmp_result = ~is_greater_equal | is_equal;
+           <font color = "red">            ==></font>
+131                    `ALU_LEU:   cmp_result = ~is_greater_equal | is_equal;
+           <font color = "red">            ==></font>
+132                    `ALU_SLETS: cmp_result = ~is_greater_equal | is_equal;
+           <font color = "red">            ==></font>
+133                    `ALU_SLETU: cmp_result = ~is_greater_equal | is_equal;
+           <font color = "red">            ==></font>
+134                    default:    cmp_result = is_equal;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>6'b001100 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001101 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b001000 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b001001 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000000 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000010 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000011 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000101 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000110 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000111 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+145                case (operator_i)
+                   <font color = "red">-1-</font>  
+146                    `ALU_AND:   result_o = operand_a_i & operand_b_i;
+           <font color = "green">            ==></font>
+147                    `ALU_OR:    result_o = operand_a_i | operand_b_i;
+           <font color = "green">            ==></font>
+148                    `ALU_XOR:   result_o = operand_a_i ^ operand_b_i;
+           <font color = "green">            ==></font>
+149                    `ALU_ADD:   result_o = adder_result;
+           <font color = "green">            ==></font>
+150                    `ALU_SUB:   result_o = adder_result;
+           <font color = "green">            ==></font>
+151                    `ALU_SLL:   result_o = shift_result;
+           <font color = "green">            ==></font>
+152                    `ALU_SRL:   result_o = shift_result;
+           <font color = "green">            ==></font>
+153                    `ALU_SRA:   result_o = shift_result;
+           <font color = "red">            ==></font>
+154                    `ALU_SLTS:  result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+155                    `ALU_SLTU:  result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+156                    `ALU_SLETS: result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+157                    `ALU_SLETU: result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+158                    `ALU_EQ:    result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+159                    `ALU_NE:    result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+160                    `ALU_GTU:   result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+161                    `ALU_GEU:   result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+162                    `ALU_LTU:   result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+163                    `ALU_LEU:   result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+164                    `ALU_GTS:   result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+165                    `ALU_GES:   result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+166                    `ALU_LTS:   result_o = {31'b0, cmp_result};
+           <font color = "green">            ==></font>
+167                    `ALU_LES:   result_o = {31'b0, cmp_result};
+           <font color = "red">            ==></font>
+168                    default:    result_o = 32'b0;
+           <font color = "red">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>6'b010101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b101110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b101111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b011000 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b011001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b100111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b100101 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b100100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000010 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000011 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000110 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000111 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001100 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001101 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b001001 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000001 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000101 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b001000 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b001010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>6'b000000 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>6'b000100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_71">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_rv32i_alu">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

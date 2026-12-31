@@ -8,7 +8,7 @@ VSRC=..
 TARGET_ARCH=
 
 # Choose name of executable 
-PRODUCTBASE=$(VSRC)/vcs_work/simv_boot_cov
+PRODUCTBASE=$(VSRC)/vcs_work/simv_arch_big_cov
 
 PRODUCT=$(PRODUCTBASE)
 
@@ -40,7 +40,7 @@ STDLIB =
 STRIPFLAGS= 
 
 PRE_LDFLAGS= # Loader Flags
-LDFLAGS= -rdynamic  -Wl,-rpath='$$ORIGIN'/simv_boot_cov.daidir -Wl,-rpath=./simv_boot_cov.daidir -Wl,-rpath=/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib -L/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib 
+LDFLAGS= -rdynamic  -Wl,-rpath='$$ORIGIN'/simv_arch_big_cov.daidir -Wl,-rpath=./simv_arch_big_cov.daidir -Wl,-rpath=/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib -L/cad/synopsys/vcs/W-2024.09-SP2-8/linux64/lib 
 # Picarchive Flags
 PICLDFLAGS= -Wl,-rpath-link=./ 
 PIC_LD=ld

@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1798605346.267872024, "rt":2.19, "ut":1.04, "st":0.08}}
+{"vcselab":{"timestamp_begin":1798605348.496217835, "rt":1.37, "ut":0.12, "st":0.03}}
+{"link":{"timestamp_begin":1798605349.898188108, "rt":0.12, "ut":0.08, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798605346.046910158}
+{"VCS_COMP_END_TIME": 1798605350.081610872}
+{"vcs1": {"peak_mem": 469916}}
+{"vcselab": {"peak_mem": 183120}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all -kdb -cm line+cond+fsm+tgl+branch -cm_hier vcs_work/cov_hier.cfg -cm_dir vcs_work/cov_random.vdb -file neumann_soc.f verification/soc_level/Test_random/tb/tb_random.sv verification/soc_level/Test_random/tb/dpi_getenv.c -top tb_random -o vcs_work/simv_random_cov -l vcs_work/logs/random_cov_compile.log"}
